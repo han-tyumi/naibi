@@ -123,7 +123,7 @@
   "variants": [
     {
       "name": "Storehouse",
-      "description": "Also called Reserve or Thirteen Up, and much the kindest member of the family. Take the four twos out before dealing and set them up as the foundations, so the base rank is fixed and all four piles are open from the first move — which removes the thing that strangles most Canfield deals. Foundations build up in suit as usual, but the tableau builds down in suit too rather than by alternating colours. The stock turns one card at a time and may be run through only twice. Its ceiling is lower than Canfield's at around 44 percent winnable, and yet ordinary players win close to that, which tells you most of what you need to know about where Canfield's difficulty actually comes from."
+      "description": "Also called Reserve or Thirteen Up, and much the kindest member of the family. Take the four twos out before dealing and set them up as the foundations, so the base rank is fixed and all four piles are open from the first move — which removes the thing that strangles most Canfield deals. Foundations build up in suit as usual, but the tableau builds down in suit too rather than by alternating colours. The stock turns one card at a time. Several rule sets give you two redeals, for three passes in all, while another account stops after two passes, which is the harder game. On that stricter footing the ceiling is lower than Canfield's, at around 44 percent winnable, yet in practice it is reported to be much the easier game to win, probably thanks to having all four foundations from the start."
     },
     {
       "name": "Rainbow",
@@ -131,7 +131,7 @@
     },
     {
       "name": "Selective Canfield",
-      "description": "Deal the reserve, then turn five cards instead of four. Choose whichever of the five you want as the base card and lay the other four out as the tableau. Everything afterwards is ordinary Canfield. One choice, made before a single card has moved, and it is a real one: a base rank near the middle leaves you tableau space above and below it, while a base of two or a base of king means half the pack has nowhere useful to go."
+      "description": "Deal the reserve, then turn five cards instead of four. Choose whichever of the five you want as the base card and lay the other four out as the tableau. Everything afterwards is ordinary Canfield. One choice, made before a single card has moved, and it is a real one. Building turns the corner in both directions, so how high or low the base is counts for less than what your choice leaves behind: look at which four cards would make up the tableau and whether they give you anything to move."
     },
     {
       "name": "Superior Canfield",
@@ -139,7 +139,7 @@
     },
     {
       "name": "Double-pack Canfield",
-      "description": "Two packs shuffled together and five tableau columns rather than four. The form the books describe goes under the name Variegated Demon: the base rank is fixed at the ace instead of being dealt for, single cards or whole sequences may be moved between columns rather than only entire columns, and two redeals are allowed. With two of every card a rank you need is rarely stuck in one place, and the extra column gives the alternating-colour build somewhere to go, so it is a reasonable answer for anyone who likes the shape of Canfield and has grown tired of losing to it."
+      "description": "Two packs shuffled together and five tableau columns rather than four. The form the books describe goes under the name Variegated Demon: the base rank is fixed at the ace instead of being dealt for, with all eight aces taken out first and set up as the foundations, the thirteen-card reserve is dealt face up, single cards or whole sequences may be moved between columns rather than only entire columns, and two redeals are allowed. With two of every card a rank you need is rarely stuck in one place, and the extra column gives the alternating-colour build somewhere to go, so it is a reasonable answer for anyone who likes the shape of Canfield and has grown tired of losing to it."
     }
   ],
   "difficulty": "medium",
@@ -155,7 +155,11 @@
     "Wikipedia",
     "GameRules.com",
     "Solitaired",
-    "Solitaire-Play"
+    "Solitaire-Play",
+    "BVS Solitaire",
+    "PySolFC",
+    "SolSuite",
+    "Solitaire Central Rulebook"
   ],
   "checked": {
     "date": "2026-08-11",
@@ -171,8 +175,8 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "9acff84ee09229b8",
+      "date": "2026-12-26",
+      "prose": "9dc053d428b3125c",
       "fields": [
         "decks",
         "variants[].name",
@@ -186,7 +190,11 @@
         "scoring_table[].note"
       ],
       "sources": [
+        "BVS Solitaire",
+        "PySolFC",
+        "Solitaire Central Rulebook",
         "Solitaired",
+        "SolSuite",
         "Wikipedia"
       ]
     }
