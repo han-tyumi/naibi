@@ -50,7 +50,7 @@ A declaration that does not hold up costs the declarer the full 80 in the online
 
 If the stock runs out and the turn in which the last card was taken ends with nobody having declared, the hand is void and nobody wins anything.
 
-Packing. A hand going nowhere can be abandoned — packing, or dropping. There is only one moment for it, your own turn, and you do it instead of drawing rather than as well as. Do it on your very first turn, before you have drawn anything at all, and it costs 10 points; your cards are shuffled back under the stock and may come round again. Do it later and it costs 40, and your cards are set aside out of the game for good. The online points and pool games, the ones with the cap of 80, charge 20 for a first-turn drop and 40 for a later one. If everyone but one player packs, that player wins on the spot and collects.
+Packing. A hand going nowhere can be abandoned — packing, or dropping. There is only one moment for it, your own turn, and you do it instead of drawing rather than as well as. Do it on your very first turn, before you have drawn anything at all, and it costs 10 points; your cards are shuffled back under the stock and may come round again. Do it later and it costs 40, and your cards are set aside out of the game for good. The online points games and 101 pool, which cap a hand at 80, charge 20 for a first-turn drop and 40 for a later one. In 201 pool the two are usually 25 and 50, though DeccanRummy keeps 20 and 40. If everyone but one player packs, that player wins on the spot and collects.
 
 ![Indian Rummy card figure](diagrams/indian-rummy-fig1.svg)
 
@@ -68,11 +68,11 @@ How much of your hand you have to count depends entirely on how far you got, and
 
 So the difference between one life and two is not a few points; it is usually most of the hand. A player holding a heart run, a spade run needing one card, and a completed set of fours can be paying for eleven cards or for two, depending on a single card in the middle.
 
-Packers pay their penalty regardless: 10, or 20 online, for a first-turn drop and 40 for a later one. Nobody pays anything if the stock ran out and the hand was void.
+Packers pay their penalty regardless: 10, or 20 online, for a first-turn drop and 40 for a later one, rising usually to 25 and 50 in 201 pool. Nobody pays anything if the stock ran out and the hand was void.
 
 Two rarities are worth knowing before they happen to you. A player who declares immediately after their very first draw collects only half from anybody who has not yet had a turn — they never had a chance to pack. And a player dealt thirteen cards that are already a complete valid hand may announce Hand-Rummy at their first turn instead of drawing: anyone who has already played a turn then pays double, packers still pay their usual drop penalty, and anyone yet to play pays the ordinary rate.
 
-One hand is a complete game and settles itself. For a session, the common arrangements are to fix the money value of a point and settle after every deal, to agree a number of deals and total up at the end, or to play a pool in which anybody whose running total passes 101 or 201 is out and the last player standing wins. Two conventions travel with the written formats: a hand is rounded to the nearest five, so 62 goes down as 60, and it is capped at 80, so 91 goes down as 80 too.
+One hand is a complete game and settles itself. For a session, the common arrangements are to fix the money value of a point and settle after every deal, to agree a number of deals and total up at the end, or to play a pool in which anybody whose running total reaches 101 or 201 is out and the last player standing wins. Two conventions travel with the written formats: a hand is rounded to the nearest five, so 62 goes down as 60, and it is capped at 80, so 91 goes down as 80 too.
 
 | Scores | Value | Notes |
 | --- | --- | --- |
@@ -81,8 +81,8 @@ One hand is a complete game and settles itself. For a session, the common arrang
 | Any wild card | 0 | printed jokers and every card of the turned-up rank |
 | Cards in your original life | not counted | — |
 | Every valid combination, once you have both lives | not counted | — |
-| Packing on your first turn | 10 | 20 in the online points and pool games |
-| Packing later | 40 | — |
+| Packing on your first turn | 10 | 20 in online points and 101 pool, usually 25 in 201 pool |
+| Packing later | 40 | usually 50 in 201 pool |
 | Caught by a declaration on the first draw | half rate | only for those still waiting for a first turn |
 | Caught by Hand-Rummy | double | only for players who had already taken a turn |
 | Usual cap on one hand | 80 | rounded to the nearest five first; anything above 80 is recorded as 80 |
@@ -93,13 +93,13 @@ One hand is a complete game and settles itself. For a session, the common arrang
 
 **Paplu, the bonus wild card** — As well as making every card of the turned-up rank wild, some tables promote the next card up in that same suit to a special wild card called the Paplu. It works like any other wild, but whoever ends the hand holding one collects a bonus from each opponent — 10 points is the usual figure, rising to 25 for holding two. It rewards keeping a specific card that you might otherwise have played away, which is a small and pleasant tension to add to a hand you are already trying to close.
 
-**Points, Deals and Pool** — The three ways a session gets organised, and the difference is only in how long you are committed for. Points fixes a cash value per point and settles after every single deal, which is the quickest and the easiest to join late. Deals fixes a number of hands — two or three is usual — and the lowest total at the end wins. Pool sets a ceiling of 101 or 201, knocks out anybody whose running total passes it, and runs until one player is left; it is much the longest of the three and the only one where a bad early hand really matters.
+**Points, Deals and Pool** — The three ways a session gets organised, and the difference is only in how long you are committed for. Points fixes a cash value per point and settles after every single deal, which is the quickest and the easiest to join late. Deals fixes a number of hands — two or three is usual — and the lowest total at the end wins. Pool sets a ceiling of 101 or 201, knocks out anybody whose running total reaches it, and runs until one player is left; it is much the longest of the three and the only one where a bad early hand really matters.
 
 **Only one run required** — Drop the second life and require just one straight run to validate the hand, with everything else free to be sets or ordinary runs. It makes hands close markedly faster and takes a good deal of the sting out of the scoring, since the gap between one life and two is what turns a middling hand into an expensive one. Reasonable for teaching the game, and worth being explicit about, because a player who learned it this way and a player who did not will disagree about a declaration rather than about a rule.
 
 **Tags:** classic, counting, large-group, strategy
 
-*Rules checked against: Pagat, Wikipedia, GameRules.com, Octro, DeccanRummy.*
+*Rules checked against: Pagat, Wikipedia, GameRules.com, Octro, DeccanRummy, Rummy.Global.*
 
 ---
 

@@ -165,7 +165,7 @@
     },
     {
       "name": "Liverpool Rummy",
-      "description": "Contract Rummy, seven contracts and all, with one flourish: the player to the dealer's right cuts, and cutting off exactly the number of cards the deal needs takes 50 points off their score."
+      "description": "Contract Rummy, seven contracts and all, with one flourish: the player to the dealer's right cuts, and cutting off exactly the cards needed to deal the hand plus one face-up card takes 50 points off their score."
     },
     {
       "name": "Extra deals and house contracts",
@@ -206,7 +206,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "823c2965471f4d65",
+      "prose": "234db6a36ff48864",
       "fields": [
         "decks",
         "variants[].name",

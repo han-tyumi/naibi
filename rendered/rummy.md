@@ -67,7 +67,7 @@ Ties are settled the same way under either method: if two or more players are le
 
 **Block Rummy** — The discard pile is never recycled. Once the stock is gone, the hand stops the moment somebody declines the top discard, and nobody goes out. Under the main scoring the lowest count wins the differences from each other hand; only under penalty scoring does everyone, the lowest included, write down their own count. It makes hoarding a big hand far more dangerous and speeds the game up noticeably.
 
-**Boathouse Rum** — A rummy for two to six, dealing ten cards each to two players, seven to three or four and six to five or six. Each turn you pick up a pair, either off the stock or off the discards, and throw just one, so hands grow. Bicycle also lets a sequence go round the corner, as in K-A-2, which pagat calls unusual in rummy generally, and lets players meld and lay off as they go. A stricter form gives the second card only to a player who takes the top discard, drawn from the next discard or the stock, bars the round-the-corner run and keeps every hand concealed until somebody goes out, so agree which you are playing. A player caught with cards pays the pip value of everything unmatched, an ace counting 11, and going out all at once with nothing laid down earlier doubles what the others pay.
+**Boathouse Rum** — A rummy for two to six, dealing ten cards each to two players, seven to three or four and six to five or six. Each turn you pick up a pair, either off the stock or off the discards, and throw just one, so hands grow. Bicycle also lets a sequence go round the corner, as in K-A-2, which pagat calls unusual in rummy generally, and lets players meld and lay off as they go. Gather Together Games has a stricter form: only a player who takes the top discard gets a second card, from the next discard or the stock, and nothing is laid down until a whole hand goes down at once, so agree which you are playing. A player caught with cards pays the pip value of everything unmatched, an ace counting 11, and going out all at once with nothing laid down earlier doubles what the others pay.
 
 **Knock Rummy** — Also called Poker Rum. Nothing is laid on the table during play. Instead, any player may end the hand on their turn by discarding face down and knocking, then spreading their hand. Everyone reveals, counts their unmelded cards, and the lowest count wins the difference from each of the others. A knocker who turns out not to be lowest usually pays a flat 10-point penalty to the player who is, on top of the differences, and a tie for lowest is normally judged against the knocker. Many tables also pay the knocker an agreed bonus, commonly 25, for knocking with a count of zero. The bluff is in deciding how early you dare to stop the hand.
 
@@ -75,7 +75,7 @@ Ties are settled the same way under either method: if two or more players are le
 
 **Tags:** beginner-friendly, classic, counting, family-friendly, luck, strategy
 
-*Rules checked against: Pagat, Bicycle Cards, Wikipedia, Britannica, Official Game Rules, Denexa Games.*
+*Rules checked against: Pagat, Bicycle Cards, Wikipedia, Britannica, Official Game Rules, Denexa Games, Gather Together Games.*
 
 ---
 

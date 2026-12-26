@@ -84,7 +84,7 @@ The scoring is the reason a partnership talks. Two clean canastas and a quick ex
 
 Melds hold three to seven cards; a mixed one needs only two naturals. Canastas, of seven, are natural (500), mixed with one to three wilds (300), all wild (1,000) and sevens without wilds (1,500). Open with 15 on a negative score, else 50, rising to 90, 120 and 150 from 5,000, 10,000 and 15,000. Taking the pile needs two matching naturals, or, if no wild lies buried, your unfinished meld of that rank. A wild card or three on top blocks it. Black threes meld only on going out, three or more, without wilds. No sevens may be discarded until both teams have a sevens canasta.
 
-Going out needs all four kinds; meld all, or all but one non-seven to discard, asking a partner first if you like and obeying. No partner need be in their foot. Going out scores 100. Red threes add 100 each (all eight, 1,000) for a team with a sevens canasta, else cost 100 each. Subtract cards left in hands and feet. Play to 20,000.
+Going out needs all four kinds; meld all, or all but one non-seven to discard, asking a partner first if you like and obeying. No partner need be in their foot. Going out scores 100. Red threes count 100 each, all eight 1,000, added with a sevens canasta and subtracted without one. Subtract cards left in hands and feet. Play to 20,000.
 
 **Two, three and five players** — With any count that does not split into pairs, everyone plays alone, and many groups deal larger packets — thirteen or fifteen in each of the hand and the foot — to make up for having no partner to build with. Going-out quotas are cut right down — one clean and two dirty is one published figure — because a single player cannot realistically produce the full partnership set.
 

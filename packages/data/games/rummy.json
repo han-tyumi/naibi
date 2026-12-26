@@ -116,7 +116,7 @@
     },
     {
       "name": "Boathouse Rum",
-      "description": "A rummy for two to six, dealing ten cards each to two players, seven to three or four and six to five or six. Each turn you pick up a pair, either off the stock or off the discards, and throw just one, so hands grow. Bicycle also lets a sequence go round the corner, as in K-A-2, which pagat calls unusual in rummy generally, and lets players meld and lay off as they go. A stricter form gives the second card only to a player who takes the top discard, drawn from the next discard or the stock, bars the round-the-corner run and keeps every hand concealed until somebody goes out, so agree which you are playing. A player caught with cards pays the pip value of everything unmatched, an ace counting 11, and going out all at once with nothing laid down earlier doubles what the others pay."
+      "description": "A rummy for two to six, dealing ten cards each to two players, seven to three or four and six to five or six. Each turn you pick up a pair, either off the stock or off the discards, and throw just one, so hands grow. Bicycle also lets a sequence go round the corner, as in K-A-2, which pagat calls unusual in rummy generally, and lets players meld and lay off as they go. Gather Together Games has a stricter form: only a player who takes the top discard gets a second card, from the next discard or the stock, and nothing is laid down until a whole hand goes down at once, so agree which you are playing. A player caught with cards pays the pip value of everything unmatched, an ace counting 11, and going out all at once with nothing laid down earlier doubles what the others pay."
     },
     {
       "name": "Knock Rummy",
@@ -143,7 +143,8 @@
     "Wikipedia",
     "Britannica",
     "Official Game Rules",
-    "Denexa Games"
+    "Denexa Games",
+    "Gather Together Games"
   ],
   "checked": {
     "date": "2026-12-26",
@@ -156,12 +157,13 @@
     ],
     "sources": [
       "Bicycle Cards",
+      "Gather Together Games",
       "Pagat",
       "Wikipedia"
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "8f418d49b507842b",
+      "prose": "04f71b2de1b1c68c",
       "fields": [
         "decks",
         "variants[].name",
@@ -176,6 +178,7 @@
       ],
       "sources": [
         "Bicycle Cards",
+        "Gather Together Games",
         "Pagat",
         "Wikipedia"
       ]
