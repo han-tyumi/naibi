@@ -30,10 +30,10 @@ second copy of the rules.
 | [2026-08-03](2026-08-03-three-groups.md) | Three groups, re-read after the fingerprint changed | 0 |
 | [2026-08-05](2026-08-05-background-joins-the-fingerprint.md) | Four entries whose `background` had never been compared | 0 |
 | [2026-08-06](2026-08-06-omaha.md) | `omaha`, written for this collection rather than inherited | 1 |
-| [2026-08-07](2026-08-07-three-trick-taking-entries.md) | Three trick-taking entries, written and checked in one sitting | 4 |
-| [2026-08-08](2026-08-08-fifteen-audited.md) | The pass that separated wording from fact | 8 |
+| [2026-08-07](2026-08-07-three-trick-taking-entries.md) | Three trick-taking entries, written and checked in one sitting | 3 |
+| [2026-08-08](2026-08-08-fifteen-audited.md) | The pass that separated wording from fact | 3 |
 | [2026-08-09](2026-08-09-ten-audited.md) | Rules that point the wrong way | 8 |
-| [2026-08-10](2026-08-10-ten-audited.md) | The last of the 2026-08-01 group, four re-reads, and two new entries | 15 |
+| [2026-08-10](2026-08-10-ten-audited.md) | The last of the 2026-08-01 group, four re-reads, and two new entries | 14 |
 | [2026-08-11](2026-08-11-alias-sweep.md) | Names and aliases swept against sources; no entry's rules read | 0 |
 | [2026-08-11](2026-08-11-canfield-and-klondike.md) | `canfield` and `klondike`, read together for the name they share | 10 |
 | [2026-08-11](2026-08-11-freecell-and-spider.md) | `freecell` and `spider`, on Solitaire Laboratory rather than a general-audience page | 10 |
@@ -57,9 +57,10 @@ second copy of the rules.
 | [2026-08-16](2026-08-16-nested-prose-swept-and-stamped.md) | The 31% outside `PROSE_FIELDS` compared against sources for all 80 and stamped `checked.nested`; again no fact checked | 0 |
 | [2026-09-16](2026-09-16-deal-notes-joined-the-nested-check.md) | `deal[].note` joined `nestedProse`; 30 sentences across 8 entries read against 17 source files, one verbatim run rewritten | 0 |
 | [2026-09-16](2026-09-16-the-deck-line-joined-the-nested-check.md) | `decks` joined `nestedProse`; all 80 deck lines read against 160 source files, the one REUSE judged a rank list and left, and `rummy-500`'s deal notes corrected to the sourced range | 0 |
-| [2026-12-26](2026-12-26-trick-taking-findings.md) | 21 reported rules findings in seven trick-taking entries, checked against their sources | 17 |
-| [2026-12-26](2026-12-26-poker-casino-and-bluffing-findings.md) | Thirty-four reported findings in fifteen poker, casino and bluffing games, read against their sources; not a full audit | 17 |
-| [2026-12-26](2026-12-26-rummy-and-matching-findings.md) | Eighteen reported findings across seven rummy and matching games, each checked against its cited source and fixed | 17 |
+| [2026-12-26](2026-12-26-trump-game-findings.md) | 39 reported findings in seven trump games, each read against its cited source | 24 |
+| [2026-12-26](2026-12-26-trick-taking-findings.md) | 21 reported rules findings in seven trick-taking entries, checked against their sources | 24 |
+| [2026-12-26](2026-12-26-poker-casino-and-bluffing-findings.md) | Thirty-four reported findings in fifteen poker, casino and bluffing games, read against their sources; not a full audit | 24 |
+| [2026-12-26](2026-12-26-rummy-and-matching-findings.md) | Eighteen reported findings across seven rummy and matching games, each checked against its cited source and fixed | 24 |
 
 ## The running tally
 
