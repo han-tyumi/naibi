@@ -6,7 +6,7 @@
 
 ## What was checked
 
-**11 entries, checked 2026-08-11** — the day's total across all seven records of
+**8 entries, checked 2026-08-11** — the day's total across all seven records of
 this date, for the reason [the first of them](2026-08-11-words-not-facts.md)
 sets out. This sitting read **two** entries: `freecell` and `spider`.
 

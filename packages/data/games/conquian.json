@@ -174,7 +174,7 @@
     },
     {
       "name": "Panguingue",
-      "description": "A gambling relative of Conquian, known as Pan, played for decades in card rooms across the American southwest — though its own roots are more likely Philippine than Mexican, and the kinship is a family resemblance rather than a line of descent. Four to eight players use eight 40-card packs shuffled together, 320 cards, and certain melds, called conditions, pay out in chips the moment they are laid down rather than at the end of the deal. Which runs and which sets qualify takes a thicket of rules to say, and a player who does not like their hand may fold out before play begins."
+      "description": "A gambling relative of Conquian, known as Pan, played for decades in card rooms across the American southwest — though its own roots are more likely Philippine than Mexican, and the kinship is a family resemblance rather than a line of descent. Four to eight players use eight 40-card packs shuffled together, 320 cards, and certain melds, called conditions, pay out in chips the moment they are laid down rather than at the end of the deal. Which runs and which sets qualify takes a thicket of rules to say, and a player who does not like their hand may fold out before play begins. This is only a pointer, not enough to play from: it leaves out the hand size, which melds are legal, how you go out and what each condition pays. Look up Panguingue's own rules before sitting down to it."
     }
   ],
   "difficulty": "medium",
@@ -195,7 +195,7 @@
     "David Parlett, card game histories"
   ],
   "checked": {
-    "date": "2026-08-11",
+    "date": "2026-12-26",
     "prose": "5356e6d7da50fc26",
     "fields": [
       "setup",
@@ -208,8 +208,8 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "b6f0214d99003318",
+      "date": "2026-12-26",
+      "prose": "81fd1eb363c52098",
       "fields": [
         "decks",
         "variants[].name",

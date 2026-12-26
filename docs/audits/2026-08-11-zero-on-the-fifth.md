@@ -6,7 +6,7 @@
 
 ## What was checked
 
-**11 entries, checked 2026-08-11** — as with
+**8 entries, checked 2026-08-11** — as with
 [the earlier record of the same day](2026-08-11-words-not-facts.md), that count
 is the day's rather than this sitting's, because the ledger keys on the date and
 the total has to live in whichever record sorts last. This sitting read **one**

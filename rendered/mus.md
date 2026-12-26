@@ -54,9 +54,11 @@ The showdown. When the fourth round is over the hands are revealed and the round
 
 A game is a race to forty stones and counters change hands twice over at the end of every hand.
 
-First the stakes. Whichever side wins a round takes whatever was accepted on it. A round that was bet and then folded has already paid the bettor one stone during the betting and is never compared or shown, which is why folding cheaply on grande with a hand you intend to win chica with is an ordinary piece of play rather than a surrender. The one thing a refusal does not cancel is the pares and juego bonuses: the side whose bet went unanswered still won that round, so it still collects for the combinations its two members hold, and shows them to claim them. A round everybody passed on is still compared at the showdown and pays one stone to the better hand.
+First the stakes. Whichever side wins a round takes whatever was accepted on it. A round that was bet and then folded has already paid during the betting (one stone if the first bet was refused, otherwise the stake that stood before the refused raise) and is never compared, which is why folding cheaply on grande with a hand you intend to win chica with is an ordinary piece of play rather than a surrender. What a refusal does not cancel is the bonus for the holding: the side whose bet went unanswered still won that round, so in pares and juego it still collects for the combinations its two members hold, and shows them to claim them. In punto the winning side takes one extra stone, just one for the pair, on top of an accepted bet or of the payment for a refused one. A round everybody passed on is still compared at the showdown and pays one stone to the better hand.
 
 Then the combinations, and this is the part newcomers miss entirely. Pares and juego pay for the holding itself on top of any stake, and both members of the winning side collect for their own hands separately. A partnership that takes the pares round holding a pair on one side and three alike on the other is paid for both, so a strong hand can be worth several stones with nobody having bet a thing. The scale pays most for what is hardest to hold, and juego is not ranked by size — thirty-one exactly is the best hand there is, and a hand of forty loses to one of thirty-two.
+
+Some tables make one exception, the juego real or "la real": three sevens and a ten-point card. It beats any other thirty-one, including the mano's, which nothing else can. It is far from universal, and those who play it disagree about the ten-point card: some allow any court card, others only a sota, or the sota of coins. It scores the same three stones. Agree before the first deal whether it counts and in which form.
 
 Counting. Five stones make an amarraco, usually shown by swapping five small counters for a large one, and eight amarracos — forty stones — win the game. Reaching seven of them obliges you to say dentro, warning the other side aloud that you are within five stones of the finish. A side that crosses forty stops the hand immediately, in the middle of a round if that is where it happens, so the order the rounds are settled in decides some games on its own. The best of three games is a vaca and three vacas usually take the match, though plenty of tables stop at the first vaca and call that the match.
 
@@ -71,7 +73,7 @@ The ordago is what all of this is really for. Because a single round can be made
 | Pares: duples, two pairs | 3 | four of a kind counts as two pairs |
 | Juego of exactly 31 | 3 | — |
 | Any other juego | 2 | — |
-| Punto, best hand under 31 | 1 | played only when nobody has juego |
+| Punto, best hand under 31 | 1 | played only when nobody has juego; paid on top of any accepted bet or refusal payment |
 | Minimum bet | 2 | — |
 | Bet or ordago refused | 1 or the standing bet | 1 if it was the first call of the round, else the bet it was raised over |
 | Card value: rey or 3 | 10 | — |
@@ -90,11 +92,19 @@ The ordago is what all of this is really for. Because a single round can be made
 
 **Restricted or banned signalling** — Published lists of the signs do not agree with one another and none of them claims to be complete — one has a single shrug for a punto of thirty where another distinguishes thirty, twenty-nine and twenty-eight by which shoulder is lifted. Navarre is one of many places where no signs at all are allowed in a game's opening hand. Since the entire balance of the game rests on how much information a partnership can move across the table under the opponents' noses, agreeing the list is the thing most worth doing before you sit down.
 
-**Three, five and six players** — Three or five play Encaje, also called Mus Francés: the same cards and the same four comparisons, but no partnerships, no ordago, and the object turned inside out. Everyone starts with an equal pile of stones, winning a round lets you throw stones out of the game, players drop out as they empty, and the last one still holding any is the loser. Six can play as two teams of three seated alternately, with the rules and the scoring exactly as in the four-handed game.
+**Three, five and six players** — Three or five play Encaje (Mus Francés): no partnerships or ordago, and only a loser. Everyone starts with equal stones, usually somewhere from fifteen to twenty-one, and cannot bet more than they hold.
+
+The best hand throws stones out of the game. An unbet grande or chica is worth one; unbet pares, juego or punto is worth its Mus value, punto one. If all fold to a bet, the bettor throws out one at once; if all fold to a raise, the raiser gives the previous bettor the stake that stood before it. In pares, juego and punto that winner also throws out their combination's value at the showdown.
+
+If a bet is seen, bettor and callers put the stake (or all they have) in a pot until all four rounds are bet. The weakest hand among them for that round takes it. In pares, juego or punto the strongest also throws out their combination's value. With no stones left you are out; the last player holding any, with no pot pending, loses.
+
+Six play the four-handed rules as two alternating teams of three.
+
+**Juego Real** — An optional ranking in which 7-7-7 with a ten-point card outranks every other thirty-one, whoever is mano. Which ten-point card qualifies differs from place to place, so name it before playing.
 
 **Tags:** bluffing, classic, counting, long-game, partnership, strategy
 
-*Rules checked against: Pagat, Wikipedia, Naipes Heraclio Fournier, Gambiter, Denexa Games, Ludoteka, Torofun, Bizkaia.eus.*
+*Rules checked against: Pagat, Wikipedia, Spanish Wikipedia, Naipes Heraclio Fournier, Gambiter, Denexa Games, Ludoteka, Torofun, Bizkaia.eus.*
 
 ---
 

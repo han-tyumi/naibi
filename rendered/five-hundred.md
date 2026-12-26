@@ -25,7 +25,7 @@ What you are setting up is Euchre with the lid off. The turned-up card is gone a
 
 ## Play
 
-The auction opens to the dealer's left and goes round as many times as it needs to. Pass and you are out of it for good. Everything else is a claim on a number of tricks, six at the least, played some particular way:
+The auction opens to the dealer's left and goes round as many times as it needs to (the American game allows each player a single bid; see the variants). Pass and you are out of it for good. Everything else is a claim on a number of tricks, six at the least, played some particular way:
 
 - A number and a suit. Bid eight diamonds and your side has to come home with eight of the ten tricks or better, diamonds being trump.
 - A number and no trumps. The same undertaking with no trump suit at all.
@@ -44,7 +44,7 @@ What is not orthodox is the size of the trump suit. Two cards join it and none l
 
 The joker without a trump suit to belong to needs its own set of rules, and they are worth reading before a no-trump or misère contract rather than during one:
 
-- The contractor, if holding it, may nominate a suit for it before the opening lead, and it is then simply the top card of that suit.
+- The contractor, if holding it, may (though not under the American rules) nominate a suit for it before the opening lead, and it is then simply the top card of that suit.
 - Unnominated, it belongs to no suit, beats everything, and is restricted instead. Following someone else's lead you may only play it when void in the suit led. Under a misère you must play it when void; under a no-trump contract you need not, and may keep it back.
 - You may lead the joker and name a suit that everyone else must follow. How far that privilege runs is not settled between the accounts. On the stricter reading it reaches only a suit nobody has opened yet and expires once all four have been led, the last trick of the hand excepted. The looser reading puts no limit on it at all: the joker may be led whenever you please and named into any suit, including one you hold cards in. Agree which you are playing before a no-trump contract, because it decides whether a joker in hand is a certain trick or a card you can be stuck with.
 
@@ -66,7 +66,7 @@ Fall short and the same number comes off your score instead, which is how a side
 
 The defenders score 10 a trick for every trick they take, and they score it whether the contract stood up or not. This matters more than it looks: it means defending is never wasted effort, a hopeless hand is still worth fighting for scraps in, and a side can climb most of the way to 500 on other people's contracts — only to find, where a bid is required to go out, that they still have to win one to close it.
 
-Misère pays nothing to the defenders either way. The contractor either loses every trick and takes 250 or 500, or wins one and drops the same amount.
+A misère is all or nothing for the contractor, who loses every trick and takes 250 or 500, or wins one and drops the same amount. Whether it pays anyone else depends on where you learned. In the Australian game the defenders score nothing from it either way. Under the American rules, where it is called nullo, each opponent's side scores 10 for every trick the contractor is made to take.
 
 | Scores | Value | Notes |
 | --- | --- | --- |
@@ -79,7 +79,7 @@ Misère pays nothing to the defenders either way. The contractor either loses ev
 | Open misère | 500 | outranks ten diamonds, ranks below ten hearts |
 | Slam on a contract worth under 250 | 250 instead of the bid | — |
 | Contract failed | minus its full value | — |
-| Each trick taken by the defenders | 10 | scored win or lose, but never against a misère |
+| Each trick taken by the defenders | 10 | win or lose; in a misère Australians score none, Americans 10 per trick the contractor takes |
 | Winning the game | 500 | on a hand you bid and made, where that is required; minus 500 loses outright |
 
 ## Variants
@@ -88,9 +88,19 @@ Misère pays nothing to the defenders either way. The contractor either loses ev
 
 **Five-handed** — Use the whole 52-card deck plus the joker, 53 in all, and deal ten each with the usual kitty. After discarding, a contractor playing a suit or no-trump contract either announces they are going alone against the other four, or calls a single card to find a partner by: whoever holds it plays alongside them, two against three. Which cards may be called is not settled — one account bars the joker and both bowers, another has a bower as the ordinary choice and bars trumps only at some tables — and neither is whether the holder owns up at once or keeps quiet, leaving the partnership to surface when the card is played. In some circles a contractor may also name a card they hold themselves or have already buried, which is how you play alone without announcing it. A called partner shares the contract's value or its loss, half each on one account and the full amount each on another; a contractor going alone takes all of it. Misère is played single-handed against the other four wherever it is allowed at all, and both accounts report it barred or repriced at this size as too easy for its score.
 
-**Six-handed** — Two partnerships of three, sitting alternately, playing by the four-handed rules. It wants a purpose-made 63-card pack with 11s and 12s in every suit and 13s in the red suits, ranking between the 10 and the jack — these are sold as six-handed 500 decks, and one account reports Australian players using the same pack for the four-handed game with the extras taken out. Without one, make the count up out of a second pack: its 2s, its 3s and its red 4s. Agree in advance that when the same card lands twice in a trick, the earlier of the two takes it. Under a misère both of the contractor's partners lay their hands down. Six can also be played as three pairs rather than two threes.
+**Six-handed** — Two partnerships of three, sitting alternately, playing by the four-handed rules. It wants a purpose-made 63-card pack with 11s and 12s in every suit and 13s in the red suits, ranking between the 10 and the jack — these are sold as six-handed 500 decks, and one account reports Australian players using the same pack for the four-handed game with the extras taken out. Lacking that pack, you can build its 63 cards from an ordinary one with the joker, borrowing both black and red 2s and 3s and the two red 4s from another. Agree in advance that when the same card lands twice in a trick, the earlier of the two takes it. Under a misère both of the contractor's partners lay their hands down. Six can also be played as three pairs rather than two threes.
 
 **The joker in no trumps** — How the joker behaves without a trump suit is one of the game's recognised areas of dispute, and it is the thing to agree out loud rather than discover in the middle of a 500-point contract. Two changes turn up in both accounts. The first tightens the joker: it may not be played to a suit you have already shown void in, so having thrown a spade on somebody's diamond lead you cannot come back and take a later diamond with it. One account exempts the case where the joker is the last card you hold; the other says that in exactly that position it loses the trick to the best card of the suit led. The second change loosens the lead instead, letting the joker be led to any trick at all and named into any suit you have not shown void in, whether or not that suit has been opened. Two narrower forms are also recorded. In one, the joker cannot open a trick until the final one, and serves only to take a suit you are void in. In the other, you may put it down in a given suit at your first card of that suit or at your last, and nowhere between. One account further describes tables that drop the advance nomination in no-trump contracts while keeping it available for a misère.
+
+**American rules** — Each player has exactly one chance to bid or pass. The misère is called nullo and ranks above eight spades and below eight clubs, and some tables leave it out. The deal goes three cards each, then the kitty, then four each and three each.
+
+In no trumps and nullo the joker is never assigned to a suit in advance. It is a suit of its own and wins any trick it is played to. You may follow with it only when you have none of the suit led, and you are not forced to. You may also lead it to any trick, naming the suit the others must follow, but not a suit you have already shown you are out of.
+
+Opponents of the contractor score 10 for each trick they take, whether or not the contract is made, and in a nullo 10 for each trick the contractor takes. Reaching 500 on those points wins; if the contractor gets there on the same deal, the contractor wins. Minus 500 loses.
+
+**Two-handed** — Use the 43-card pack. Each player gets ten cards in hand and, on the table, five piles of two: one card face up on top of one face down. Three cards go to the kitty. Bidding and scoring are as with four, but there is no open misère. Pagat allows a plain misère with no need for a seven bid first; Wikipedia says misère is generally not allowed.
+
+Each trick has four cards, one from each hand and one face-up card from each player's piles, following suit where possible. On the first trick the contractor leads from hand, the opponent answers from hand, then the contractor and the opponent each play a table card. After that, a winning card from the table means its owner leads the next trick from the table: both play table cards, then both play from hand, leader first each time. A winning card from a hand means its owner leads from hand: both play from hand, then both from the table. When a trick is over, turn up any card that has been uncovered.
 
 **Tags:** classic, counting, long-game, partnership, strategy
 

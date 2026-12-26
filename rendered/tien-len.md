@@ -22,26 +22,26 @@ Whoever was dealt the three of spades leads the first hand of a session, that ca
 A play is one of six shapes, and only these:
 
 - A single card.
-- A pair, two cards of the same rank.
+- A pair: two cards matching in rank.
 - A triple, three of the same rank.
 - A four of a kind.
 - A run of three or more cards in consecutive ranks, suits freely mixed.
 - A chain, three or more consecutive pairs, such as 6-6-7-7-8-8.
 
-Runs and chains climb from the three upwards, and a two may cap a run: J-Q-K-A-2 is a legal sequence in both published accounts. What nothing does is turn the corner at the ends, so a run cannot be carried on past the two into the three, and A-2-3 is not a run.
+Runs and chains climb from the three upwards, and a run stops at the ace: English and Vietnamese Wikipedia both keep twos out of it. Pagat's main rules let a two cap one instead, which is listed in the variants. Nothing turns the corner, so A-2-3 is not a run. Whether twos may sit in a chain of pairs is less settled; English Wikipedia reports that some play it.
 
-Deal and play both run clockwise. One account lets a table agree on the opposite direction before starting; nothing else in the rules depends on it.
+Deal and play run clockwise in Pagat and English Wikipedia, and Pagat lets a table agree on the opposite direction before starting. Vietnamese Wikipedia has both run anticlockwise. Nothing else in the rules depends on it.
 
 Going round the table, each player either passes or beats what is showing. A beat must be the same shape and, for runs and chains, the same length. Comparison is by the highest card in the play, and when two plays have the same top rank the suit of that top card decides. Two runs of four therefore settle on their fourth card and, if that is a nine in both, on which nine is the better suit.
 
 Passing puts you out of the round. You take no further part until the round is finished, however tempting the play that comes round afterwards. One account makes a single exception, worth settling before the deal: a chop may be played even by somebody who has already passed. When everyone still in has passed, the last player to have put cards down clears the pile away and leads again with any shape they like.
 
-Bombs, or chops. Since the two of hearts cannot be beaten by any ordinary single, the game supplies plays that break the shape-matching rule specifically to kill twos. Outside that job they are ordinary combinations: a four of a kind may be led like any other shape, and a chain of pairs the same. It is only as an answer to a two that either ignores the shape it is beating.
+Bombs, or chops. Since the two of hearts cannot be beaten by any ordinary single, the game supplies plays that break the shape-matching rule specifically to kill twos. Outside that job they are ordinary combinations: a four of a kind may be led like any other shape, and a chain of pairs the same. In Pagat and English Wikipedia it is only as an answer to a two that either ignores the shape it is beating.
 
 - A four of a kind, or a chain of three consecutive pairs or longer, beats any single two. Neither can be dropped on any other single card.
-- A chop already on the table is answered only in its own shape — quad against quad, chain against chain of equal length, higher one wins. One account puts that as a general rule — once a chop is down, its shape is the shape everyone must match, in place of whatever was originally led. Whoever lays the chop that nobody answers takes the round in the ordinary way and leads next.
-- Neither account ranks the two kinds of chop against each other, so a table that wants a four of a kind to outrank a chain of three pairs has to say so.
-- More twos demand more. A pair of twos falls to a chain of four consecutive pairs or longer, and three twos to a chain of five or longer. One account also lets a plain four of a kind take a pair of twos and the other does not, which is worth settling. The American form raises the prices instead. Against a pair of twos it wants either a chain of five pairs or two fours of a kind in neighbouring ranks; against three twos, a chain of seven or three of them. Fix the schedule before dealing, because a player holding four sevens has already made plans around it.
+- In Pagat and English Wikipedia a chop already on the table is answered only in its own shape — quad against quad, chain against chain of equal length, higher one wins. One account puts that as a general rule — once a chop is down, its shape is the shape everyone must match, in place of whatever was originally led. Whoever lays the chop that nobody answers takes the round in the ordinary way and leads next.
+- Vietnamese Wikipedia, describing the southern game, does rank the two kinds against each other: a four of a kind beats a chain of three pairs, a chain of four pairs beats a four of a kind, and a chain of five pairs beats both. There a four of a kind or a chain of four pairs may be played even by someone who has not been in the round. Say which way your table goes.
+- More twos demand more. A pair of twos falls to a chain of four consecutive pairs or longer, and three twos to a chain of five or longer. Accounts differ on whether a plain four of a kind also takes a pair of twos, which is worth settling. The American form raises the prices instead. Against a pair of twos it wants either a chain of five pairs or two fours of a kind in neighbouring ranks; against three twos, a chain of seven or three of them. Fix the schedule before dealing, because a player holding four sevens has already made plans around it.
 
 The first player to run out of cards has won, and the rest carry on playing to sort out the remaining places, right down to the player who is left holding cards when everyone else is clear. A player who has gone out is skipped in the rotation, and if they were the one who won the last round, the lead passes on to the next player still holding cards.
 
@@ -51,7 +51,7 @@ The first player to run out of cards has won, and the rest carry on playing to s
 
 ## Goal & scoring
 
-Shedding all thirteen cards first wins the hand. But the settlement both published accounts give runs the other way round, and it is worth getting straight before you play for anything: the hand runs on until only one player still holds cards, and whoever that is has lost and owes every other player the same agreed stake. Nothing is counted card by card, and second place buys nothing over third. One account puts the same rule in its friendly form — the loser buys the next round, or shuffles for the next hand, which is the same rule as the loser dealing.
+Shedding all thirteen cards first wins the hand. But the settlement Pagat and English Wikipedia give runs the other way round, and it is worth getting straight before you play for anything: the hand runs on until only one player still holds cards, and whoever that is has lost and owes every other player the same agreed stake. Nothing is counted card by card, and second place buys nothing over third. One account puts the same rule in its friendly form — the loser buys the next round, or shuffles for the next hand, which is the same rule as the loser dealing.
 
 A second scheme, given as one contributor's version, pays the winner one unit for every card each other player still holds. That one does make the gap between second and last a real one, since whoever finishes last is the player left holding the twos and broken runs nobody found a use for. Say which of the two you are playing before the first deal, because they are not close to each other.
 
@@ -61,9 +61,20 @@ A hand claimed by an instant win, where the rules allow them, normally pays a fi
 
 ## Variants
 
-**Instant wins** — Certain dealt hands are shown immediately and take the hand before a card is played. All four twos is the one both accounts give, and only as part of the American form; a table that also plays with trading drops it, since a hand could otherwise be assembled rather than dealt. Six pairs among the thirteen cards, and a dragon — a run of all twelve ranks from the three up to the ace — are given here as well and rest on neither published account, as does the ruling that only a dragon topped by a higher-suited ace answers another. Far from universal, so check before you fan your cards out in triumph.
+**Instant wins** — Certain dealt hands are shown immediately and take the hand before a card is played. All four twos is the one Pagat, English Wikipedia and Vietnamese Wikipedia share, English Wikipedia as part of the American form; a table that also plays with trading drops it, since a hand could otherwise be assembled rather than dealt. Vietnamese Wikipedia adds others, among them six pairs, five consecutive pairs, and a dragon, a run from the three up to the ace. The ruling that only a dragon topped by a higher-suited ace answers another is offered here without a source. Far from universal, so check before you fan your cards out in triumph.
 
-**Twos barred from runs** — The American form, recorded as Viet Cong or VC, keeps twos out of single sequences, so J-Q-K-A-2 stops being a run — though one account notes twos may still appear inside a chain of pairs. It strengthens the chops considerably, because a two then has no cheap way out of your hand: it has to be led and chopped, or held to the end and paid for. Note which way round this is. Both published accounts give the two capping a run as the ordinary rule, so this is the variation rather than the base.
+**Twos capping runs** — Pagat's main rules let a two end a single sequence, so J-Q-K-A-2 is a run. It weakens the chops, because a high two then has a cheap way out of your hand without ever being led on its own. English and Vietnamese Wikipedia bar it, as do some of the variations Pagat records, including the American form known as Viet Cong or VC, and this entry follows them in its main rules.
+
+**Northern game** — Vietnamese Wikipedia describes a northern style, usual from Hà Tĩnh upwards, in which suit and colour limit what may answer what. Suits run spades, clubs, diamonds, hearts from the bottom.
+
+- A single is beaten by a higher card of its own suit.
+- A pair must be of one colour, and is beaten by a higher pair of that colour.
+- A run is three or more cards of one suit, without a two, and is beaten by a higher run of that suit and length.
+- Triples are unclear: the account's table treats them alike in north and south, but its example answers in the matching suit.
+- A two can be chopped by a two of a higher suit. A four of a kind chops a single two or a pair of twos. There are no chains of consecutive pairs, and some places let a run of five or more cards chop a two.
+- You may not go out on a two. There are no instant wins and no extra penalty for never having played a card.
+
+The account does not say whether a two beats an ordinary single of another suit, so agree that first.
 
 **Chopping out of turn** — Many groups let a bomb be dropped the moment a two is played rather than waiting for the player's proper turn, with the rotation then resuming from whoever chopped. It makes leading a two a considerably more nervous act and speeds the hand up. Tables that require bombs to be played in turn get a slower, more positional game in which the order of seats matters a great deal.
 
@@ -75,7 +86,7 @@ A hand claimed by an instant win, where the rules allow them, normally pays a fi
 
 **Tags:** betting, classic, counting, strategy, two-player
 
-*Rules checked against: Pagat, Wikipedia, Gambiter, Cool Old Games, Cats at Cards, Game Rules, CardRules+, Play Party Game, Everything2, Great Group Games.*
+*Rules checked against: Pagat, Wikipedia, Vietnamese Wikipedia, Gambiter, Cool Old Games, Cats at Cards, Game Rules, CardRules+, Play Party Game, Everything2, Great Group Games.*
 
 ---
 

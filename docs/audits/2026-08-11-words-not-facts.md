@@ -6,7 +6,7 @@
 
 ## What was checked
 
-**11 entries, checked 2026-08-11** — that count is the day's, not this sitting's,
+**8 entries, checked 2026-08-11** — that count is the day's, not this sitting's,
 and it needs saying plainly. This sitting read three entries: `conquian`,
 `dou-dizhu` and `piquet`. `whist` and `pitch` were read earlier the same day and
 have [their own record](2026-08-11-whist-and-pitch.md); the ledger keys on the

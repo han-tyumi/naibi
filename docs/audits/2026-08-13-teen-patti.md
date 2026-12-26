@@ -6,7 +6,7 @@
 
 ## What was checked
 
-**6 entries, checked 2026-08-13** — the day's total across all four records of the
+**5 entries, checked 2026-08-13** — the day's total across all four records of the
 date. The day ran [`pyramid` and `clock`](2026-08-13-pyramid-and-clock.md),
 [`speed` and `fan-tan`](2026-08-13-speed-and-fan-tan.md),
 [`tien-len`](2026-08-13-tien-len.md), and this sitting, which read **`teen-patti`

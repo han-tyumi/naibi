@@ -6,7 +6,7 @@
 
 ## What was checked
 
-**3 entries, checked 2026-08-14** — the day's total across both records of the
+**2 entries, checked 2026-08-14** — the day's total across both records of the
 date, not this sitting's, which read the two entries below. A later sitting the
 same day took [`koi-koi`](2026-08-14-koi-koi.md) and emptied the 2026-08-03 pass;
 that file sorts last, so it is the one the ledger test reads the count from, and

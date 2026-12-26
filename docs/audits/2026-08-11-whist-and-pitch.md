@@ -6,7 +6,7 @@
 
 ## What was checked
 
-**2 entries, checked 2026-08-11** — `whist` and `pitch`, both read against two
+**1 entry, checked 2026-08-11** — `whist` and `pitch`, both read against two
 sources with the source text open, both previously carrying a 2026-08-03 stamp
 from a pass that compared wording and never checked facts. **Two audited, two
 faulty, twenty-two wrong or unsupported statements between them.**
