@@ -28,6 +28,12 @@ release procedure is in
 
 ## [Unreleased]
 
+## [0.15.4] — 2026-12-26
+
+### Fixed
+
+- correct the trump game rules against their sources (#73)
+
 ## [0.15.3] — 2026-12-26
 
 ### Fixed
@@ -501,7 +507,8 @@ than served out of the default branch.
 - A difficulty the filter could not rank passed every difficulty filter, because
   `undefined > undefined` is false whichever way round it is written.
 
-[Unreleased]: https://github.com/han-tyumi/naibi/compare/v0.15.3...HEAD
+[Unreleased]: https://github.com/han-tyumi/naibi/compare/v0.15.4...HEAD
+[0.15.4]: https://github.com/han-tyumi/naibi/compare/v0.15.3...v0.15.4
 [0.15.3]: https://github.com/han-tyumi/naibi/compare/v0.15.2...v0.15.3
 [0.15.2]: https://github.com/han-tyumi/naibi/compare/v0.15.1...v0.15.2
 [0.15.1]: https://github.com/han-tyumi/naibi/compare/v0.15.0...v0.15.1
