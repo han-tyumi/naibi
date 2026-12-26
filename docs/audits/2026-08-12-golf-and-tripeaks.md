@@ -6,8 +6,8 @@
 
 ## What was checked
 
-**8 entries, checked 2026-08-12** — the day's total across all six records of
-the date, not this sitting's. This sitting read `golf` and `tripeaks`; the day's other six are in
+**6 entries, checked 2026-08-12** — the day's total across all six records of
+the date, not this sitting's. This sitting read `golf` and `tripeaks`; the day's other five are in
 [the Yukon and Forty Thieves record](2026-08-12-yukon-and-forty-thieves.md),
 [the Beggar-My-Neighbour and Egyptian Ratscrew record](2026-08-12-beggar-and-ratscrew.md),
 [the Tarneeb and Twenty-Nine record](2026-08-12-tarneeb-and-twenty-nine.md),
@@ -19,6 +19,12 @@ the date, not this sitting's. This sitting read `golf` and `tripeaks`; the day's
 
 `red-dog` has since been re-stamped 2026-12-26 and is counted in
 [that day's record](2026-12-26-poker-casino-and-bluffing-findings.md), not in this total.
+
+`beggar-my-neighbour` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.
+
+`tripeaks` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.
 
 **Two audited, two faulty, seventeen wrong or unsupported statements between
 them** — nine in `golf` and eight in `tripeaks`, the last of which neither entry

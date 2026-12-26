@@ -1,7 +1,8 @@
 # 2026-12-26 — Trick-taking entries: 21 reported rules findings
 
-**24 entries, checked 2026-12-26** — the day's total across all four records of
+**35 entries, checked 2026-12-26** — the day's total across all five records of
 the date, not this sitting's. The others are in the
+[shedding and solitaire record](2026-12-26-shedding-and-solitaire-findings.md), the
 [poker, casino and bluffing record](2026-12-26-poker-casino-and-bluffing-findings.md), the
 [rummy and matching record](2026-12-26-rummy-and-matching-findings.md) and the
 [trump game record](2026-12-26-trump-game-findings.md).

@@ -6,7 +6,7 @@
 
 ## What was checked
 
-**10 entries, checked 2026-08-11** — the day's total, not this sitting's, for the
+**7 entries, checked 2026-08-11** — the day's total, not this sitting's, for the
 reason [the first record of the day](2026-08-11-words-not-facts.md) sets out: the
 ledger keys on the date, so the total lives in whichever record sorts last, and
 every 2026-08-11 record states it. This sitting read **two** entries, `canfield`
@@ -14,6 +14,15 @@ and `klondike`, deliberately together.
 
 `pitch` has since been re-stamped 2026-12-26 and is counted in
 [that day's record](2026-12-26-trick-taking-findings.md), not in this total.
+
+`dou-dizhu` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.
+
+`klondike` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.
+
+`spider` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.
 
 **Two audited, two faulty, sixteen wrong or unsupported statements** — nine in
 `canfield`, seven in `klondike`.
