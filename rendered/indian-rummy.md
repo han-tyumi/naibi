@@ -46,7 +46,7 @@ Declaring requires two runs among your thirteen cards, no fewer, with a straight
 
 Winning is declared, not built up to. Having drawn, you discard your fourteenth card, say "Rummy" and lay all thirteen out for inspection.
 
-A declaration that does not hold up costs the declarer the full 80 in the online rule sets. What happens next differs: in one version that player is out of the deal and the rest play on until somebody declares validly, in another the deal ends there with the declarer as its loser.
+A declaration that does not hold up costs the declarer the full 80 in the online rule sets. What happens next differs: in Octro's version that player is out of the deal and the rest play on until somebody declares validly, in Wikipedia's the deal ends there with the declarer as its loser.
 
 If the stock runs out and the turn in which the last card was taken ends with nobody having declared, the hand is void and nobody wins anything.
 

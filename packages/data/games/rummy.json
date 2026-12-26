@@ -116,7 +116,7 @@
     },
     {
       "name": "Boathouse Rum",
-      "description": "A rummy for two to six, dealing ten cards each to two players, seven to three or four and six to five or six. Each turn you pick up a pair, either off the stock or off the discards, and throw just one, so hands grow. Bicycle also lets a sequence go round the corner, as in K-A-2, which pagat calls unusual in rummy generally, and lets players meld and lay off as they go. Gather Together Games has a stricter form: only a player who takes the top discard gets a second card, from the next discard or the stock, and nothing is laid down until a whole hand goes down at once, so agree which you are playing. A player caught with cards pays the pip value of everything unmatched, an ace counting 11, and going out all at once with nothing laid down earlier doubles what the others pay."
+      "description": "A rummy for two to six, dealing ten cards each to two players, seven to three or four and six to five or six. Each turn you pick up a pair, either off the stock or off the discards, and throw just one, so hands grow. Bicycle also lets a sequence go round the corner, as in K-A-2, which pagat calls unusual in rummy generally, and lets players meld and lay off as they go. Gather Together Games has a stricter form: only a player who takes the top discard gets a second card, from the next discard or the stock, and nothing is laid down until a whole hand goes down at once, so agree which you are playing. Under Bicycle's scoring a player caught with cards pays the pip value of everything unmatched, an ace counting 11, and going out all at once with nothing laid down earlier doubles what the others pay; Gather Together Games instead scores one point for each unmatched card."
     },
     {
       "name": "Knock Rummy",
@@ -163,7 +163,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "04f71b2de1b1c68c",
+      "prose": "31447fc8b7a5d4da",
       "fields": [
         "decks",
         "variants[].name",
