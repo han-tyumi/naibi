@@ -95,7 +95,7 @@
   "variants": [
     {
       "name": "Four-Card Golf",
-      "description": "Known to some players as Turtle; Polish Polka and Polish Poker name Golf in general rather than this version in particular. Each player gets a two-by-two square with two cards turned up, so there are two columns of two to pair instead of three, and hands are short and sharp. The knock below is most often used with this version rather than waiting for somebody to expose all four cards, since with four cards the hand would otherwise be over before anyone had a chance to react. It is the usual choice when you want several quick holes rather than a long game."
+      "description": "Known to some players as Turtle; Polish Polka and Polish Poker name Golf in general rather than this version in particular. Each player gets a two-by-two square, so there are two columns of two instead of three. Two accounts play it differently, so choose before dealing. In one, all four cards stay face down: before the first turn you look, once and in private, at the two nearest you, every replacement goes in face down, so the grid is held in memory, and a knock is what ends the hand, after which each other player has one more turn; no pair cancels unless the table adds that. The other turns two cards face up before play, as the six-card game does, and also ends on a knock. Hands are short and sharp either way, which makes it the usual choice for several quick holes rather than a long game. Cabo, Cambio, Pablo and Cactus are relatives of the face-down game that give certain cards powers; they are named here only as a pointer."
     },
     {
       "name": "Nine-Card Golf",
@@ -150,8 +150,8 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "c372352f3cb840b8",
+      "date": "2026-12-26",
+      "prose": "a9d47d966d66f9be",
       "fields": [
         "decks",
         "variants[].name",

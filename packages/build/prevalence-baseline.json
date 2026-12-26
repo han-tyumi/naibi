@@ -55,8 +55,8 @@
    "dcffb3d6a1669c30"
   ],
   "bs": [
-   "35cbd3539d3e9a39",
    "3de790637c379817",
+   "6f7401f37044680c",
    "91c9cd2edf29ab02"
   ],
   "canasta": [
@@ -207,7 +207,6 @@
    "10f4853e7ddf2dbd",
    "38e3c3f421be6485",
    "4751a01cefe8b2bc",
-   "818492487886567d",
    "da08f780cb13ba15"
   ],
   "hand-and-foot": [
@@ -285,7 +284,6 @@
    "254e33c8d2f0d1db"
   ],
   "omaha": [
-   "00fb6d88402416ab",
    "3093369f4c389a30",
    "3ec583d697d25111",
    "4cc566baea369ced",
@@ -338,7 +336,7 @@
   ],
   "red-dog": [
    "58a2ea0fa81713c3",
-   "bddd6bda24e83983"
+   "5c581f6dc9895656"
   ],
   "rummy": [
    "2c0d666bb9c167d7",
@@ -444,10 +442,10 @@
    "b1a1384e1e3c938e"
   ],
   "texas-holdem": [
-   "0ab685f6e2634c8b",
    "5dffbace540917fa",
    "bc22d0d41151fda9",
    "debbd44c366a271a",
+   "df57064cdfadbf36",
    "e482a6b76912b175"
   ],
   "three-card-poker": [
