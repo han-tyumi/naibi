@@ -90,7 +90,7 @@ There is no target score. Play an agreed number of hands, or an agreed length of
 
 **Six, seven and eight-handed** — The same thirty-two cards, ranks and card points, with smaller hands. The jack of diamonds picks out a partner at six and seven.
 
-- Six: five cards each and two in the blind. Whoever was dealt the jack of diamonds plays alongside the picker. Pagat adds a second partner, the player at the picker's right, for three against three; if the picker or that player holds the jack it is two against four. Wikipedia's simplest form is always two against four, and a picker who finds the jack in the blind may call a higher one.
+- Six: five cards each and two in the blind. Whoever was dealt the jack of diamonds plays alongside the picker. Pagat adds a second partner, the player at the picker's right, for three against three; if the picker or that player holds the jack it is two against four. Wikipedia's simplest form is two against four, and lets a picker who finds the jack in the blind call a higher one.
 - Seven: four cards each and four in the blind. In the simpler form the picker takes all four, buries four and plays with whoever holds the jack of diamonds. Pagat instead has the picker take two and roll a die to choose a second partner, counting clockwise, who takes the other two; each of them buries two. If the picker or that partner holds the jack, it is two against five.
 - Eight: four cards each and no blind, so nobody picks. The holders of the two black queens are partners, or in another form the first two players to play a queen. That pair scores as picker and partner. Neither account says what happens if one player is dealt both black queens, so settle it first.
 
