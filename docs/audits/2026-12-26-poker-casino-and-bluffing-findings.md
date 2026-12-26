@@ -6,9 +6,11 @@
 
 ## What was checked
 
-**10 entries, checked 2026-12-26** — the day's total across both records of
-the date, not this sitting's. The other six are in the
-[trick-taking record](2026-12-26-trick-taking-findings.md).
+**24 entries, checked 2026-12-26** — the day's total across all four records of
+the date, not this sitting's. The others are in the
+[rummy and matching record](2026-12-26-rummy-and-matching-findings.md), the
+[trick-taking record](2026-12-26-trick-taking-findings.md) and the
+[trump game record](2026-12-26-trump-game-findings.md).
 This sitting re-stamped four: `five-card-draw`, `red-dog`,
 `three-card-poker` and `truco`, whose main sections changed.
 
