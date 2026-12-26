@@ -92,7 +92,7 @@ The ordago is what all of this is really for. Because a single round can be made
 
 **Restricted or banned signalling** — Published lists of the signs do not agree with one another and none of them claims to be complete — one has a single shrug for a punto of thirty where another distinguishes thirty, twenty-nine and twenty-eight by which shoulder is lifted. Navarre is one of many places where no signs at all are allowed in a game's opening hand. Since the entire balance of the game rests on how much information a partnership can move across the table under the opponents' noses, agreeing the list is the thing most worth doing before you sit down.
 
-**Three, five and six players** — Three or five play Encaje (Mus Francés): no partnerships or ordago, and only a loser. Everyone starts with equal stones, usually somewhere from fifteen to twenty-one, and cannot bet more than they hold.
+**Three, five and six players** — Three or five play Encaje (Mus Francés): no partnerships or ordago, and only a loser. Everyone starts with equal stones, usually somewhere from fifteen to twenty-one, and cannot bet more than they hold. Before starting, choose the deal: four cards with mus as usual, or five, each discarding one face down, with no mus.
 
 The best hand throws stones out of the game. An unbet grande or chica is worth one; unbet pares, juego or punto is worth its Mus value, punto one. If all fold to a bet, the bettor throws out one at once; if all fold to a raise, the raiser gives the previous bettor the stake that stood before it. In pares, juego and punto that winner also throws out their combination's value at the showdown.
 

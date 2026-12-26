@@ -64,7 +64,7 @@
   "variants": [
     {
       "name": "Bid Whist",
-      "description": "The American partnership game built on whist. Both jokers join the pack as a big and a little joker, each player is dealt 12 cards and six go face down as the kitty. Bids run from 3 to 7 tricks above six. From the dealer's left each has one turn to pass or bid higher; after three passes the dealer must bid. A bid is uptown, with the ranks in their usual order, or downtown, with the 2 just below the ace and the king weakest; at the same number the two are equal, and a no-trump bid outranks both. The winner names trump, or in no-trump then chooses uptown or downtown. Trumps run big joker, little joker, then the suit. In no-trump the jokers win nothing and can be played only when void of the suit led (a joker led lets the next player lead the suit), and the score is doubled, made or set. The high bidder takes the kitty into hand and buries six cards face down, which count for the bidders as a thirteenth book. A made contract scores 1 per trick above six; a set one loses the bid. Defenders normally score nothing. Game is 7 points, and a side driven to minus 7 loses outright."
+      "description": "The American partnership game built on whist. Both jokers join the pack as a big and a little joker, each player is dealt 12 cards and six go face down as the kitty. Bids run from 3 to 7 tricks above six. From the dealer's left each has one turn to pass or bid higher; after three passes the dealer must bid. A bid is uptown, with the ranks in their usual order, or downtown, with the 2 just below the ace and the king weakest; at the same number the two are equal, and a no-trump bid outranks both. The winner names trump, or in no-trump then chooses uptown or downtown. Trumps run big joker, little joker, then the suit. In no-trump the jokers win nothing and can be played only when void of the suit led (a joker led lets the next player lead the suit), and the score is doubled, made or set. The high bidder takes the kitty into hand and buries six cards face down, which count for the bidders as a thirteenth book. The high bidder then leads to the first trick. A made contract scores 1 per trick above six; a set one loses the bid. Defenders normally score nothing. Game is 7 points, and a side driven to minus 7 loses outright."
     },
     {
       "name": "Knock-Out Whist",
@@ -118,7 +118,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "2391e89bd6db7161",
+      "prose": "05476e49a7367902",
       "fields": [
         "decks",
         "variants[].name",

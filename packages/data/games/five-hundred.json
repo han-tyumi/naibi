@@ -223,7 +223,7 @@
         "min": 2,
         "max": 2
       },
-      "description": "Use the 43-card pack. Each player gets ten cards in hand and, on the table, five piles of two: one card face up on top of one face down. Three cards go to the kitty. Bidding and scoring are as with four, but there is no open misère. Pagat allows a plain misère with no need for a seven bid first; Wikipedia says misère is generally not allowed.\n\nEach trick has four cards, one from each hand and one face-up card from each player's piles, following suit where possible. On the first trick the contractor leads from hand, the opponent answers from hand, then the contractor and the opponent each play a table card. After that, a winning card from the table means its owner leads the next trick from the table: both play table cards, then both play from hand, leader first each time. A winning card from a hand means its owner leads from hand: both play from hand, then both from the table. When a trick is over, turn up any card that has been uncovered."
+      "description": "Use the 43-card pack. Each player gets ten cards in hand and, on the table, five piles of two: one card face up on top of one face down. Three cards go to the kitty, which the contractor exchanges with the hand only, never with the table piles. Bidding and scoring are as with four, but there is no open misère. Pagat allows a plain misère with no need for a seven bid first; Wikipedia says misère is generally not allowed.\n\nEach trick has four cards, one from each hand and one face-up card from each player's piles, following suit where possible. On the first trick the contractor leads from hand, the opponent answers from hand, then the contractor and the opponent each play a table card. After that, a winning card from the table means its owner leads the next trick from the table: both play table cards, then both play from hand, leader first each time. A winning card from a hand means its owner leads from hand: both play from hand, then both from the table. When a trick is over, turn up any card that has been uncovered."
     }
   ],
   "difficulty": "complex",
@@ -255,7 +255,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "6e0154317afe69bc",
+      "prose": "8904f5d6d15e4f10",
       "fields": [
         "decks",
         "variants[].name",

@@ -246,7 +246,7 @@
         "min": 2,
         "max": 2
       },
-      "description": "There is no blind and no partner, and each player gets sixteen cards: four held in the hand, and four piles on the table, each two cards face down with one face up on top. The player who did not deal leads. A trick is one card from each, played from the hand or from the top of a pile, under the usual rules for following suit. When a face-up card has been used, turn over the one beneath it after the trick. The winner leads again, and 61 card points wins. Wikipedia records other layouts, with eight in hand and four piles of two, or every card on the table in piles of two. The accounts set out no scoring, so agree one."
+      "description": "There is no blind and no partner, and each player gets sixteen cards: four held in the hand, and four piles on the table, each two cards face down with one face up on top. The player who did not deal leads. A trick is one card from each, played from the hand or from the top of a pile, under the usual rules for following suit. When a face-up card has been used, turn over the one beneath it after the trick. The winner leads again, and 61 card points wins. Wikipedia records other layouts, with eight in hand and four piles of two, or every card on the table in piles of two. The accounts set out no scoring and do not settle a 60-60 split, so agree both."
     },
     {
       "name": "Leasters",
@@ -291,7 +291,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "fb07374eae51ddb4",
+      "prose": "63c6577da0c4b669",
       "fields": [
         "decks",
         "variants[].name",
