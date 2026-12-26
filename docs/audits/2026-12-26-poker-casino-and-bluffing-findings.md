@@ -6,7 +6,10 @@
 
 ## What was checked
 
-**4 entries, checked 2026-12-26**: `five-card-draw`, `red-dog`,
+**10 entries, checked 2026-12-26** — the day's total across both records of
+the date, not this sitting's. The other six are in the
+[trick-taking record](2026-12-26-trick-taking-findings.md).
+This sitting re-stamped four: `five-card-draw`, `red-dog`,
 `three-card-poker` and `truco`, whose main sections changed.
 
 Eleven more had only variant or scoring-table prose changed and carry the date

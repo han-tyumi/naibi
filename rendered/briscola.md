@@ -33,17 +33,17 @@ Each side keeps its won tricks in a face-down pile and leaves them alone until t
 
 ## Play
 
-The player on the dealer's right leads to the first trick, and thereafter whoever won the last trick leads to the next.
+The opening lead belongs to the player on the dealer's right; after that, each trick's winner starts the next.
 
 Then comes the rule that makes Briscola what it is: there is no obligation to follow suit, ever. Whatever is led, you may answer with any card in your hand. Nobody is ever squeezed into throwing away a good card, so every trick is a free choice between spending a counter and hoarding it.
 
-A trick is won by the highest trump played to it. With no trump in it, the trick falls to whoever played highest in whatever suit was led, and cards of the two or three suits that are neither trump nor the led suit cannot win it no matter how high they rank — a discarded ace off-suit takes nothing and gives away eleven points to whoever does win. The winner turns the trick face down onto their pile.
+Any trump beats the plain cards, and the biggest trump takes the trick. With no trump in it, the trick falls to whoever played highest in whatever suit was led, and cards of the two or three suits that are neither trump nor the led suit cannot win it no matter how high they rank — a discarded ace off-suit takes nothing and gives away eleven points to whoever does win. The winner turns the trick face down onto their pile.
 
 Drawing keeps hands at three. A completed trick is followed by a round of replenishment, one card to everybody: it opens with whoever took the trick and travels counter-clockwise from there. Every player count that uses a stock divides the remainder evenly, so no round of drawing runs dry partway through and nobody is left a card short. It is that final round which strips the pile down to the exposed trump, so the trump card falls to whoever sits last in the drawing order — with two players, the one who has just lost the trick. From then on nothing is replaced, so every deal ends with three drawless tricks in which the whole remaining pack is, in principle, knowable. Counting what has already gone is where the game stops being luck.
 
 The hand ends when everybody has run out of cards.
 
-Partnerships. Most tables let partners help each other along in one of two ways, and the first trick is played in silence under either. One way is an agreed set of facial signals — segni — flashed when the opponents are not looking, each standing for one high trump: lips stretched over the teeth for the ace, the mouth pulled to one side for the three, a glance upward for the king, the tip of the tongue for the horse, a shrugged shoulder for the jack. The other, reported around Rome, is a limited vocabulary of questions and orders belonging to whoever leads the trick: you may ask a partner whether they hold low trumps, whether they hold high ones, whether they hold an ace or three outside trumps, or whether they can take the trick without trumping, and you may instruct them to do any of those things. What you may not ask about is the ace or the three of trumps themselves. Some groups allow neither, so decide before the first deal which kind of table you are at.
+Partnerships. Most tables let partners help each other along in one of two ways, and the first trick is played in silence under either. One way is an agreed set of facial signals — segni — flashed when the opponents are not looking, each standing for one high trump: lips stretched over the teeth for the ace, the mouth pulled to one side for the three, a glance upward for the king, the tip of the tongue for the horse, a shrugged shoulder for the jack, though Wikipedia swaps those last two. The other, reported around Rome, is a limited vocabulary of questions and orders belonging to whoever leads the trick: you may ask a partner whether they hold low trumps, whether they hold high ones, whether they hold an ace or three outside trumps, or whether they can take the trick without trumping, and you may instruct them to do any of those things. What you may not ask about is the ace or the three of trumps themselves. Some groups allow neither, so decide before the first deal which kind of table you are at.
 
 At five players the arithmetic stops working and the game turns into a different one, in which the whole pack is dealt out, there is no stock, and the trump suit is settled by auction.
 
@@ -53,11 +53,11 @@ At five players the arithmetic stops working and the game turns into a different
 
 The object is to capture point cards in tricks. When the last trick is over, each side gathers everything it won and adds up the values, and the totals must come to 120 between them — if they do not, a card has gone astray and the count has to be done again. That figure holds at three and six players as well, because the twos pulled out to make the pack divide are worth nothing.
 
-Sixty-one takes the deal. There is no bonus for taking more, and the winner of a deal wins it exactly as much with 61 as with 120. A dead-level 60 apiece is a draw and neither side gets anything for it.
+Sixty-one takes the deal. In the usual game there is no bonus for taking more. Wikipedia records a variation that pays extra game points for 91 and for 120, and pagat one that plays to 120 card points over more than one deal. A dead-level 60 apiece is a draw and neither side gets anything for it.
 
 One deal is a short game, so tables usually play a match: best of three deals, or best of five, with a drawn deal counted to nobody and replayed. Some groups instead keep a running tally of deals won and stop at an agreed figure. At three players, where there are no partnerships, the highest of the three totals takes the deal — 61 is not needed and often not reached, since the same 120 is split three ways. One published scheme scores the three-handed game differently again, awarding a game point to each player who passes 40, two if only one player manages it, and three for taking all 120.
 
-Because at two, four and six players 61 is the only threshold, the endgame is not about squeezing out extra points but about knowing when you are already safe. Once your pile is past 60 you can afford to throw the rest away, and a good player who is behind will hold aces back rather than spend them on tricks that do not close the gap.
+Where 61 is the only threshold, the endgame is not about squeezing out extra points but about knowing when you are already safe. Once your pile is past 60 you can afford to throw the rest away, and a good player who is behind will hold aces back rather than spend them on tricks that do not close the gap.
 
 | Scores | Value | Notes |
 | --- | --- | --- |
@@ -71,7 +71,9 @@ Because at two, four and six players 61 is the only threshold, the endgame is no
 
 ## Variants
 
-**Briscola Chiamata** — The five-handed game, also met as Briscola Bastarda, Briscola Assassina or Briscolone. All forty cards are dealt out, eight each, with no stock and no turned trump. The auction is for the right to call a partner, and it runs downwards: bidders name a rank only and never a suit, each bid must be lower than the last, and the auction goes to whoever will settle for the weakest partner. The winner then names the trump suit, and whoever holds the called card in that suit is their partner — silently, so for the first few tricks nobody is sure who they are helping. Bidding as far down as the two turns the auction into a points auction instead, each bid promising more than the last. The caller's side must take 61 card points, or whatever higher figure was bid; the other three win by holding them to 60. A caller who names a card in their own hand plays alone against four, and wins or loses double for it.
+**Briscola Chiamata** — Five-handed, also met as Briscola Bastarda, Briscola Assassina or Briscolone. All forty cards are dealt, eight each: no stock, no turned trump. The auction, for the right to call a partner, runs downwards: bidders name a rank only, never a suit, each lower than the last, so it goes to whoever will settle for the weakest partner. The winner then names trumps, and whoever holds the called card in that suit is silently their partner. Bidding past the two turns it into a points auction, each bid higher than the last. The caller's side must take 61 card points, or whatever higher figure was bid. A caller who names a card from their own hand plays alone against four. Whoever called, the opening lead comes from the dealer's right.
+
+Score game points, plus for winners, minus for losers: with a partner the caller has 2 at stake and everyone else 1; alone, the caller has 4 and each opponent 1. For points bids pagat doubles this from 71 to 80, triples it from 81 to 90, takes it four times from 91 to 100 and five times above; Italian Wikipedia doubles above 70, triples above 81, and so on. A sweep doubles again: all eight tricks for pagat, all 120 points for Italian Wikipedia.
 
 **Briscola Scoperta** — Open Briscola. Every hand is dealt face up and the stock is turned so that the next card to be drawn is visible too. All the hidden information disappears and the game becomes a pure calculation exercise, which makes it excellent for teaching a beginner what the discards are actually costing them.
 
@@ -83,7 +85,7 @@ Because at two, four and six players 61 is the only threshold, the endgame is no
 
 **Tags:** classic, counting, family-friendly, partnership, quick, strategy, two-player
 
-*Rules checked against: Pagat, Wikipedia, Board Game Arena, Denexa Games, Gambiter, Official Game Rules.*
+*Rules checked against: Pagat, Wikipedia, Board Game Arena, Denexa Games, Gambiter, Official Game Rules, Italian Wikipedia.*
 
 ---
 
