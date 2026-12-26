@@ -182,7 +182,7 @@
   "variants": [
     {
       "name": "Perevodnoy Durak (passing on)",
-      "description": "The best-known variation, and the one that most changes how a bout feels. Instead of beating the attack or picking it up, a defender who can match the attacking card's rank may lay that match beside it and shove the whole attack sideways onto the next player, who becomes the defender. That player may add a further matching card and pass it on again. With one card added each time, a lone attack reaches the third player as two cards and the fourth as three; at a table of four, one more pass sends all four back to whoever started it. Two things stop a transfer: the new defender may not be left with fewer cards in hand than the attack would contain, and once any attack card has been beaten the attack can no longer move. A further form lets a defender transfer by merely showing a trump of the matching rank, keeping the card. Always played as individuals, never in partnerships."
+      "description": "The best-known variation, and the one that most changes how a bout feels. Instead of beating the attack or picking it up, a defender who can match the attacking card's rank may lay that match beside it and shove the whole attack sideways onto the next player, who becomes the defender. That player may add a further matching card and pass it on again. With one card added each time, a lone attack reaches the third player as two cards and the fourth as three; at a table of four, one more pass sends all four back to whoever started it. Two things stop a transfer: the new defender may not be left with fewer cards in hand than the attack would contain, and once any attack card has been beaten the attack can no longer move. A variation reported from Kyiv lifts that for later throw-ins: a defender who has already beaten some cards may still pass the fresh ones on, while those beaten stay beaten and count towards the six. A further form lets a defender transfer by merely showing a trump of the matching rank, keeping the card. Always played as individuals, never in partnerships."
     },
     {
       "name": "Team Durak",
@@ -230,7 +230,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "15a47a4acd3cb52f",
+      "prose": "613d8ef1c7abe6b3",
       "fields": [
         "decks",
         "variants[].name",

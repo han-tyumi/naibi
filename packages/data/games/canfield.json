@@ -123,7 +123,7 @@
   "variants": [
     {
       "name": "Storehouse",
-      "description": "Also called Reserve or Thirteen Up, and much the kindest member of the family. Take the four twos out before dealing and set them up as the foundations, so the base rank is fixed and all four piles are open from the first move — which removes the thing that strangles most Canfield deals. Foundations build up in suit as usual, but the tableau builds down in suit too rather than by alternating colours. The stock turns one card at a time. Several rule sets give you two redeals, for three passes in all, while another account stops after two passes, which is the harder game. On that stricter footing the ceiling is lower than Canfield's, at around 44 percent winnable, yet in practice it is reported to be much the easier game to win, probably thanks to having all four foundations from the start."
+      "description": "Also called Reserve or Thirteen Up, and much the kindest member of the family. Take the four twos out before dealing and set them up as the foundations, so the base rank is fixed and all four piles are open from the first move — which removes the thing that strangles most Canfield deals. Foundations build up in suit as usual, but the tableau builds down in suit too rather than by alternating colours. The stock turns one card at a time. Several rule sets give you two redeals, for three passes in all, while another account stops after two passes, which is the harder game. Wikipedia puts the winnable ceiling at around 44 percent, lower than Canfield's, yet says that in practice Storehouse is much the easier game, probably thanks to having all four foundations from the start."
     },
     {
       "name": "Rainbow",
@@ -176,7 +176,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "9dc053d428b3125c",
+      "prose": "b3fdad8c565d9d94",
       "fields": [
         "decks",
         "variants[].name",
