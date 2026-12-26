@@ -157,11 +157,15 @@
     },
     {
       "name": "Zioncheck",
-      "description": "The 1930s American ancestor of the whole family, invented by Ruth Armson, and shorter than what grew out of it: six contracts rather than seven. It is more of a curiosity now than a game anybody organises an evening around, but the fixed-contract idea starts here, and everything else in this group is a tidied-up version of it."
+      "description": "A 1930s American forerunner of the family, credited to Ruth Armson, with six contracts rather than seven. This entry is only a pointer: the sources read here do not list the six, so it cannot be played from this text."
     },
     {
-      "name": "Progressive and Liverpool Rummy",
-      "description": "Two relatives that pull in opposite directions. Progressive Rummy keeps eleven cards a deal but runs to fifteen contracts rather than seven, climbing as far as five runs of three, with twos wild alongside the jokers and buying allowed only in the later deals — an evening's game rather than an hour's. Liverpool Rummy is Contract Rummy almost unchanged, with one flourish: the player to the dealer's right cuts before the deal, and cutting off exactly the number of cards the deal requires takes fifty points off their score."
+      "name": "Progressive Rummy",
+      "description": "Two packs and four jokers, 108 cards, 11 dealt every time, with twos wild as well as jokers. Its fifteen contracts in order: two sets of three; a set of three and a run of four; two sets of four; two runs of four; two sets of three and a run of four; a set of four and a run of five; two sets of five; two runs of five; four sets of three; three runs of four; three sets of four; five runs of three; five sets of three; a set of five, a run of five and a pair; two sets of three and a run of five. A set may repeat identical cards, a meld may hold any number of wilds, melded wilds stay put, and aces run high or low but not both. Once your contract is down you may lay off at once. Buying is allowed only in deals nine to fourteen, once a deal, or twice in deals twelve and thirteen; a buy takes the discard, and in deals twelve and thirteen the top stock card too. Wilds cost 20, aces 15, court cards 10 and three to ten 5. Lowest total after fifteen deals wins."
+    },
+    {
+      "name": "Liverpool Rummy",
+      "description": "Contract Rummy, seven contracts and all, with one flourish: the player to the dealer's right cuts, and cutting off exactly the cards needed to deal the hand plus one face-up card takes 50 points off their score."
     },
     {
       "name": "Extra deals and house contracts",
@@ -188,7 +192,7 @@
     "Gambiter"
   ],
   "checked": {
-    "date": "2026-08-09",
+    "date": "2026-12-26",
     "prose": "64ac9ebb3ef64737",
     "fields": [
       "setup",
@@ -201,8 +205,8 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "12f357a50b1cade9",
+      "date": "2026-12-26",
+      "prose": "234db6a36ff48864",
       "fields": [
         "decks",
         "variants[].name",

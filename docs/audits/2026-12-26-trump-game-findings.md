@@ -6,8 +6,8 @@
 
 ## What was checked
 
-**17 entries, checked 2026-12-26** — the day's total across all three records
-of this date. This pass read seven: `contract-bridge`, `skat`, `belote`,
+**24 entries, checked 2026-12-26** — the day's total across all four records of
+this date. This pass read seven: `contract-bridge`, `skat`, `belote`,
 `schieber-jass`, `pinochle`, `bezique` and `euchre`.
 
 The 39 findings in [issue 69](https://github.com/han-tyumi/naibi/issues/69) were

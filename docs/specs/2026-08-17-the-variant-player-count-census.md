@@ -70,6 +70,7 @@ covered by the main range and need no facet.
 | `contract-bridge` | 4-4 | Honeymoon bridge | 2 | down | **carried** |
 | `skat` | 3-4 | Officers' Skat | 2 | down | **carried** |
 | `whist` | 4-4 | German Whist | 2 | down | **carried** |
+| `canasta` | 2-4 | Six-player Canasta | 6 | up | blocked, wants 3 packs, variant added after this read |
 | `conquian` | 2-2 | Three or four players | 3-4 | up | blocked |
 | `conquian` | 2-2 | Panguingue | 4-8 | up | blocked, wants 8 packs |
 | `five-hundred` | 3-5 | Six-handed | 6 | up | blocked, wants 2 packs |
@@ -99,6 +100,9 @@ the next reader does not have to reach the same verdict from scratch.
   Bisca is the wider family Sueca belongs to rather than Sueca at another count.
   This is the same judgement `caribbean-stud`'s "the stud game it borrows from"
   gets: a pointer to other games, not a claim about this one.
+
+The counts above are what the read found. The `canasta` row is outside them:
+its variant did not exist at the time.
 
 ## Two things the census establishes that the design could not
 

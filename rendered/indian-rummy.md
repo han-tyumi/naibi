@@ -15,9 +15,9 @@ This is the rummy of Indian trains, clubs and afternoon kitty parties — thirte
 
 Two decks and their printed jokers, 106 cards, will cover a table of up to six. Seven players or more want a third deck shuffled in, making 159. Ten is about as many as can sit round a table and still reach it.
 
-The wild cards are appointed fresh every hand and this is the first thing to settle. One card is pulled blind from the shuffled pack and turned face up, and its rank goes wild for the hand — every card of that rank, in any suit and from either deck, along with both printed jokers. So if a nine comes up, all eight nines are wild and so are the two jokers, which makes ten cards in the pack that can be anything at all. The exception is when the card turned happens to be a printed joker: then the whole hand has exactly one wild card in it, that joker's twin, and it plays very differently.
+The wild cards are appointed fresh every hand and this is the first thing to settle. One card is pulled blind from the shuffled pack and turned face up, and its rank goes wild for the hand — every card of that rank, in any suit and from either deck, along with both printed jokers. So if a nine comes up, all eight nines are wild and so are the two jokers, which makes ten cards in the pack that can be anything at all. The exception is when the card turned happens to be a printed joker: then the whole hand has exactly one wild card in it, that joker's twin, and it plays very differently. Some tables prefer to make a whole rank wild in that case, aces by some accounts and twos by another, so agree it beforehand.
 
-Deal thirteen cards to each player, singly. Turn one more face up to start the discard pile. What is left becomes the stock, and it does not go down flat — lay it face down at right angles across the turned-up card, so the rank that is wild stays readable to everybody for the rest of the hand and nobody has to trust their memory.
+Deal thirteen cards to each player, singly. One further card is flipped to open the discards. What is left becomes the stock, and it does not go down flat — lay it face down at right angles across the turned-up card, so the rank that is wild stays readable to everybody for the rest of the hand and nobody has to trust their memory.
 
 One piece of orientation before the first turn: both the deal and the play run anti-clockwise. The deal passes to the right, and the player on the dealer's right goes first. Nearly everything else in this collection goes the other way, so it is worth saying out loud at the table.
 
@@ -34,7 +34,7 @@ What is unusual is that nothing is ever laid on the table. No melds are put down
 The combinations are these:
 
 - A run: three consecutive cards of one suit, or more than three. An ace can anchor either end, giving A-2-3 at the bottom and Q-K-A at the top, but it will not do both jobs in the same run — K-A-2 is nothing.
-- A set: one rank, three cards, all in different suits. With two decks on the table, two identical cards make no set between them; the suits have to differ.
+- A set: one rank, three cards, all in different suits. The other common rule also allows four, one of each suit, so agree which applies before dealing. With two decks on the table, two identical cards make no set between them; the suits have to differ.
 
 No card can do two jobs. A holding of 7-8-9 in diamonds alongside two more nines is a run with two spare cards or a set with two spare cards, whichever you prefer, and never both.
 
@@ -46,9 +46,11 @@ Declaring requires two runs among your thirteen cards, no fewer, with a straight
 
 Winning is declared, not built up to. Having drawn, you discard your fourteenth card, say "Rummy" and lay all thirteen out for inspection.
 
+A declaration that does not hold up costs the declarer the full 80 in the online rule sets. What happens next differs: in Octro's version that player is out of the deal and the rest play on until somebody declares validly, in Wikipedia's the deal ends there with the declarer as its loser.
+
 If the stock runs out and the turn in which the last card was taken ends with nobody having declared, the hand is void and nobody wins anything.
 
-Packing. A hand going nowhere can be abandoned — packing, or dropping. There is only one moment for it, your own turn, and you do it instead of drawing rather than as well as. Do it on your very first turn, before you have drawn anything at all, and it costs 10 points; your cards are shuffled back under the stock and may come round again. Do it later and it costs 40, and your cards are set aside out of the game for good. If everyone but one player packs, that player wins on the spot and collects.
+Packing. A hand going nowhere can be abandoned — packing, or dropping. There is only one moment for it, your own turn, and you do it instead of drawing rather than as well as. Do it on your very first turn, before you have drawn anything at all, and it costs 10 points; your cards are shuffled back under the stock and may come round again. Do it later and it costs 40, and your cards are set aside out of the game for good. The online points games and 101 pool, which cap a hand at 80, charge 20 for a first-turn drop and 40 for a later one. In 201 pool the two are usually 25 and 50, though DeccanRummy keeps 20 and 40. If everyone but one player packs, that player wins on the spot and collects.
 
 ![Indian Rummy card figure](diagrams/indian-rummy-fig1.svg)
 
@@ -66,11 +68,11 @@ How much of your hand you have to count depends entirely on how far you got, and
 
 So the difference between one life and two is not a few points; it is usually most of the hand. A player holding a heart run, a spade run needing one card, and a completed set of fours can be paying for eleven cards or for two, depending on a single card in the middle.
 
-Packers pay their 10 or their 40 regardless. Nobody pays anything if the stock ran out and the hand was void.
+Packers pay their penalty regardless: 10, or 20 online, for a first-turn drop and 40 for a later one, rising usually to 25 and 50 in 201 pool. Nobody pays anything if the stock ran out and the hand was void.
 
-Two rarities are worth knowing before they happen to you. A player who declares immediately after their very first draw collects only half from anybody who has not yet had a turn — they never had a chance to pack. And a player dealt thirteen cards that are already a complete valid hand may announce Hand-Rummy at their first turn instead of drawing: anyone who has already played a turn then pays double, packers still pay their 10, and anyone yet to play pays the ordinary rate.
+Two rarities are worth knowing before they happen to you. A player who declares immediately after their very first draw collects only half from anybody who has not yet had a turn — they never had a chance to pack. And a player dealt thirteen cards that are already a complete valid hand may announce Hand-Rummy at their first turn instead of drawing: anyone who has already played a turn then pays double, packers still pay their usual drop penalty, and anyone yet to play pays the ordinary rate.
 
-One hand is a complete game and settles itself. For a session, the common arrangements are to fix the money value of a point and settle after every deal, to agree a number of deals and total up at the end, or to play a pool in which anybody whose running total passes 101 or 201 is out and the last player standing wins. Two conventions travel with the written formats: a hand is rounded to the nearest five, so 62 goes down as 60, and it is capped at 80, so 91 goes down as 80 too.
+One hand is a complete game and settles itself. For a session, the common arrangements are to fix the money value of a point and settle after every deal, to agree a number of deals and total up at the end, or to play a pool in which anybody whose running total reaches 101 or 201 is out and the last player standing wins. Two conventions travel with the written formats: a hand is rounded to the nearest five, so 62 goes down as 60, and it is capped at 80, so 91 goes down as 80 too.
 
 | Scores | Value | Notes |
 | --- | --- | --- |
@@ -79,8 +81,8 @@ One hand is a complete game and settles itself. For a session, the common arrang
 | Any wild card | 0 | printed jokers and every card of the turned-up rank |
 | Cards in your original life | not counted | — |
 | Every valid combination, once you have both lives | not counted | — |
-| Packing on your first turn | 10 | — |
-| Packing later | 40 | — |
+| Packing on your first turn | 10 | 20 in online points and 101 pool, usually 25 in 201 pool |
+| Packing later | 40 | usually 50 in 201 pool |
 | Caught by a declaration on the first draw | half rate | only for those still waiting for a first turn |
 | Caught by Hand-Rummy | double | only for players who had already taken a turn |
 | Usual cap on one hand | 80 | rounded to the nearest five first; anything above 80 is recorded as 80 |
@@ -97,7 +99,7 @@ One hand is a complete game and settles itself. For a session, the common arrang
 
 **Tags:** classic, counting, large-group, strategy
 
-*Rules checked against: Pagat, Wikipedia, GameRules.com.*
+*Rules checked against: Pagat, Wikipedia, GameRules.com, Octro, DeccanRummy, Rummy.Global.*
 
 ---
 
