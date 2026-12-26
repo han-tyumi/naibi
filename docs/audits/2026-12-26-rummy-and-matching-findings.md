@@ -6,11 +6,8 @@
 
 ## What was checked
 
-**27 entries, checked 2026-12-26** — the day's total across all four records
-of the date, not this sitting's. The others are in the
-[poker, casino and bluffing record](2026-12-26-poker-casino-and-bluffing-findings.md), the
-[thirty-one findings record](2026-12-26-thirty-one-findings.md) and the
-[trick-taking record](2026-12-26-trick-taking-findings.md). This sitting read seven: `canasta`, `hand-and-foot`,
+**34 entries, checked 2026-12-26** — the day's total across all five records of
+the date. This sitting read seven: `canasta`, `hand-and-foot`,
 `contract-rummy`, `rummy`, `indian-rummy`, `cribbage` and `scopa`, against the
 eighteen findings in
 [issue 68](https://github.com/han-tyumi/naibi/issues/68). All eighteen held and

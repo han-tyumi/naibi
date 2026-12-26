@@ -67,7 +67,7 @@ covered by the main range and need no facet.
 
 | entry | main | variant | serves | direction | state |
 | --- | --- | --- | --- | --- | --- |
-| `belote` | 4-4 | Short-handed belote | 2-3 | down | **carried** |
+| `belote` | 4-4 | Short-handed belote | 2 | down | **carried** |
 | `concentration` | 2-8 | Solitaire Concentration | 1 | down | **carried, added today** |
 | `contract-bridge` | 4-4 | Honeymoon bridge | 2 | down | **carried** |
 | `skat` | 3-4 | Officers' Skat | 2 | down | **carried** |
