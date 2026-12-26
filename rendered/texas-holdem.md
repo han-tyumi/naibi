@@ -91,17 +91,17 @@ A tournament has a definite end. Everyone starts with an identical stack, the bl
 
 ## Variants
 
-**Omaha** — Four hole cards each rather than two, and a rigid rule that exactly two of them play alongside exactly three from the board. That single constraint is easy to misread — four hearts in your hand and three on the table is not a flush, because only two of yours can count — and it changes the game enough that Omaha has its own entry in this collection rather than living here. Pot-limit betting is its usual companion.
+**Omaha** — Four hole cards each rather than two, and a rigid rule that exactly two of them play alongside exactly three from the board. That single constraint is easy to misread — four hearts in your hand and two on the table is not a flush, because only two of yours can count and the board supplies only two more — and it changes the game enough that Omaha has its own entry in this collection rather than living here. Pot-limit betting is its usual companion.
 
-**Short-deck (six-plus) Hold'em** — All the deuces through fives are stripped out, leaving a 36-card pack, and everything else about the deal and the betting stays put. The thinner deck rearranges the hand rankings: a flush becomes harder to make than a full house and outranks it, and three of a kind beats a straight. The ace still plays low, now completing a nine-high run with the six. Antes from every player commonly replace the blinds.
+**Short-deck (six-plus) Hold'em** — All the deuces through fives are stripped out, leaving a 36-card pack, and everything else about the deal and the betting stays put. The thinner deck unsettles the hand rankings. A flush is harder to make than a full house, and the short-deck table ranks it higher. Straight against three of a kind is less settled: one published account says most games rank the straight higher, while the seven-card odds argue for the trips, and some keep the ordinary hold'em order throughout, so agree it first. The ace still plays low, now completing a nine-high run with the six. Antes from every player commonly replace the blinds.
 
-**Fixed-limit and pot-limit betting** — The same game with the bet sizes constrained rather than open. Under fixed limit every bet and raise is a set amount, the smaller unit before and on the flop and double that on the turn and river, with the number of raises in a round usually capped at four. Under pot limit you may bet anything up to the current size of the pot. Both reward patient value betting, because you cannot threaten anyone's whole stack in a single move.
+**Fixed-limit and pot-limit betting** — The same game with the bet sizes constrained rather than open. Under fixed limit every bet and raise is a set amount, the smaller unit before and on the flop and double that on the turn and river, with a round usually capped at a bet and three raises, a cap normally lifted once only two players are left. Under pot limit you may bet anything up to the current size of the pot. Both reward patient value betting, because you cannot threaten anyone's whole stack in a single move.
 
 **Home-game dealing without a house dealer** — With nobody employed to run the deck, the player on the button deals, and the deal moves with the button each hand. Keep the burn cards in one face-down pile away from the folded hands so that nothing gets picked up by mistake, and let whoever is not in the hand cut. Agree in advance whether a card exposed during the deal is simply reshuffled in or triggers a misdeal, since that is the argument every home game eventually has.
 
 **Tags:** betting, bluffing, classic, large-group, long-game, strategy, two-player
 
-*Rules checked against: Pagat, PokerNews, Upswing Poker, PokerListings, Wikipedia, World Poker Tour, Automatic Poker.*
+*Rules checked against: Pagat, PokerNews, Upswing Poker, PokerListings, Wikipedia, World Poker Tour, Automatic Poker, Robert's Rules of Poker.*
 
 ---
 

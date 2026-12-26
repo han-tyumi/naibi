@@ -6,7 +6,8 @@
 
 ## What was checked
 
-**7 entries, checked 2026-12-26** — `canasta`, `hand-and-foot`,
+**11 entries, checked 2026-12-26** — the day's total across both records of
+the date. This sitting read seven: `canasta`, `hand-and-foot`,
 `contract-rummy`, `rummy`, `indian-rummy`, `cribbage` and `scopa`, against the
 eighteen findings in
 [issue 68](https://github.com/han-tyumi/naibi/issues/68). All eighteen held and

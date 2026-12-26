@@ -28,6 +28,12 @@ release procedure is in
 
 ## [Unreleased]
 
+## [0.15.1] — 2026-12-26
+
+### Fixed
+
+- correct the rules findings for the poker, casino and bluffing games (#75)
+
 ## [0.15.0] — 2026-09-16
 
 ### Added
@@ -483,7 +489,8 @@ than served out of the default branch.
 - A difficulty the filter could not rank passed every difficulty filter, because
   `undefined > undefined` is false whichever way round it is written.
 
-[Unreleased]: https://github.com/han-tyumi/naibi/compare/v0.15.0...HEAD
+[Unreleased]: https://github.com/han-tyumi/naibi/compare/v0.15.1...HEAD
+[0.15.1]: https://github.com/han-tyumi/naibi/compare/v0.15.0...v0.15.1
 [0.15.0]: https://github.com/han-tyumi/naibi/compare/v0.14.0...v0.15.0
 [0.14.0]: https://github.com/han-tyumi/naibi/compare/v0.13.1...v0.14.0
 [0.13.1]: https://github.com/han-tyumi/naibi/compare/v0.13.0...v0.13.1
