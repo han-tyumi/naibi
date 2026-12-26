@@ -78,7 +78,7 @@ One account works the probabilities and finds something awkward at the top of th
 | New stake after a blind bet | the amount just staked | — |
 | New stake after a seen bet | half the amount just staked | — |
 | Show demanded by a blind player | the current stake | allowed against a seen or a blind opponent |
-| Show demanded by a seen player | twice the current stake | only against another seen player, never against a blind one |
+| Show demanded by a seen player | twice the current stake | never against a blind one in one account; another allows it at four times the stake |
 | Compromise, or sideshow | nothing extra | only when every remaining player is seen; may be refused |
 
 ## Variants
@@ -89,7 +89,7 @@ One account works the probabilities and finds something awkward at the top of th
 
 **Bigger bets** — Two ways to loosen the ceiling, listed separately by one account. Raise the caps: a blind player's ceiling rises past double the standing stake, and a seen player's past four times it, which lets somebody with a trio actually build a pot rather than inching it upwards. And double what a show costs — the current stake becomes twice it for a blind player and four times for a seen one — which makes the final confrontation something you have to want rather than something to reach for out of impatience.
 
-**Suits break the tie** — Rank the suits, spades highest and clubs lowest, and use that to settle two hands that are otherwise identical. It removes split pots and tied shows entirely, which some tables prefer to the alternatives of the asker losing or the money being divided. Worth stating out loud, because a player who has only met the game without it will assume a tie is a tie.
+**Muflis, and suits breaking ties** — Two changes to what wins, either of which should be agreed out loud. Muflis, listed by one account, turns the ranking upside down, so the hand that would lose an ordinary game takes the pot and 5-3-2 of mixed suits is the best there is. Separately, some tables rank the suits, spades highest and clubs lowest, and use that to settle two hands that are otherwise identical. It removes split pots and tied shows entirely, which some prefer to the alternatives of the asker losing or the money being divided. A player who has only met the game without it will assume a tie is a tie.
 
 **Live Teen Patti** — Not really this game, and the reason people mistake Teen Patti for a casino game. Casinos offer a table game under the name that is essentially Three Card Poker played against the house: you bet against the dealer rather than the other players, there is no blind and seen distinction, no bluffing and no pot. What it borrows is the hand ranking, which is Teen Patti's rather than poker's, plus assorted side bets. Since 'teen patti' just means three cards, the name is not unfair — but the game across a kitchen table and the game in the casino have almost nothing in common.
 
