@@ -298,7 +298,7 @@
     },
     {
       "name": "Officers' Skat",
-      "description": "The two-player version, and a genuinely good game rather than a compromise. Nothing is held in the hand and there is no skat: all thirty-two cards go straight onto the table, sixteen to each player as eight face-down cards each covered by a face-up one, usually laid out as two rows of four pairs. Only the exposed card of a pair may be played, and playing it turns the card beneath face up, so half of what you hold is public and the other half arrives one card at a time. The auction shrinks to the non-dealer naming trumps. In the German account this happens when each player has only four face-down cards and four face-up ones in front of them, before the rest are dealt, so the choice is made on a small part of the hand. The same account gives a 60-60 deal to the player who did not name trumps. Trumps, card values and the target of 61 are unchanged, and the deal runs to sixteen tricks rather than ten. Known in German as Offiziersskat.",
+      "description": "The two-player version, and a genuinely good game rather than a compromise. Nothing is held in the hand and there is no skat: all thirty-two cards go straight onto the table, sixteen to each player as eight face-down cards each covered by a face-up one, usually laid out as two rows of four pairs. Only the exposed card of a pair may be played, and playing it turns the card beneath face up, so half of what you hold is public and the other half arrives one card at a time. The auction shrinks to the non-dealer naming trumps. In the German account this happens early in the deal: the non-dealer has four face-down cards and four face-up ones, the dealer only four face-down ones, and nothing else is out yet. The same account gives a 60-60 deal to the player who did not name trumps. Trumps, card values and the target of 61 are unchanged, and the deal runs to sixteen tricks rather than ten. Known in German as Offiziersskat.",
       "players": {
         "min": 2,
         "max": 2
@@ -341,7 +341,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "d1e26351db9f78f4",
+      "prose": "f4b63a3d735549ec",
       "fields": [
         "decks",
         "variants[].name",
