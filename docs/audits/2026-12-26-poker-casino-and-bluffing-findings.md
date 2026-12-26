@@ -6,8 +6,11 @@
 
 ## What was checked
 
-**11 entries, checked 2026-12-26** — the day's total across both records of
-this date. This pass moved four: `five-card-draw`, `red-dog`,
+**17 entries, checked 2026-12-26** — the day's total across all three records
+of the date, not this sitting's. The others are in the
+[trick-taking record](2026-12-26-trick-taking-findings.md) and the
+[trump game record](2026-12-26-trump-game-findings.md).
+This sitting re-stamped four: `five-card-draw`, `red-dog`,
 `three-card-poker` and `truco`, whose main sections changed.
 
 Eleven more had only variant or scoring-table prose changed and carry the date
