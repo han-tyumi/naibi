@@ -272,7 +272,7 @@
   "variants": [
     {
       "name": "Coinche (Belote Contrée)",
-      "description": "The tournament form, and in France at least as popular as the parent game. No retourne: all eight cards are dealt. From dealer's right, pass or bid a suit and 80 or more in tens, beating the last bid; you may pass and bid later. Opponents may coincher, bidders surcoincher. Bidding ends on three passes after a bid, a coinche or a capot bid; four passes, redeal. Bidders need their bid (82 for 80); some also require outscoring the defenders.\n\nMade, bidders score card points plus bid, defenders their own. Failed, defenders score 160 plus bid, bidders no card points. Capot is 250 instead of card points, plus bid; if bid, 500, to the defenders if failed (some 410). Pagat's coinche doubles only the bid; French Wikipedia's doubles all the winners score, leaving losers only belote. Surcoinche doubles again. Belote counts for the contract and stays with its holders, though some give it to defenders on failure. Other declarations are optional: Pagat gives them to the best one's side, or the defenders on failure; French Wikipedia adds them afterwards; some count them in it. Agree on this before the first deal. Round to ten. Targets: 2000, 3000 with declarations, 1000 or 1500 without."
+      "description": "The tournament form, and in France at least as popular as the parent game. No retourne: all eight cards are dealt. From dealer's right, pass or bid a suit and 80 or more in tens, beating the last bid; you may pass and bid later. Opponents may coincher, bidders surcoincher. Bidding ends on a coinche, a capot bid, or three passes after a bid; four passes, redeal. Bidders need their bid (82 for 80); some also require outscoring the defenders.\n\nMade, bidders score card points plus bid, defenders their own. Failed, defenders score 160 plus bid, bidders no card points. Capot is 250 instead of card points, plus bid; if bid, 500, to the defenders if failed (some 410). Pagat's coinche doubles only the bid; French Wikipedia's doubles all the winners score, leaving losers only belote. Surcoinche doubles again. Belote counts for the contract and stays with its holders, though some give it to defenders on failure. Declarations other than belote are optional, and for them this text is only a pointer: French Wikipedia adds them after the contract is settled, while Pagat's bidding advice counts them toward the bid. Round to ten. Targets: 2000, 3000 with declarations, 1000 or 1500 without."
     },
     {
       "name": "Belote sans annonces",
@@ -327,7 +327,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "3415f0b23753dc61",
+      "prose": "b0485c4432b18289",
       "fields": [
         "decks",
         "variants[].name",

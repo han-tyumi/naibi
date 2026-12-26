@@ -138,7 +138,7 @@
     },
     {
       "name": "Bid Euchre",
-      "description": "An auction version, played with 24 or 32 cards or two packs. The high bidder names trump. On Pagat each player bids once, a number of tricks, and the high bidder leads, unlike the main game. Scoring is by tricks, not the 1, 2 and 4 table: each side scores those it takes, but bidders who fall short lose their bid instead. Pagat plays the 24- and 48-card forms to 32; other versions differ, such as 50 or 52. Passing the target wins only if you also made your own bid, or broke theirs, on that deal; points from tricks against a made bid cannot finish the game. Four use 24 cards, six each; six play as two teams of three seated alternately, with 48 cards from two euchre packs, eight each, and of two identical cards the first played wins. For five, Foster strips the pack to 28 (nothing below the eight, no joker), deals five each and leaves a three-card widow. The high bidder takes it, discards back to five, chooses a partner (two on a bid of four or five) and leads; only the number bid is scored, by bidder and partners or else by the opponents, to 100. Pagat also mentions a Cornish game without an auction, two teams of three with 33 or 50 cards; this is only a pointer to it."
+      "description": "A family of auction games; only the forms named below are given. The high bidder names trump. On Pagat each player bids once, a number of tricks, and the high bidder leads, unlike the main game. Scoring is by tricks, not the 1, 2 and 4 table: each side scores those it takes, but bidders who fall short lose their bid instead. Pagat plays the 24- and 48-card forms to 32; other versions differ, such as 50 or 52. Reaching the target wins only if you also made your own bid, or broke theirs, on that deal; points from tricks against a made bid cannot finish the game. Four use 24 cards, six each; six play as two teams of three seated alternately, with 48 cards from two euchre packs, eight each, and of two identical cards the first played wins. For five, Foster strips the pack to 28 (nothing below the eight, no joker), deals five each and leaves a three-card widow. The high bidder takes it, discards back to five, chooses a partner (two on a bid of four or five) and leads; only the number bid is scored, by bidder and partners or else by the opponents, to 100. Pagat also mentions a Cornish game without an auction, two teams of three with 33 or 50 cards; this is only a pointer to it."
     },
     {
       "name": "No loner after passing",
@@ -181,7 +181,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "5cad2829fb06b704",
+      "prose": "ea35176164a26538",
       "fields": [
         "decks",
         "variants[].name",
