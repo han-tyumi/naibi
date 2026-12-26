@@ -94,7 +94,7 @@
     },
     {
       "name": "Short-deck (six-plus) Hold'em",
-      "description": "All the deuces through fives are stripped out, leaving a 36-card pack, and everything else about the deal and the betting stays put. The thinner deck unsettles the hand rankings. A flush is harder to make than a full house, and the short-deck table ranks it higher. Straight against three of a kind is less settled: one published table puts the straight higher while the odds argue for the trips, and some games keep the ordinary hold'em order throughout, so agree it first. The ace still plays low, now completing a nine-high run with the six. Antes from every player commonly replace the blinds."
+      "description": "All the deuces through fives are stripped out, leaving a 36-card pack, and everything else about the deal and the betting stays put. The thinner deck unsettles the hand rankings. A flush is harder to make than a full house, and the short-deck table ranks it higher. Straight against three of a kind is less settled: one published account says most games rank the straight higher, while the seven-card odds argue for the trips, and some keep the ordinary hold'em order throughout, so agree it first. The ace still plays low, now completing a nine-high run with the six. Antes from every player commonly replace the blinds."
     },
     {
       "name": "Fixed-limit and pot-limit betting",
@@ -141,7 +141,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "d887581d932a5c65",
+      "prose": "a26ba218bff2ecb5",
       "fields": [
         "decks",
         "variants[].name",

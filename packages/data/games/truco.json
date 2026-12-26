@@ -300,7 +300,7 @@
     },
     {
       "name": "Truco Mineiro (Brazil)",
-      "description": "Played like the Paulista game, three tied tricks included, but with no vira turned. The four manilhas are fixed for every hand: the four of clubs, the seven of hearts, the ace of spades and the seven of diamonds, in that order, known as the zap, the escopeta, the espadilha and the pica-fumo — though the names travel badly and the south of Brazil calls the same four the gato, the copas, the espadilha and the mole. Removing the turn removes the one piece of shared information the Paulista game gives you, so every hand is read blind and the four special cards are memorised rather than worked out. The scoring is where accounts part. One keeps the Paulista ladder of 1, 3, 6, 9 and 12 and the special hand at eleven. Another counts 2 for a plain hand, then 4, 8, 10 and the full 12, and moves the special hand to ten, where it is worth 4. A doubled ladder of 2, 4, 6, 8 and 12 is also played, with the third raise sometimes counted as 10 and the special hand again at ten. Settle the ladder before dealing."
+      "description": "Played like the Paulista game, three tied tricks included, but with no vira turned. The four manilhas are fixed for every hand: the four of clubs, the seven of hearts, the ace of spades and the seven of diamonds, in that order, known as the zap, the escopeta, the espadilha and the pica-fumo — though the names travel badly and the south of Brazil calls the same four the gato, the copas, the espadilha and the mole. Removing the turn removes the one piece of shared information the Paulista game gives you, so every hand is read blind and the four special cards are memorised rather than worked out. The scoring is where accounts part. One keeps the Paulista ladder of 1, 3, 6, 9 and 12 and the special hand at eleven. Another counts 2 for a plain hand, then 4, 8, 10 and the full 12, and moves the special hand to ten, where it is worth 4. A doubled ladder of 2, 4, 6, 8 and 12 is also played, with the third raise sometimes counted as 10 and the special hand again at ten: there the side on ten sees its partner's cards, then plays it for 4 or concedes 2 unplayed. Settle the ladder before dealing."
     },
     {
       "name": "Truco Uruguayo",
@@ -346,7 +346,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "9ca03e4610b3ec83",
+      "prose": "6fd4263cfb79488a",
       "fields": [
         "decks",
         "variants[].name",

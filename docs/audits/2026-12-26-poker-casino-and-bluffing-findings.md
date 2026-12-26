@@ -25,9 +25,10 @@ drawing procedure, a variant's name, hand rankings and card ranks. The shorter
 matches it lists for reading by eye were left too. A clean run does not rule out
 paraphrase.
 
-Two figures come from simulation or card arithmetic and not from a published
-table: the Caribbean Stud results without a qualifying hand, and the largest
-table each five-card and six-card Omaha game can deal.
+Some figures come from simulation or card arithmetic and not from a published
+table: the Caribbean Stud results without a qualifying hand and with a one-ante
+raise, the Three Card Poker edge without the ante bonus (8.7 per cent), and the
+largest table each five-card and six-card Omaha game can deal.
 
 ## Sources added
 
