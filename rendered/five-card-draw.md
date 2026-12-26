@@ -41,7 +41,7 @@ A stock that empties partway through the draw gets rebuilt rather than abandoned
 
 THE SECOND BETTING ROUND
 
-A second round, opening with the same player who opened the first and following exactly the same rules. This is the round that carries the game's information: how many cards each opponent took is the only public fact anyone has, and it is the thing you are reading and the thing you are dressing up. A player who stood pat is claiming something very strong and may well hold nothing.
+A second round, opening with the same player who opened the first, or, if that player has folded, with the next one still in going clockwise, and following the same rules. This is the round that carries the game's information: how many cards each opponent took is the only public fact anyone has, and it is the thing you are reading and the thing you are dressing up. A player who stood pat is claiming something very strong and may well hold nothing.
 
 THE SHOWDOWN
 
@@ -73,13 +73,13 @@ A session ends whenever the table decides. Count the chips, settle whatever the 
 
 **Lowball** — The ranking is turned upside down and the worst hand takes the pot, which changes what a draw is for entirely. Under the ace-to-five version the ace counts low and straights and flushes are ignored, so the perfect hand is five-four-three-two-ace. Under deuce-to-seven the ace is always high and straights and flushes count against you, making seven-five-four-three-two of mixed suits the best possible holding. Both are usually dealt with blinds rather than antes.
 
-**Blinds instead of antes** — Borrowed from the modern casino games and now common online. Rather than everyone contributing equally before the deal, the two players clockwise from the dealer post a small and a big forced bet, and the first betting round opens with the player after them. It shifts the pressure onto rotating seats instead of taxing everybody every hand, and it pairs naturally with a no-limit betting structure.
+**Blinds instead of antes** — Borrowed from the modern casino games and now common online. Rather than everyone contributing equally before the deal, the two players clockwise from the dealer post a small and a big forced bet, and the first betting round opens with the player after them. It shifts the pressure onto rotating seats instead of taxing everybody every hand, and it pairs naturally with a no-limit betting structure. After the draw, betting starts with the first player still in to the dealer's left, not with the seat that opened before it.
 
 **Wild cards** — A staple of kitchen-table games: some rank is declared wild and stands for whatever its holder needs, deuces wild being the usual choice, sometimes with jokers added to the pack. Agree beforehand whether five of a kind is possible and where it sits, since it beats even a straight flush. Wild cards inflate every hand at the table, so a full house stops being worth much and hand values need rethinking from scratch.
 
 **Tags:** beginner-friendly, betting, bluffing, classic, strategy, two-player
 
-*Rules checked against: Pagat, PokerNews, CardPlayer, PokerListings, Pokerology, Official Game Rules, Wikipedia.*
+*Rules checked against: Pagat, PokerNews, CardPlayer, PokerListings, Pokerology, Official Game Rules, Wikipedia, Robert's Rules of Poker.*
 
 ---
 

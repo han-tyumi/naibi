@@ -165,7 +165,7 @@
     },
     {
       "name": "Seven Card Stud Hi-Lo, Eight or Better",
-      "description": "The pot is cut in half between the best high hand and the best low one. To count as a low, a hand needs five cards of different ranks with nothing above an eight; straights and flushes do not spoil it, and the ace plays low. You are free to build your high and your low out of different fives from the same seven cards, which is why a single hand can take both halves, a result called scooping. When no low qualifies, the high hand takes everything. Marked 7-Stud 8/b on most rotation lists, and part of the eight-game mix."
+      "description": "The pot is cut in half between the best high hand and the best low one. To count as a low, a hand needs five cards of different ranks with nothing above an eight; straights and flushes do not spoil it, and the ace plays low. You are free to build your high and your low out of different fives from the same seven cards, which is why a single hand can take both halves, a result called scooping. When no low qualifies, the high hand takes everything. Marked 7-Stud 8/b on most rotation lists, and part of the eight-game mix. The open-pair option of fourth street does not normally carry over: Robert's Rules keeps the limit where it is, though elsewhere this is described only as something some tables do, so confirm it."
     },
     {
       "name": "Five Card Stud",
@@ -177,7 +177,7 @@
     },
     {
       "name": "High-low with declaration",
-      "description": "A home-game version of the split pot with no eight qualifier. After the last betting round, each player conceals their declaration in a fist and everyone opens at once: one chip for high, an empty hand for low, two chips for both. Only what you declared can win, so a player who declares both and then loses — or even ties — either half gets nothing at all. It adds a real bluffing layer that eight-or-better does not have, and it needs a table that agrees in advance on what happens when a declaration goes wrong."
+      "description": "A home-game version of the split pot with no eight qualifier. After the last betting round, each player conceals their declaration in a fist and everyone opens at once: one chip for high, an empty hand for low, two chips for both. Only what you declared can win, so a player who declares both and then loses — or even ties — either half gets nothing at all. It adds a real bluffing layer that eight-or-better does not have, and it needs a table that agrees in advance on what happens when a declaration goes wrong. If everyone happens to declare the same way, one account gives the whole pot to the best hand in that direction."
     }
   ],
   "difficulty": "medium",
@@ -215,8 +215,8 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "51d93e9a633cfefd",
+      "date": "2026-12-26",
+      "prose": "dceb258860c4a797",
       "fields": [
         "decks",
         "variants[].name",
@@ -231,6 +231,7 @@
       ],
       "sources": [
         "Pagat",
+        "Robert's Rules of Poker",
         "Wikipedia"
       ]
     }

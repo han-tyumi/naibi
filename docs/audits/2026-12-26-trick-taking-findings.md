@@ -1,6 +1,9 @@
 # 2026-12-26 — Trick-taking entries: 21 reported rules findings
 
-**6 entries, checked 2026-12-26** — `briscola`, `sueca`, `twenty-nine`,
+**10 entries, checked 2026-12-26** — the day's total across both records of
+the date, not this sitting's. The other four are in the
+[poker, casino and bluffing record](2026-12-26-poker-casino-and-bluffing-findings.md).
+This sitting re-stamped six: `briscola`, `sueca`, `twenty-nine`,
 `pitch`, `hearts` and `spades`. A seventh, `oh-hell`, had findings in its variants
 only: its nested stamp moved and its `checked.date` did not.
 

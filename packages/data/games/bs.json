@@ -29,7 +29,7 @@
   "variants": [
     {
       "name": "Free choice of rank (Bluff)",
-      "description": "Instead of a fixed ascending cycle, the player who starts a pile names any rank they like, and every player after them must claim that same rank until a challenge happens. Whoever ends up taking the pile starts the next one with a rank of their own choosing. This removes the forced-lie pressure of the ascending version, since you can open on a rank you actually hold, but it makes reading other players harder because nobody is ever obliged to lie. This is the version usually meant by the names Bluff and I Doubt It in older books."
+      "description": "Instead of a fixed ascending cycle, the player who starts a pile names any rank they like, and every player after them must claim that same rank or pass. After a challenge, whoever was proved right starts the next pile with a rank of their own choosing. If everyone passes, the pile is set aside unseen and the last player to have played leads. This removes the forced-lie pressure of the ascending version, since you can open on a rank you actually hold, but it makes reading other players harder because nobody is ever obliged to lie. This is the version usually meant by the name Bluff in older books."
     },
     {
       "name": "Restricted challenge window",
@@ -83,8 +83,8 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "3b81eba97fdb8b25",
+      "date": "2026-12-26",
+      "prose": "c14d030c8319a9ee",
       "fields": [
         "decks",
         "variants[].name",
@@ -98,6 +98,7 @@
         "scoring_table[].note"
       ],
       "sources": [
+        "Bicycle Cards",
         "Pagat",
         "Wikipedia"
       ]
