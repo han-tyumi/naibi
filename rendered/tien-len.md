@@ -40,7 +40,7 @@ Bombs, or chops. Since the two of hearts cannot be beaten by any ordinary single
 
 - A four of a kind, or a chain of three consecutive pairs or longer, beats any single two. Neither can be dropped on any other single card.
 - In Pagat and English Wikipedia a chop already on the table is answered only in its own shape — quad against quad, chain against chain of equal length, higher one wins. One account puts that as a general rule — once a chop is down, its shape is the shape everyone must match, in place of whatever was originally led. Whoever lays the chop that nobody answers takes the round in the ordinary way and leads next.
-- Vietnamese Wikipedia, describing the southern game, does rank the two kinds against each other: a four of a kind beats a chain of three pairs, a chain of four pairs beats a four of a kind, and a chain of five pairs beats both. There a four of a kind or a chain of four pairs may be played even by someone who has not been in the round. Say which way your table goes.
+- Vietnamese Wikipedia, describing the southern game, does rank the two kinds against each other: a four of a kind beats a chain of three pairs; a chain of four pairs beats both; a chain of five pairs beats all three. There any of these chops may be played even by someone who has not been in the round. Say which way your table goes.
 - More twos demand more. A pair of twos falls to a chain of four consecutive pairs or longer, and three twos to a chain of five or longer. Accounts differ on whether a plain four of a kind also takes a pair of twos, which is worth settling. The American form raises the prices instead. Against a pair of twos it wants either a chain of five pairs or two fours of a kind in neighbouring ranks; against three twos, a chain of seven or three of them. Fix the schedule before dealing, because a player holding four sevens has already made plans around it.
 
 The first player to run out of cards has won, and the rest carry on playing to sort out the remaining places, right down to the player who is left holding cards when everyone else is clear. A player who has gone out is skipped in the rotation, and if they were the one who won the last round, the lead passes on to the next player still holding cards.
@@ -72,7 +72,7 @@ A hand claimed by an instant win, where the rules allow them, normally pays a fi
 - A run is three or more cards of one suit, without a two, and is beaten by a higher run of that suit and length.
 - Triples are unclear: the account's table treats them alike in north and south, but its example answers in the matching suit.
 - A two can be chopped by a two of a higher suit. A four of a kind chops a single two or a pair of twos. There are no chains of consecutive pairs, and some places let a run of five or more cards chop a two.
-- You may not go out on a two. There are no instant wins and no extra penalty for never having played a card.
+- You may not go out on a two or a four of a kind; doing so counts as finishing last. There are no instant wins and no extra penalty for never having played a card.
 
 The account does not say whether a two beats an ordinary single of another suit, so agree that first.
 

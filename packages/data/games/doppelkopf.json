@@ -260,7 +260,8 @@
     "sources": [
       "Deutscher Doppelkopf-Verband",
       "German Wikipedia",
-      "Pagat"
+      "Pagat",
+      "Wikipedia"
     ],
     "nested": {
       "date": "2026-12-26",
@@ -280,7 +281,8 @@
       "sources": [
         "Deutscher Doppelkopf-Verband",
         "German Wikipedia",
-        "Pagat"
+        "Pagat",
+        "Wikipedia"
       ]
     }
   }

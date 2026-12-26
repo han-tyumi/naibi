@@ -10,7 +10,7 @@
 date, not this sitting's, which read the two entries below. A later sitting the
 same day took [`koi-koi`](2026-08-14-koi-koi.md) and emptied the 2026-08-03 pass;
 that file sorts last, so it is the one the ledger test reads the count from, and
-both state the same 3.
+both state the same 2.
 
 **Two audited, two faulty, twenty-eight wrong or unsupported statements** — 15 in
 `five-hundred` and 13 in `accordion`. Rules and variants the sources give and the

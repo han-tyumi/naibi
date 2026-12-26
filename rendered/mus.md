@@ -96,7 +96,7 @@ The ordago is what all of this is really for. Because a single round can be made
 
 The best hand throws stones out of the game. An unbet grande or chica is worth one; unbet pares, juego or punto is worth its Mus value, punto one. If all fold to a bet, the bettor throws out one at once; if all fold to a raise, the raiser gives the previous bettor the stake that stood before it. In pares, juego and punto that winner also throws out their combination's value at the showdown.
 
-If a bet is seen, bettor and callers put the stake (or all they have) in a pot until all four rounds are bet. The weakest hand among them for that round takes it. In pares, juego or punto the strongest also throws out their combination's value. With no stones left you are out; the last player holding any, with no pot pending, loses.
+If a bet is seen, bettor and callers put the stake (or all they have) in a pot until all four rounds are bet. The weakest hand among them for that round takes it. In pares, juego or punto the strongest also gives the player who took the pot stones equal to their combination's value. With no stones left and no stake pending you are out; the last player holding any, with no pots pending, loses.
 
 Six play the four-handed rules as two alternating teams of three.
 

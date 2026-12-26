@@ -12,7 +12,7 @@ date. The day ran [`pyramid` and `clock`](2026-08-13-pyramid-and-clock.md),
 [`tien-len`](2026-08-13-tien-len.md), and this sitting, which read **`teen-patti`
 alone**. Note the filename sort: `teen-patti` comes before `tien-len`, so
 **`2026-08-13-tien-len.md` is the record the ledger test reads the day's count
-from**, not this one. All four state the same 6.
+from**, not this one. All four state the same 5.
 
 **One audited, one faulty, six wrong or unsupported statements.** One figure the
 sources give and the entry lacked is named separately.

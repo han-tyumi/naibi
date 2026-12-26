@@ -40,7 +40,7 @@ second copy of the rules.
 | [2026-08-11](2026-08-11-golf-multiplayer.md) | `golf-multiplayer`; `golf` blocked by a source outage | 8 |
 | [2026-08-11](2026-08-11-whist-and-pitch.md) | `whist` and `pitch`, the first of the 2026-08-03 group to be audited | 1 |
 | [2026-08-11](2026-08-11-words-not-facts.md) | `conquian`, `dou-dizhu` and `piquet` | 8 |
-| [2026-08-11](2026-08-11-zero-on-the-fifth.md) | `mau-mau`, emptying the 2026-08-05 pass; the 11 is the day's total across all seven records | 8 |
+| [2026-08-11](2026-08-11-zero-on-the-fifth.md) | `mau-mau`, emptying the 2026-08-05 pass; the 8 is the day's total across all seven records | 8 |
 | [2026-08-12](2026-08-12-golf-and-tripeaks.md) | `golf` and `tripeaks`, the same move in two games | 12 |
 | [2026-08-12](2026-08-12-yukon-and-forty-thieves.md) | `yukon` and `forty-thieves`, and a mapped source that was the wrong game | 12 |
 | [2026-08-12](2026-08-12-beggar-and-ratscrew.md) | `beggar-my-neighbour` and `egyptian-ratscrew`, one game and the same game with slapping | 12 |
@@ -50,9 +50,9 @@ second copy of the rules.
 | [2026-08-13](2026-08-13-pyramid-and-clock.md) | `pyramid` and `clock`, what counts as a win and a name that means four games | 5 |
 | [2026-08-13](2026-08-13-speed-and-fan-tan.md) | `speed` and `fan-tan`, a deal that varies and a name that is not the bead game | 5 |
 | [2026-08-13](2026-08-13-teen-patti.md) | `teen-patti`, a hedge that turned out right and a festival that was the wrong one | 5 |
-| [2026-08-13](2026-08-13-tien-len.md) | `tien-len`, a base rule that came from the neighbour; sorts last, so the 6 is the day's total across all four records | 5 |
+| [2026-08-13](2026-08-13-tien-len.md) | `tien-len`, a base rule that came from the neighbour; sorts last, so the 5 is the day's total across all four records | 5 |
 | [2026-08-14](2026-08-14-five-hundred-and-accordion.md) | `five-hundred` and `accordion`, a trump suit counted once and a reputation belonging to half a game | 2 |
-| [2026-08-14](2026-08-14-koi-koi.md) | `koi-koi`, alone, and the end of the 2026-08-03 pass; sorts last, so the 3 is the day's total across both records | 2 |
+| [2026-08-14](2026-08-14-koi-koi.md) | `koi-koi`, alone, and the end of the 2026-08-03 pass; sorts last, so the 2 is the day's total across both records | 2 |
 | [2026-08-15](2026-08-15-verbatim-resweep.md) | Every entry stamped before the 2026-08-14 fix, re-swept for verbatim reuse; no fact checked, so no stamp moved | 0 |
 | [2026-08-16](2026-08-16-nested-prose-swept-and-stamped.md) | The 31% outside `PROSE_FIELDS` compared against sources for all 80 and stamped `checked.nested`; again no fact checked | 0 |
 | [2026-09-16](2026-09-16-deal-notes-joined-the-nested-check.md) | `deal[].note` joined `nestedProse`; 30 sentences across 8 entries read against 17 source files, one verbatim run rewritten | 0 |
