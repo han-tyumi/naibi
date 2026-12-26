@@ -14,8 +14,11 @@ date rather than the record, so the total for 2026-08-11 lands in whichever
 record sorts last. A later sitting the same day added `mau-mau`, so the total
 now lives in [that record](2026-08-11-zero-on-the-fifth.md), and this count has
 been corrected upward each time a later sitting the same day added to it —
-from five, to six, and on to the eleven it now reads. **Three audited, three
+from five, to six, and on to the ten it now reads. **Three audited, three
 faulty, nineteen wrong or unsupported statements between them.**
+
+`pitch` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-trick-taking-findings.md), not in this total.
 
 All three had carried a 2026-08-05 stamp from a pass that compared wording and
 never checked facts. That leaves `mau-mau` as the only entry still resting on

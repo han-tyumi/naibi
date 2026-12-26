@@ -21,7 +21,7 @@ Six can play as three pairs, partners sitting opposite one another. Deal eight c
 
 Cards rank as you would expect, ace down to two, and there is no trump suit at all until the first card of the first trick is led.
 
-One sheet of paper, one column per side, plus and minus. Scores go negative here often enough that people say "in the hole" rather than "minus three", and if you are keeping score with counters instead, hand each side twenty-one and take them away.
+One sheet of paper, one column per side, plus and minus. Scores go negative here often enough that people say "in the hole" rather than "minus three", and if you are keeping score with counters instead, hand each side twenty-one and take them away. That is the partnership figure; in the individual game each player takes as many as the target.
 
 ## Play
 
@@ -66,7 +66,7 @@ One last piece of bookkeeping belongs to the rule that lets anybody win. When tw
 | Low | 1 point | lowest trump in play; sources differ on whether it scores for whoever held it or whoever wins the trick it falls in |
 | Jack | 1 point | jack of trumps, to whoever takes the trick; nobody scores it if it was not dealt |
 | Game | 1 point | most pips taken in tricks; not awarded on a tie |
-| Smudge, bid and made | 5 points | partnership bid: all four points and all six tricks, if bid. The individual game's four-bid smudge wins outright |
+| Smudge, bid and made | 5 points | partnership bid: all four points and six tricks. Individual four-bid smudge wins outright unless bidder was below zero |
 | Bid not made | minus the bid | — |
 | Revoke | minus the bid | — |
 | Each ten, for Game | 10 pips | — |

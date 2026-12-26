@@ -41,7 +41,7 @@ In the first, the first player who cannot follow suit asks the bidder to declare
 
 In this form it costs nothing to be the one who asks: you may still play any card you like to the trick, with no obligation to trump even though you are the reason everyone now knows what trumps are.
 
-The second form, which Wikipedia gives and pagat lists as a variation, turns both points round. A player who cannot follow suit need not ask and may simply discard, leaving trumps hidden. Asking carries a price: whoever asks has to trump that trick, given a trump to do it with.
+The second form, which Wikipedia gives and pagat lists as a variation, turns both points round. A player who cannot follow suit need not ask and may simply discard, leaving trumps hidden. Asking carries a price: whoever asks has to trump that trick, given a trump to do it with. The bidder, when unable to follow suit, may likewise choose to turn their own indicator up, and is then bound to trump that trick.
 
 Under either form the reveal can fail to happen at all, if every player holds two cards of every suit, and under the second it can also fail because nobody chose to ask. The deal is then dead: neither side scores and the cards are gathered up.
 

@@ -13,6 +13,9 @@ survivors of the 2026-08-01 group, read against pagat and Wikipedia with the fet
 audited, six faulty, fifty-seven wrong or unsupported statements.** No entry in
 this batch came back clean, and the reason is visible in what the errors were.
 
+`briscola` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-trick-taking-findings.md), not in this total.
+
 Nothing arithmetic failed. Every stone value in mus, every card point in
 briscola, every penalty tier in Big Two, the eleven casino points, the whole
 stud limit structure and both truco ladders are exact. What failed, again, was

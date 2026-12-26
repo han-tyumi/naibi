@@ -12,6 +12,9 @@ pass any longer. **Ten audited, ten faulty, a hundred and forty-three wrong or
 unsupported statements between them.** Not one arithmetic error in either
 sitting — that streak now runs to thirty-three entries.
 
+`spades` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-trick-taking-findings.md), not in this total.
+
 The two sittings found the same shape twice over, and it is worth stating once
 at the top: **eight of the ten had something wrong at the end of the game or in
 which of two rules the source calls the base one.** Three had the ending wrong

@@ -12,6 +12,9 @@ ledger keys on the date, so the total lives in whichever record sorts last, and
 every 2026-08-11 record states it. This sitting read **two** entries, `canfield`
 and `klondike`, deliberately together.
 
+`pitch` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-trick-taking-findings.md), not in this total.
+
 **Two audited, two faulty, sixteen wrong or unsupported statements** — nine in
 `canfield`, seven in `klondike`.
 

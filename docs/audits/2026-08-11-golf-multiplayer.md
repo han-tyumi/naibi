@@ -11,6 +11,9 @@ this date, for the reason
 [the first of them](2026-08-11-words-not-facts.md) sets out. This sitting read
 **one** entry: `golf-multiplayer`.
 
+`pitch` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-trick-taking-findings.md), not in this total.
+
 **One audited, one faulty, eight wrong or unsupported statements** — two of them
 base rules that both sources contradict, and one an omission that would make a
 table score a card wrong.

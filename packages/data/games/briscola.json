@@ -165,7 +165,7 @@
   "variants": [
     {
       "name": "Briscola Chiamata",
-      "description": "Five-handed, also met as Briscola Bastarda, Briscola Assassina or Briscolone. All forty cards are dealt, eight each: no stock, no turned trump. The auction, for the right to call a partner, runs downwards: bidders name a rank only, never a suit, each lower than the last, so it goes to whoever will settle for the weakest partner. The winner then names trumps, and whoever holds the called card in that suit is silently their partner. Bidding past the two turns it into a points auction, each bid higher than the last. The caller's side must take 61 card points, or whatever higher figure was bid. A caller who names a card from their own hand plays alone against four. Whoever called, the opening lead comes from the dealer's right.\n\nScore game points, plus for winners, minus for losers: with a partner the caller has 2 at stake and everyone else 1; alone, the caller has 4 and each opponent 1. For points bids pagat doubles this from 71 to 80, triples it from 81 to 90, takes it four times from 91 to 100 and five times above; Italian Wikipedia only doubles above 70 and triples above 81. A sweep doubles again: all eight tricks for pagat, all 120 points for Italian Wikipedia."
+      "description": "Five-handed, also met as Briscola Bastarda, Briscola Assassina or Briscolone. All forty cards are dealt, eight each: no stock, no turned trump. The auction, for the right to call a partner, runs downwards: bidders name a rank only, never a suit, each lower than the last, so it goes to whoever will settle for the weakest partner. The winner then names trumps, and whoever holds the called card in that suit is silently their partner. Bidding past the two turns it into a points auction, each bid higher than the last. The caller's side must take 61 card points, or whatever higher figure was bid. A caller who names a card from their own hand plays alone against four. Whoever called, the opening lead comes from the dealer's right.\n\nScore game points, plus for winners, minus for losers: with a partner the caller has 2 at stake and everyone else 1; alone, the caller has 4 and each opponent 1. For points bids pagat doubles this from 71 to 80, triples it from 81 to 90, takes it four times from 91 to 100 and five times above; Italian Wikipedia doubles above 70, triples above 81, and so on. A sweep doubles again: all eight tricks for pagat, all 120 points for Italian Wikipedia."
     },
     {
       "name": "Briscola Scoperta",
@@ -220,7 +220,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "b518cc36a7ee6507",
+      "prose": "635472696c894d28",
       "fields": [
         "decks",
         "variants[].name",

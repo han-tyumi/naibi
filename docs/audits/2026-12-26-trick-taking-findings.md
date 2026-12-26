@@ -1,7 +1,8 @@
 # 2026-12-26 — Trick-taking entries: 21 reported rules findings
 
-**7 entries, checked 2026-12-26** — `briscola`, `sueca`, `twenty-nine`,
-`pitch`, `oh-hell`, `hearts` and `spades`.
+**6 entries, checked 2026-12-26** — `briscola`, `sueca`, `twenty-nine`,
+`pitch`, `hearts` and `spades`. A seventh, `oh-hell`, had findings in its variants
+only: its nested stamp moved and its `checked.date` did not.
 
 ## What was checked
 

@@ -18,6 +18,9 @@ has been corrected from five to six for the same reason, and this one three
 times more as later sittings the same day added `canfield` and `klondike`, then
 `golf-multiplayer`, then `freecell` and `spider`.
 
+`pitch` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-trick-taking-findings.md), not in this total.
+
 **One audited, one faulty, fifteen wrong or unsupported statements** — the
 worst single entry in the audit so far, and more than twice the batch average.
 

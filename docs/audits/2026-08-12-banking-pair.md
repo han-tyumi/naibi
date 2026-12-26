@@ -7,12 +7,15 @@
 ## What was checked
 
 **11 entries, checked 2026-08-12** — the day's total across all six records of
-the date, not this sitting's. This sitting read `baccarat` and `red-dog`; the day's other ten are in
+the date, not this sitting's. This sitting read `baccarat` and `red-dog`; the day's other nine are in
 [the golf and TriPeaks record](2026-08-12-golf-and-tripeaks.md),
 [the Yukon and Forty Thieves record](2026-08-12-yukon-and-forty-thieves.md),
 [the Beggar-My-Neighbour and Egyptian Ratscrew record](2026-08-12-beggar-and-ratscrew.md),
 [the Tarneeb and Twenty-Nine record](2026-08-12-tarneeb-and-twenty-nine.md) and
 [the Hand and Foot and Indian Rummy record](2026-08-12-rummy-pair.md).
+
+`twenty-nine` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-trick-taking-findings.md), not in this total.
 
 **Two audited, two faulty, eight wrong or unsupported statements between them** —
 five in `baccarat` and three in `red-dog`.
