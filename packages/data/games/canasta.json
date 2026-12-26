@@ -185,7 +185,7 @@
     },
     {
       "name": "Modern American Canasta",
-      "description": "A newer four-player partnership game, and only a pointer here: it cannot be played from this text, so take a full rule set from pagat.com or your own group, since versions differ. It is far from the classic game. Players get 13 cards, no card opens the discard pile, and taking the pile always needs a natural pair from hand. A side's opening melds need 125 points below 3,000, 155 from there and 180 from 5,000. No meld passes seven cards. Threes are only laid out and replaced. Sevens never take wild cards, and aces only when the wild card was in the side's opening meld from the start. Wild cards may form melds of their own. Going out takes two canastas and a final discard. A canasta of seven wild cards scores 2,000, or 3,000 if all are twos, a canasta of sevens or aces 2,500, and the game runs to 8,500. Unfinished melds of sevens, aces or wild cards are penalised."
+      "description": "A newer four-player partnership game, and only a pointer here: it cannot be played from this text, so take a full rule set from pagat.com or your own group, since versions differ. It is far from the classic game. Players get 13 cards, no card opens the discard pile, and taking the pile always needs a natural pair from hand. A side's opening melds need 125 points below 3,000, 155 from there and 180 from 5,000. No meld passes seven cards. Threes are only laid out and replaced. Sevens never take wild cards, and aces only when the wild card was in the side's opening meld from the start. Wild cards may form melds of their own. Going out takes two canastas and a final discard. A canasta of seven wild cards scores 2,000, 2,500 with all four jokers, or 3,000 if all are twos, a canasta of sevens or aces 2,500, and the game runs to 8,500. Unfinished melds of sevens, aces or wild cards are penalised."
     }
   ],
   "difficulty": "complex",
@@ -222,7 +222,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "348ef9ad153a21a7",
+      "prose": "e44fe2a45d64fee7",
       "fields": [
         "decks",
         "variants[].name",

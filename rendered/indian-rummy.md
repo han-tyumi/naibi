@@ -70,7 +70,7 @@ So the difference between one life and two is not a few points; it is usually mo
 
 Packers pay their penalty regardless: 10, or 20 online, for a first-turn drop and 40 for a later one. Nobody pays anything if the stock ran out and the hand was void.
 
-Two rarities are worth knowing before they happen to you. A player who declares immediately after their very first draw collects only half from anybody who has not yet had a turn — they never had a chance to pack. And a player dealt thirteen cards that are already a complete valid hand may announce Hand-Rummy at their first turn instead of drawing: anyone who has already played a turn then pays double, packers still pay their 10, and anyone yet to play pays the ordinary rate.
+Two rarities are worth knowing before they happen to you. A player who declares immediately after their very first draw collects only half from anybody who has not yet had a turn — they never had a chance to pack. And a player dealt thirteen cards that are already a complete valid hand may announce Hand-Rummy at their first turn instead of drawing: anyone who has already played a turn then pays double, packers still pay their usual drop penalty, and anyone yet to play pays the ordinary rate.
 
 One hand is a complete game and settles itself. For a session, the common arrangements are to fix the money value of a point and settle after every deal, to agree a number of deals and total up at the end, or to play a pool in which anybody whose running total passes 101 or 201 is out and the last player standing wins. Two conventions travel with the written formats: a hand is rounded to the nearest five, so 62 goes down as 60, and it is capped at 80, so 91 goes down as 80 too.
 

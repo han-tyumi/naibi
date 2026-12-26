@@ -260,7 +260,7 @@
     },
     {
       "name": "Pennies from Heaven",
-      "description": "A relative for six in two alternating teams, differing in much more than its sevens. Use four packs with two jokers each, 216 cards, and deal each player a 13-card hand and an 11-card foot. Draw two or take the whole pile, then discard. You get your foot only at the end of a turn in which you added the seventh card to a canasta.\n\nMelds hold three to seven cards. Canastas are natural (500), mixed with one to three wilds (300), all wild (1,000) and sevens without wilds (1,500). The opening minimum is 15 on a negative score, then 50, and 90, 120 and 150 from 5,000, 10,000 and 15,000. Taking the pile needs two matching naturals, or, if no wild lies buried, your side's meld of that rank under seven. A wild card or three on top blocks it. No sevens may be discarded until both teams have a sevens canasta.\n\nGoing out needs all four kinds; meld everything, or all but one non-seven to discard, asking a partner first if you like and obeying. It scores 100. Red threes add 100 each (all eight, 1,000) for a team with a sevens canasta, else cost 100 each. Cards left in hands and feet are subtracted. Play to 20,000."
+      "description": "For six in two alternating teams. Deal 13-card hands and 11-card feet from four packs with eight jokers. Card values and wilds are as usual. Draw two or take the whole pile, then discard. You get your foot only at the end of a turn in which you added the seventh card to a canasta.\n\nMelds hold three to seven cards; a mixed one needs only two naturals. Canastas, of seven, are natural (500), mixed with one to three wilds (300), all wild (1,000) and sevens without wilds (1,500). Open with 15 on a negative score, else 50, rising to 90, 120 and 150 from 5,000, 10,000 and 15,000. Taking the pile needs two matching naturals, or, if no wild lies buried, your unfinished meld of that rank. A wild card or three on top blocks it. Black threes meld only on going out, three or more, without wilds. No sevens may be discarded until both teams have a sevens canasta.\n\nGoing out needs all four kinds; meld all, or all but one non-seven to discard, asking a partner first if you like and obeying. No partner need be in their foot. Going out scores 100. Red threes add 100 each (all eight, 1,000) for a team with a sevens canasta, else cost 100 each. Subtract cards left in hands and feet. Play to 20,000."
     },
     {
       "name": "Two, three and five players",
@@ -310,7 +310,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "0ab007383b717590",
+      "prose": "96d70dca320390a6",
       "fields": [
         "decks",
         "variants[].name",

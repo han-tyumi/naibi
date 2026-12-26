@@ -119,7 +119,7 @@
   "variants": [
     {
       "name": "Scopone and Scopone Scientifico",
-      "description": "The serious four-handed forms, always two against two with partners opposite. In Scopone the whole pack is dealt out, nine to a player, with four to the table as usual. Scopone Scientifico deals ten each and leaves the middle empty, so the opening player has no choice but to feed the table, and every card in the game is accounted for from the first move — no stock, no refills, nothing hidden but the three other hands. Some players also count a sweep made by the dealer with the very last card of the deal, so agree that before you start."
+      "description": "The serious four-handed forms, always two against two with partners opposite. In Scopone the whole pack is dealt out, nine to a player, with four to the table as usual. Scopone Scientifico deals ten each and leaves the middle empty, so the opening player has no choice but to feed the table, and every card in the game is accounted for from the first move — no stock, no refills, nothing hidden but the three other hands. In Scopone Scientifico some players also count a sweep made by the dealer with the very last card of the deal, so agree that before you start."
     },
     {
       "name": "Asso piglia tutto",
@@ -168,7 +168,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "d7e98934e62cab87",
+      "prose": "eca3c0074ae05ed1",
       "fields": [
         "decks",
         "variants[].name",

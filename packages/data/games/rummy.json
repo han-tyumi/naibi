@@ -108,7 +108,7 @@
       ]
     }
   ],
-  "goal_and_scoring": "The object of each hand is to be first to shed every card. Play runs to an agreed target, over as many hands as that takes. No figure is standard, so pick one before the first shuffle — or agree a fixed number of deals instead, which works just as well.\n\nWhen a player goes out, everyone else counts the cards still in their hand. Melds already on the table do not count for or against anybody, and neither do cards you laid off. Aces are 1, numbered cards are face value, and jacks, queens and kings are 10 each. The winner of the hand scores the sum of everything all the other players are left holding.\n\nGoing rummy doubles the whole amount collected for that hand.\n\nIf the hand ends with nobody out, the player holding the lowest count wins it and scores the difference between that count and each other player's. So counts of 6, 15, 7 and 21 give the first player 9, 1 and 15, or 25 in all. Players level for lowest share the score.\n\nThe common alternative is penalty scoring: instead of the winner collecting, each losing player writes down the value of their own leftover cards as a plus score, the winner writes zero, and the game runs until someone crosses an agreed limit, at which point the lowest total wins.\n\nTies are settled the same way under either method: if two or more players are level for the win once the target has been passed, deal again and keep playing until one of them is clear on their own.",
+  "goal_and_scoring": "The object of each hand is to be first to shed every card. Play runs to an agreed target, over as many hands as that takes. No figure is standard, so pick one before the first shuffle — or agree a fixed number of deals instead, which works just as well.\n\nWhen a player goes out, everyone else counts the cards still in their hand. Melds already on the table do not count for or against anybody, and neither do cards you laid off. Aces are 1, numbered cards are face value, and jacks, queens and kings are 10 each. The winner of the hand scores the sum of everything all the other players are left holding.\n\nGoing rummy doubles the whole amount collected for that hand.\n\nUnder the main scoring, if the hand ends with nobody out, the player holding the lowest count wins it and scores the difference between that count and each other player's. So counts of 6, 15, 7 and 21 give the first player 9, 1 and 15, or 25 in all. Players level for lowest share the score.\n\nThe common alternative is penalty scoring: instead of the winner collecting, each losing player writes down the value of their own leftover cards as a plus score, the winner writes zero, and the game runs until someone crosses an agreed limit, at which point the lowest total wins. A hand that ends with nobody out has everyone, the lowest included, write down their own cards.\n\nTies are settled the same way under either method: if two or more players are level for the win once the target has been passed, deal again and keep playing until one of them is clear on their own.",
   "variants": [
     {
       "name": "Block Rummy",
@@ -116,7 +116,7 @@
     },
     {
       "name": "Boathouse Rum",
-      "description": "A rummy for two to six, dealing ten cards each to two players, seven to three or four and six to five or six. Each turn you pick up a pair, either off the stock or off the discards, and throw just one, so hands grow. Sources differ on the stock draw: Bicycle and one account of 500 Rum give two cards, while an ordinary rummy draw is one, so agree it. Bicycle lets a sequence go round the corner, as in K-A-2, and lets players meld and lay off as they go; some tables forbid one or both, keeping every hand concealed until somebody goes out. A player caught with cards pays the pip value of everything unmatched, an ace counting 11, and going out all at once with nothing laid down earlier doubles what the others pay."
+      "description": "A rummy for two to six, dealing ten cards each to two players, seven to three or four and six to five or six. Each turn you pick up a pair, either off the stock or off the discards, and throw just one, so hands grow. Bicycle also lets a sequence go round the corner, as in K-A-2, which pagat calls unusual in rummy generally, and lets players meld and lay off as they go. A stricter form gives the second card only to a player who takes the top discard, drawn from the next discard or the stock, bars the round-the-corner run and keeps every hand concealed until somebody goes out, so agree which you are playing. A player caught with cards pays the pip value of everything unmatched, an ace counting 11, and going out all at once with nothing laid down earlier doubles what the others pay."
     },
     {
       "name": "Knock Rummy",
@@ -147,7 +147,7 @@
   ],
   "checked": {
     "date": "2026-12-26",
-    "prose": "a793e3d045fcd537",
+    "prose": "875d54f85ac2f672",
     "fields": [
       "setup",
       "play",
@@ -161,7 +161,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "4f68862c809b9c03",
+      "prose": "8f418d49b507842b",
       "fields": [
         "decks",
         "variants[].name",

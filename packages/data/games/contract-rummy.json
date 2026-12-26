@@ -161,7 +161,7 @@
     },
     {
       "name": "Progressive Rummy",
-      "description": "Two packs and four jokers, 108 cards, 11 dealt every time, with twos wild as well as jokers. Its fifteen contracts in order: two sets of three; a set of three and a run of four; two sets of four; two runs of four; two sets of three and a run of four; a set of four and a run of five; two sets of five; two runs of five; four sets of three; three runs of four; three sets of four; five runs of three; five sets of three; a set of five, a run of five and a pair; two sets of three and a run of five. A set may repeat identical cards, a meld may hold any number of wilds, melded wilds stay put, and aces run high or low but not both. Once your contract is down you may lay off at once. Buying is allowed only in deals nine to fourteen, once a deal, or twice in deals twelve and thirteen; each buy takes the discard plus an unseen stock card. Wilds cost 20, aces 15, court cards and tens 10 and the rest 5. Lowest total after fifteen deals wins."
+      "description": "Two packs and four jokers, 108 cards, 11 dealt every time, with twos wild as well as jokers. Its fifteen contracts in order: two sets of three; a set of three and a run of four; two sets of four; two runs of four; two sets of three and a run of four; a set of four and a run of five; two sets of five; two runs of five; four sets of three; three runs of four; three sets of four; five runs of three; five sets of three; a set of five, a run of five and a pair; two sets of three and a run of five. A set may repeat identical cards, a meld may hold any number of wilds, melded wilds stay put, and aces run high or low but not both. Once your contract is down you may lay off at once. Buying is allowed only in deals nine to fourteen, once a deal, or twice in deals twelve and thirteen; a buy takes the discard, and in deals twelve and thirteen the top stock card too. Wilds cost 20, aces 15, court cards 10 and three to ten 5. Lowest total after fifteen deals wins."
     },
     {
       "name": "Liverpool Rummy",
@@ -206,7 +206,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "41f141b40d46b1b4",
+      "prose": "823c2965471f4d65",
       "fields": [
         "decks",
         "variants[].name",
