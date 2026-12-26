@@ -77,7 +77,7 @@
     },
     {
       "name": "Playing it at home without a house",
-      "description": "The banker holds a real edge here, so rotate the seat every few hands or the evening has a foregone conclusion. Set a cap on what a single hand can pay before dealing — a hundred to one on a raise is a serious liability at any stake worth playing for — and agree it out loud. Dropping the qualifier makes the game close to even and rather duller; halving the raise to one ante instead of two is the gentler adjustment."
+      "description": "The banker holds a real edge here, so rotate the seat every few hands or the evening has a foregone conclusion. Set a cap on what a single hand can pay before dealing — a hundred to one on a raise is a serious liability at any stake worth playing for — and agree it out loud. To flatten that edge instead, make the raise one ante rather than two and leave the qualifier where it is. That comes out about even, though it also makes folding wrong with any hand, so the one decision goes with it. Dropping the qualifier is not a mild change: with the full ladder still paying, the players win more than half an ante a hand on average, and even with every raise cut to even money they stay about a third of an ante ahead. Those figures come from simulating the deals, not from a published table."
     },
     {
       "name": "The stud game it borrows from",
@@ -94,7 +94,8 @@
   ],
   "sources_consulted": [
     "Pagat",
-    "Wikipedia"
+    "Wikipedia",
+    "Wizard of Odds"
   ],
   "checked": {
     "date": "2026-08-07",
@@ -110,8 +111,8 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "cf55490b80c53096",
+      "date": "2026-12-26",
+      "prose": "c8df202ff5b76b3d",
       "fields": [
         "decks",
         "variants[].name",
@@ -126,7 +127,8 @@
       ],
       "sources": [
         "Pagat",
-        "Wikipedia"
+        "Wikipedia",
+        "Wizard of Odds"
       ]
     }
   }

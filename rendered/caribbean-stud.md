@@ -78,13 +78,13 @@ The house edge is real and it lives in the qualifier: play as well as the game c
 
 **The progressive jackpot** — A separate fixed stake, put down with the ante, that pays on the strength of your own five cards alone — it takes no notice of the dealer, the qualifier, or whether you folded. A flush or better pays, with the smaller hands paying set amounts and a straight flush usually taking a share of a running meter and a royal flush the lot. It is the worst bet on the table by some distance until the meter has grown enormous, and it is the reason the game is offered.
 
-**Playing it at home without a house** — The banker holds a real edge here, so rotate the seat every few hands or the evening has a foregone conclusion. Set a cap on what a single hand can pay before dealing — a hundred to one on a raise is a serious liability at any stake worth playing for — and agree it out loud. Dropping the qualifier makes the game close to even and rather duller; halving the raise to one ante instead of two is the gentler adjustment.
+**Playing it at home without a house** — The banker holds a real edge here, so rotate the seat every few hands or the evening has a foregone conclusion. Set a cap on what a single hand can pay before dealing — a hundred to one on a raise is a serious liability at any stake worth playing for — and agree it out loud. To flatten that edge instead, make the raise one ante rather than two and leave the qualifier where it is. That comes out about even, though it also makes folding wrong with any hand, so the one decision goes with it. Dropping the qualifier is not a mild change: with the full ladder still paying, the players win more than half an ante a hand on average, and even with every raise cut to even money they stay about a third of an ante ahead. Those figures come from simulating the deals, not from a published table.
 
 **The stud game it borrows from** — Traditional stud poker is a different animal: cards are dealt one at a time, most of them face up, with a betting round after each, and every player is playing against the others rather than against a bank. Bluffing exists there because the opponents make decisions and can be made to regret them. Seven Card Stud is in this collection and is the closest relative here.
 
 **Tags:** beginner-friendly, betting, large-group, luck
 
-*Rules checked against: Pagat, Wikipedia.*
+*Rules checked against: Pagat, Wikipedia, Wizard of Odds.*
 
 ---
 
