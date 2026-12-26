@@ -11,7 +11,7 @@
 
 ## Setup
 
-Strictly two players, and the first thing to fix in your head is the rank order, because it is not the usual one: A, 10, K, Q, J, 9, 8, 7. The ten sits second, above the king. It is also, along with the ace, one of only two cards worth capturing. Read the ten as a low card and you will spend the evening feeding the two most valuable cards in every suit to the other side of the table.
+The game described here is for two. Three- and four-handed forms have published rules as well: three packs for three players, played to 2,000 with a triple bezique worth 1,500, and four packs for four, each for themselves or in partnerships. The first thing to fix in your head is the rank order, because it is not the usual one: A, 10, K, Q, J, 9, 8, 7. The ten sits second, above the king. It is also, along with the ace, one of only two cards worth capturing. Read the ten as a low card and you will spend the evening feeding the two most valuable cards in every suit to the other side of the table.
 
 The pack is 64 cards. Take everything below the seven out of two standard decks and shuffle what remains together, which leaves two copies of every card from the ace down.
 
@@ -35,11 +35,11 @@ A meld is laid face up in front of you and stays there, but the cards are still 
 
 A trick buys one scored meld and no more. If laying cards down happens to complete two, say so and score the second after your next trick, assuming it survives that long.
 
-Re-using cards is where the game rewards planning, and it has a rule with a direction to it. A card already melded can join a different kind of combination later, but only one worth more than the one it came from. A king counted in a marriage can go on to be part of four kings; a king counted in four kings cannot be walked back into a marriage. What you may never do is score the same kind of combination twice with the same card — the queen you married cannot be married again to the pack's other king of her suit.
+Re-using cards is where the game rewards planning, and accounts differ on how far it goes. In all of them a card already melded may join a different kind of combination later but may not score the same kind again — the queen you married cannot be married to the pack's other king of her suit. The strict version also lets a card move only toward a more valuable combination, so a king counted in four kings cannot be walked back into a marriage. The 1911 Britannica and Foster apply that order only within a family (marriage and sequence; the beziques; the sets of four), so there the king may still be married afterwards. Card Game Heaven likewise expects kings from a set of four to be married later. Agree which you are playing. One step up is open in the Britannica and Foster accounts even after scoring: a bezique already counted for 40 can be raised to the double bezique for 500 by adding the second pair while the first is still on the table.
 
 THE SEVEN OF TRUMPS
 
-The seven of trumps, the dix, is worth 10 and is handled apart from the melds. A seven turned up for trumps at the deal scores its 10 for the dealer there and then. Holding one, you may swap it for the turned-up trump card when it is your turn to lead, taking that card into hand and scoring 10. There are two of them in the pack; the second scores its 10 simply for being played to a trick.
+The seven of trumps, the dix, is worth 10 and is handled apart from the melds. A seven turned up for trumps at the deal scores its 10 for the dealer there and then. Holding one, you may swap it for the turned-up trump card when it is your turn to lead, taking that card into hand and scoring 10. There are two of them in the pack; in one account the second scores its 10 simply for being played to a trick. The 1911 Britannica, Foster and Card Game Heaven instead have a seven score when its holder shows or declares it after winning a trick.
 
 The stock runs for twenty-four tricks. On the last of them the winner draws the final face-down card and the loser takes the turn-up, which leaves eight cards each and nothing to draw from.
 
@@ -59,7 +59,7 @@ Three penalties are recorded, and they exist because the two-hand game is easy t
 
 ## Goal & scoring
 
-You are playing to 1,000 points, which usually takes three or four hands. Points arrive from two places that pull against each other, and learning which one to chase in a given hand is the whole game.
+You are playing to 1,000 points, which usually takes three or four hands. A French account ends the game the moment a meld takes someone to the target, and when both pass it only once brisques are counted, gives it to the higher total. Points arrive from two places that pull against each other, and learning which one to chase in a given hand is the whole game.
 
 Melds are the larger source and the more spectacular. They are declared one at a time, only by the winner of a trick, and they run from a plain marriage at 20 up to the double bezique at 500 — a single declaration worth half the game. The bezique itself is the combination the game is named for, and it is fixed rather than following trumps: the queen of spades with the jack of diamonds, whatever suit happens to be trumps that hand.
 
@@ -86,19 +86,19 @@ Memory does the rest. With two of every card there are eight of each rank in pla
 
 ## Variants
 
-**Rubicon Bezique** — The four-pack game, 128 cards, and one of the two forms one account records as still played in the United States. Nine cards each, and no card is turned for trumps — the suit is set by the first marriage or sequence anybody scores, so the opening tricks are played blind. The dix loses its value entirely, the last trick jumps to 50, and a sequence in a plain suit is worth 150. Beziques multiply: 40, then 500 for two, 1,500 for three and 4,500 for four. Each deal is its own game, scores rounded down to the nearest 100, and the winner takes 500 plus the difference. Fail to reach 1,000 and you are rubiconed, which hands your opponent 1,000 plus both scores added together — so the target is not a finish line but a floor you have to clear.
+**Rubicon Bezique** — The four-pack game, 128 cards, and one of the two forms one account records as still played in the United States. Nine cards each, and no card is turned for trumps — the suit is set by the first marriage or sequence anybody scores, so the opening tricks are played blind. The dix loses its value entirely, the last trick jumps to 50, and a sequence in a plain suit is worth 150. Beziques multiply: 40, then 500 for two, 1,500 for three and 4,500 for four. Each deal is its own game, scores rounded down to the nearest 100, and the winner takes 500 plus the difference. Fail to reach 1,000 and you are rubiconed, which hands your opponent 1,000 plus both scores added together — so the target is not a finish line but a floor you have to clear. Brisques stay out of the score unless they are needed to settle a close result or to lift the loser to 1,000; Britannica and Foster also give the winner 300 more for them when the loser is rubiconed. The rule that sets this game furthest apart is re-forming: once a card from a scored combination has been played, a like card can take its place and the combination scores again.
 
 **Six-pack, or Chinese Bezique** — Rubicon again, scaled up: six packs, 192 cards, twelve dealt to each player. It is the version Winston Churchill played and was an early expert at, and the other of the two forms still recorded in play in the United States. The extra packs make the huge melds reachable rather than theoretical, and a hand takes correspondingly longer.
 
-**Polish Bezique** — One rule changes and the whole game turns over: melds are built only from cards you have captured in tricks, never from your hand. Won tricks stay face up in front of you, and after each one you may score up to two melds, since each of the two cards you have just taken can feed one. Melding also carries on after the stock is gone, which standard bezique forbids. Winning tricks stops being a way of buying the right to declare and becomes the only way to assemble anything.
+**Polish Bezique** — One rule changes and the whole game turns over: melds are built only from cards you have captured in tricks, never from your hand. Won tricks stay face up in front of you, and after each one you may score up to two melds, since each of the two cards you have just taken can feed one. Melding also carries on after the stock is gone, which standard bezique forbids. The 1911 Britannica's version is more generous: the cards from one trick can be used at once in every combination of a different kind that they complete (its example scores four together), and the game is at least 2,000. Winning tricks stops being a way of buying the right to declare and becomes the only way to assemble anything.
 
 **Stricter melds** — Two tightenings, recorded as variations rather than as the rule. The bezique may be made to move: when spades or diamonds are trumps it becomes the queen of clubs with the jack of hearts instead, so the combination is never in the trump suit. And a meld of four may be required to hold one card of each suit, which stops the doubled pack producing four kings out of two pairs and makes every such meld considerably harder.
 
-**Carte blanche** — A hand dealt with no ace, ten, king, queen or jack in it can be shown to your opponent and scored for 50. One account records it as a regional addition rather than part of the two-hand game, though it is standard in Rubicon, where you may score it again on every draw until a court card finally arrives.
+**Carte blanche** — A hand dealt with no ace, ten, king, queen or jack in it can be shown to your opponent and scored for 50. One account records it as a regional addition rather than part of the two-hand game, though it is standard in Rubicon. There the hand need only lack kings, queens and jacks, so aces and tens do not spoil it, and you may score it again on every draw until one of those three finally arrives.
 
 **Tags:** classic, counting, long-game, strategy, two-player
 
-*Rules checked against: Pagat, Wikipedia.*
+*Rules checked against: Pagat, Wikipedia, Britannica, Card Game Heaven, Foster.*
 
 ---
 
