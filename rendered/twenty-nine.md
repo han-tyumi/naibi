@@ -35,9 +35,15 @@ The winner now chooses trumps in secret. Take your four indicator cards, square 
 
 The lead falls to the dealer's left. Follow suit while you can. Until trumps are out in the open they do nothing at all: a trick played before the reveal goes to whoever put down the best card in whichever suit opened it, and a card belonging to the still-hidden trump suit is, for that trick, just a card.
 
-The reveal is triggered by shortage, not by choice. The first player who cannot follow suit asks the bidder to declare, and the bidder turns the indicator over for everybody to see. If it is the bidder who runs out first, they must announce it themselves. From that trick onwards the game behaves normally — a trump beats any plain card, the biggest trump beats the other trumps, and where nobody trumps at all the trick goes to whoever played highest in the suit that opened it.
+The reveal is triggered by shortage, and tables differ on whether it is then compulsory, so choose one of two forms before the first deal.
 
-Two things about the reveal catch people out. It costs nothing to be the one who asks — you may still play any card you like to the trick, and there is no obligation to trump even though you are the reason everyone now knows what trumps are. And it is possible for the reveal never to happen at all, if every player holds two cards of every suit. In that case the deal is dead: neither side scores and the cards are gathered up.
+In the first, the first player who cannot follow suit asks the bidder to declare, and the bidder turns the indicator over for everybody to see. If it is the bidder who runs out first, they must announce it themselves. From that trick onwards the game behaves normally — a trump beats any plain card, the biggest trump beats the other trumps, and where nobody trumps at all the trick goes to whoever played highest in the suit that opened it.
+
+In this form it costs nothing to be the one who asks: you may still play any card you like to the trick, with no obligation to trump even though you are the reason everyone now knows what trumps are.
+
+The second form, which Wikipedia gives and pagat lists as a variation, turns both points round. A player who cannot follow suit need not ask and may simply discard, leaving trumps hidden. Asking carries a price: whoever asks has to trump that trick, given a trump to do it with.
+
+Under either form the reveal can fail to happen at all, if every player holds two cards of every suit, and under the second it can also fail because nobody chose to ask. The deal is then dead: neither side scores and the cards are gathered up.
 
 Royals. A player still holding both the king and the queen of trumps may declare them — the pair is called Royals — but only once trumps have been shown, and only immediately after their own side has won a trick. Both cards must still be in hand; declaring is impossible if either has already been played. What Royals does is move the target rather than score anything: declared by the bidding side it takes 4 points off what they need, and declared by a defender it adds 4 to what the bidders need. Neither adjustment can push the requirement below the minimum bid or above 28.
 

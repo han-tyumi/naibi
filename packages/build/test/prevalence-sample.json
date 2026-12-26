@@ -569,6 +569,16 @@
   ],
   "edited_since": [
     {
+      "n": 33,
+      "game": "pitch",
+      "why": "Removed by the 2026-12-26 trick-taking findings pass. The sentence said no fixed alternative target is standard for cutthroat pitch, while the cited sources give other targets, so the variant now names them. The hedged verdict stands as a marker judgement and the replacement is not sampled."
+    },
+    {
+      "n": 29,
+      "game": "oh-hell",
+      "why": "Removed by the 2026-12-26 trick-taking findings pass. The entry's scoring section already gives two base methods and calls the point-a-trick one the most widespread, so this variant repeated that one and counted it again; it now describes only the squared scheme. The verdict above stands as a marker judgement and is not revised."
+    },
+    {
       "n": 26,
       "game": "koi-koi",
       "why": "Removed by the 2026-08-14 koi-koi audit. The claim verdict is confirmed rather than revised: neither source read ranks the sake cup against the other cards, and what one of them actually says is that the card is overpowered and that many house rules exist to curb it — which is what the entry says now. Second sampled sentence deleted for exactly the reason the vocabulary flagged it, after the held-out sample's item 1 the same day."

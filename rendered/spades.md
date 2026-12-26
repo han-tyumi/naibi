@@ -24,7 +24,7 @@ A bid of 0 is nil, a declaration that you personally will win no tricks whatsoev
 
 A blind nil is committed to sight unseen, so it has to be called out the moment the deal ends, before you fan your cards. Most tables allow it only to a side trailing by 100 points or more. Bidding then proceeds normally around the table, and once the last bid has been made, with nobody yet having led, the blind bidder slides two cards face down to their partner and takes back two that the partner sends over face down in return. That trade exists so the bidder can dump two likely winners and pick up junk, leaving the partner to carry the extra strength.
 
-The first trick is led by whoever sits to the dealer's left, and it may not be opened with a spade. Play continues clockwise. You must follow the suit led if you can; if you are void you may play any card at all, including a spade. Spades are permanent trumps: any spade beats every plain card, and the highest spade in a trick takes it. A trick nobody spaded goes to the highest card of the led suit. A card of some third suit never wins. Whoever takes a trick opens the following one.
+The first trick is led by whoever sits to the dealer's left, and it may not be opened with a spade. Play continues clockwise. You must follow the suit led if you can; if you are void you may play any card at all, including a spade. Spades are permanent trumps: any spade beats every plain card, and the highest spade in a trick takes it. With no spade in it, a trick belongs to the biggest card of whatever suit opened it. A card of some third suit never wins. Whoever takes a trick opens the following one.
 
 Nobody may open a trick with a spade until the suit is broken, which happens once some spade has fallen on a trick led in another suit, whether that was a deliberate ruff or a helpless discard. The one exception is a player holding nothing but spades, who may lead one. Nothing stops you trumping in the first time you are void; that is normally how spades get broken.
 
@@ -64,7 +64,7 @@ Play continues until a side is at 500 or more at the end of a hand. If both side
 
 **Suicide Spades** — Exactly one member of each side must bid nil on every hand, and the partner bids normally and carries the trick contract alone — held, under the same account's minimum-bid rule, to at least 4. Scores swing enormously and the game becomes almost entirely about protecting a partner's nil.
 
-**Mirror** — Bidding judgement is removed altogether: you must bid the number of spades in your hand, whatever that is. A player dealt no spades therefore bids nil, and has no choice about it. The whole game shifts onto the play of the cards. The same source lists the idea being applied to other suits — bid your diamonds instead — as a further step.
+**Mirror** — Bidding judgement is removed altogether: your bid is simply a count of the spades you were dealt, like it or not. A player dealt no spades therefore bids nil, and has no choice about it. The whole game shifts onto the play of the cards. The same source lists the idea being applied to other suits — bid your diamonds instead — as a further step.
 
 **Jokers and high deuces** — Both jokers join the pack as the two highest trumps, the big joker above the little joker, and the twos of clubs and hearts come out so the deal still comes to 13 each. Where the accounts differ is what happens to the two deuces left in the pack. In the plain form only the two of spades is promoted, making it the third highest trump, so the order runs big joker, little joker, two of spades, then the ace of spades on down to the three. A New York form promotes the two of diamonds as well and puts it ABOVE the two of spades, and counts it as a spade for following suit. Settle which of those you are playing before the first deal rather than mid-trick.
 
@@ -72,9 +72,15 @@ Play continues until a side is at 500 or more at the end of a hand. If both side
 
 **Three-handed Spades** — No partnerships, and a deal of its own: 17 cards each, and the one card left over is simply set aside for that game. Do not take a card out to make it come out even — the two of clubs has a job. It has to be led to the first trick by whoever holds it, the three of clubs standing in on the rare occasion the two is the discarded card, and the other two players must follow with a club if they have one. A player with no club may take the trick with a spade or throw a card of another suit to refuse it. Add the two jokers as the highest trumps of all and the pack is 54, which deals 18 each instead.
 
+Each player bids and scores alone: 10 for each trick bid when the bid is made, and minus the same when it falls short. Overtricks bite at once here. Every trick beyond the bid takes 10 off what the contract pays, so bidding 4 and taking 5 earns 30. Counting bags up to ten, as the partnership game does, is only a variation in this form.
+
+**Six-handed Spades** — Three partnerships of two, partners sitting opposite each other. Shuffle two packs together and take out two matching low cards, either both 2s of diamonds or both 2s of clubs, leaving 102 cards, 17 each. Bidding and scoring are as in the four-handed game.
+
+With two of nearly every card, agree what happens when a pair meets in one trick. Pagat has the second beat the first. Wikipedia records tables that do the opposite and give it to the first, and also a cancellation form, without both 2s of hearts, in which the two cancel and neither can win.
+
 **Tags:** classic, counting, partnership, strategy
 
-*Rules checked against: Pagat, Bicycle Cards, Trickster Cards, VIP Spades, Spades.co, DKM Games, MPL Games.*
+*Rules checked against: Pagat, Bicycle Cards, Trickster Cards, VIP Spades, Spades.co, DKM Games, MPL Games, Wikipedia.*
 
 ---
 

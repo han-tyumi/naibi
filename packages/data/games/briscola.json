@@ -81,7 +81,7 @@
       "note": "Thirty-six cards, two partnerships of three, only six tricks in the deal."
     }
   ],
-  "play": "The player on the dealer's right leads to the first trick, and thereafter whoever won the last trick leads to the next.\n\nThen comes the rule that makes Briscola what it is: there is no obligation to follow suit, ever. Whatever is led, you may answer with any card in your hand. Nobody is ever squeezed into throwing away a good card, so every trick is a free choice between spending a counter and hoarding it.\n\nA trick is won by the highest trump played to it. With no trump in it, the trick falls to whoever played highest in whatever suit was led, and cards of the two or three suits that are neither trump nor the led suit cannot win it no matter how high they rank — a discarded ace off-suit takes nothing and gives away eleven points to whoever does win. The winner turns the trick face down onto their pile.\n\nDrawing keeps hands at three. A completed trick is followed by a round of replenishment, one card to everybody: it opens with whoever took the trick and travels counter-clockwise from there. Every player count that uses a stock divides the remainder evenly, so no round of drawing runs dry partway through and nobody is left a card short. It is that final round which strips the pile down to the exposed trump, so the trump card falls to whoever sits last in the drawing order — with two players, the one who has just lost the trick. From then on nothing is replaced, so every deal ends with three drawless tricks in which the whole remaining pack is, in principle, knowable. Counting what has already gone is where the game stops being luck.\n\nThe hand ends when everybody has run out of cards.\n\nPartnerships. Most tables let partners help each other along in one of two ways, and the first trick is played in silence under either. One way is an agreed set of facial signals — segni — flashed when the opponents are not looking, each standing for one high trump: lips stretched over the teeth for the ace, the mouth pulled to one side for the three, a glance upward for the king, the tip of the tongue for the horse, a shrugged shoulder for the jack. The other, reported around Rome, is a limited vocabulary of questions and orders belonging to whoever leads the trick: you may ask a partner whether they hold low trumps, whether they hold high ones, whether they hold an ace or three outside trumps, or whether they can take the trick without trumping, and you may instruct them to do any of those things. What you may not ask about is the ace or the three of trumps themselves. Some groups allow neither, so decide before the first deal which kind of table you are at.\n\nAt five players the arithmetic stops working and the game turns into a different one, in which the whole pack is dealt out, there is no stock, and the trump suit is settled by auction.",
+  "play": "The opening lead belongs to the player on the dealer's right; after that, each trick's winner starts the next.\n\nThen comes the rule that makes Briscola what it is: there is no obligation to follow suit, ever. Whatever is led, you may answer with any card in your hand. Nobody is ever squeezed into throwing away a good card, so every trick is a free choice between spending a counter and hoarding it.\n\nAny trump beats the plain cards, and the biggest trump takes the trick. With no trump in it, the trick falls to whoever played highest in whatever suit was led, and cards of the two or three suits that are neither trump nor the led suit cannot win it no matter how high they rank — a discarded ace off-suit takes nothing and gives away eleven points to whoever does win. The winner turns the trick face down onto their pile.\n\nDrawing keeps hands at three. A completed trick is followed by a round of replenishment, one card to everybody: it opens with whoever took the trick and travels counter-clockwise from there. Every player count that uses a stock divides the remainder evenly, so no round of drawing runs dry partway through and nobody is left a card short. It is that final round which strips the pile down to the exposed trump, so the trump card falls to whoever sits last in the drawing order — with two players, the one who has just lost the trick. From then on nothing is replaced, so every deal ends with three drawless tricks in which the whole remaining pack is, in principle, knowable. Counting what has already gone is where the game stops being luck.\n\nThe hand ends when everybody has run out of cards.\n\nPartnerships. Most tables let partners help each other along in one of two ways, and the first trick is played in silence under either. One way is an agreed set of facial signals — segni — flashed when the opponents are not looking, each standing for one high trump: lips stretched over the teeth for the ace, the mouth pulled to one side for the three, a glance upward for the king, the tip of the tongue for the horse, a shrugged shoulder for the jack. The other, reported around Rome, is a limited vocabulary of questions and orders belonging to whoever leads the trick: you may ask a partner whether they hold low trumps, whether they hold high ones, whether they hold an ace or three outside trumps, or whether they can take the trick without trumping, and you may instruct them to do any of those things. What you may not ask about is the ace or the three of trumps themselves. Some groups allow neither, so decide before the first deal which kind of table you are at.\n\nAt five players the arithmetic stops working and the game turns into a different one, in which the whole pack is dealt out, there is no stock, and the trump suit is settled by auction.",
   "figures": [
     {
       "kind": "ranking",
@@ -165,7 +165,7 @@
   "variants": [
     {
       "name": "Briscola Chiamata",
-      "description": "The five-handed game, also met as Briscola Bastarda, Briscola Assassina or Briscolone. All forty cards are dealt out, eight each, with no stock and no turned trump. The auction is for the right to call a partner, and it runs downwards: bidders name a rank only and never a suit, each bid must be lower than the last, and the auction goes to whoever will settle for the weakest partner. The winner then names the trump suit, and whoever holds the called card in that suit is their partner — silently, so for the first few tricks nobody is sure who they are helping. Bidding as far down as the two turns the auction into a points auction instead, each bid promising more than the last. The caller's side must take 61 card points, or whatever higher figure was bid; the other three win by holding them to 60. A caller who names a card in their own hand plays alone against four, and wins or loses double for it."
+      "description": "Five-handed, also met as Briscola Bastarda, Briscola Assassina or Briscolone. All forty cards are dealt, eight each: no stock, no turned trump. The auction, for the right to call a partner, runs downwards: bidders name a rank only, never a suit, each lower than the last, so it goes to whoever will settle for the weakest partner. The winner then names trumps, and whoever holds the called card in that suit is silently their partner. Bidding past the two turns it into a points auction, each bid higher than the last. The caller's side must take 61 card points, or whatever higher figure was bid. A caller who names a card from their own hand plays alone against four. Whoever called, the opening lead comes from the dealer's right.\n\nScore game points, plus for winners, minus for losers: with a partner the caller has 2 at stake and everyone else 1; alone, the caller has 4 and each opponent 1. For points bids pagat doubles this from 71 to 80, triples it from 81 to 90, takes it four times from 91 to 100 and five times above; Italian Wikipedia only doubles above 70 and triples above 81. A sweep doubles again: all eight tricks for pagat, all 120 points for Italian Wikipedia."
     },
     {
       "name": "Briscola Scoperta",
@@ -201,11 +201,12 @@
     "Board Game Arena",
     "Denexa Games",
     "Gambiter",
-    "Official Game Rules"
+    "Official Game Rules",
+    "Italian Wikipedia"
   ],
   "checked": {
-    "date": "2026-08-09",
-    "prose": "aa0ed1682339337d",
+    "date": "2026-12-26",
+    "prose": "986df44c48d9cd81",
     "fields": [
       "setup",
       "play",
@@ -213,12 +214,13 @@
       "background"
     ],
     "sources": [
+      "Italian Wikipedia",
       "Pagat",
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "9fa756a0e3819f39",
+      "date": "2026-12-26",
+      "prose": "b518cc36a7ee6507",
       "fields": [
         "decks",
         "variants[].name",
@@ -232,6 +234,7 @@
         "scoring_table[].note"
       ],
       "sources": [
+        "Italian Wikipedia",
         "Pagat",
         "Wikipedia"
       ]
