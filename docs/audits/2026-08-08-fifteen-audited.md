@@ -7,13 +7,19 @@
 ## What was checked
 
 
-**13 entries, checked 2026-08-08**, in six groups. The first is `sueca`, opened
+**11 entries, checked 2026-08-08**, in six groups. The first is `sueca`, opened
 for one reason and rewritten for four. The reason was a corpus-internal duplicate: its sentence for what wins
 a trick stood one article away from `euchre`'s, twenty words identical. Nothing
 here checks for that. `npm run originality` compares an entry against its
 sources and never against the rest of the collection — and it computes exactly
 that comparison anyway, 5,302 of our own pairs per run, to calibrate the bar,
 then keeps the numbers and discards which pair produced them.
+
+`sueca` and `hearts` have since been re-stamped 2026-12-26 and are counted in
+[that day's record](2026-12-26-trick-taking-findings.md), not in this total.
+
+`five-card-draw` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-poker-casino-and-bluffing-findings.md), not in this total.
 
 Measuring it exhaustively found **394 cross-game passage pairs at or above the
 bar** before the rewrite below and **387 after it** — the one sentence accounted

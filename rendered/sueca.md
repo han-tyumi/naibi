@@ -10,15 +10,17 @@
 
 ## Setup
 
-Sueca is the national card game of Portugal and is played in Brazil, Angola and wherever else Portuguese is spoken. It is for four and only four, in two fixed partnerships, partners sitting opposite one another.
+Sueca is played all over Portugal, and in Brazil and Angola too. It is for four and only four, in two fixed partnerships, partners sitting opposite one another.
 
 Take an ordinary pack, drop the jokers and pull out every eight, nine and ten. Forty cards remain. Deal and play go counter-clockwise in Portugal, so cards move to the dealer's right and the deal passes right after each hand; in Brazil the whole rotation is reversed and everything runs to the left instead.
 
-Choose the first dealer by cutting, low card taking it. Preparing the pack is split between the dealer's two neighbours — the right hand shuffles it, the left hand cuts it — and then the whole forty goes out, ten cards apiece. The mechanics of that are described differently wherever you look — singly or in one block of ten, starting from the dealer's right or the dealer's left — and the sources do not even agree on which form is Portuguese and which Brazilian, so take your table's and do not worry about it. Dealing in blocks is quick and, since every card is dealt anyway, gives nothing away. What no version varies is where trumps come from: nobody chooses them, they fall out of the deal. One of the dealer's own ten is exposed to the table before the dealer takes it up, and the suit on its face governs the entire deal. The dealer then picks it up and holds it like any other card. Some tables would rather it stayed face up in front of the dealer until the moment it is actually played. Either way the suit is public and the card is the dealer's to play, but say which before the first deal so that nobody thinks a card is being concealed. Nothing is left over, there is no stock and no bidding, so within a few seconds of the shuffle everybody is looking at a complete hand and a known trump suit.
+Choose the first dealer at random. Preparing the pack is split between the dealer's two neighbours — the right hand shuffles it, the left hand cuts it — and then the whole forty goes out, ten cards apiece. The mechanics of that are described differently wherever you look — singly or in one block of ten, starting from the dealer's right or the dealer's left — and the sources do not even agree on which form is Portuguese and which Brazilian, so take your table's and do not worry about it. Dealing in blocks is quick and, since every card is dealt anyway, gives nothing away. Nobody chooses trumps; they fall out of the deal. One of the dealer's own ten is exposed to the table before the dealer takes it up, and the suit on its face governs the entire deal. The dealer then picks it up and holds it like any other card. Some tables would rather it stayed face up in front of the dealer until the moment it is actually played. Either way the suit is public and the card is the dealer's to play, but say which before the first deal so that nobody thinks a card is being concealed. Nothing is left over, there is no stock and no bidding, so within a few seconds of the shuffle everybody is looking at a complete hand and a known trump suit.
+
+The Azores do two things differently. The sevens come out of the pack in place of the tens, and the ten takes over as the second-highest card of its suit, worth 10. The twelve cards left out are then cut to fix the trump suit, so no card of the dealer's is shown.
 
 Two things then need to be in your head. The first is the ranking, which is not the order printed on the cards and cannot be worked out from them: it is arranged so that the two cards carrying the heaviest point values are also the two that win tricks, which means the cards you most want are the cards hardest to take. The second is that the pack is worth 120 in all and each suit carries thirty of it, so the counters are spread evenly and there is no cheap suit to attack.
 
-Unusually for a partnership game of this family, there is no signalling tradition here. Portuguese practice bans it outright: no table talk, no faces, nothing but the cards.
+Partners may not talk or signal to each other; the cards are all they have. Wikipedia adds that a casual game may override this, with signs agreed between partners beforehand.
 
 ## Play
 
@@ -32,7 +34,7 @@ Ten tricks exhaust the hands and the deal is over.
 
 Because every card is dealt and the trump card was shown, nothing is hidden except the distribution across the three hands you cannot see. Good players work it out from the discards, and this is where the ban on signals bites: the only way to tell your partner that you are out of hearts and full of trumps is to demonstrate it, which necessarily tells the opponents too. Leading a suit your partner can ruff, or leading trumps early to strip them from the opposition before the aces and sevens come out, are the two standard plans.
 
-Revoking — failing to follow suit when you held the suit — is treated seriously, and the deal stops the moment it is spotted. What it costs is a table rule. The usual penalty is two games to the innocent side, and some tables make it the whole four-game rubber, there and then. Agree which applies before anybody deals, because under the harsher one a single careless card can end the entire session.
+Revoking — failing to follow suit when you held the suit — is treated seriously, but what it costs is a table rule. Pagat notes that some play the offending side loses two games. Agree the penalty before anybody deals.
 
 ![Sueca card figure](diagrams/sueca-fig1.svg)
 
@@ -67,9 +69,15 @@ Beyond 61 the incentive changes shape. A side already sure of the deal should be
 
 **Brazilian rotation** — The Brazilian form reverses the table: the deal, the passing of the deal and the order of play all run clockwise rather than counter-clockwise, so the first cards and the opening lead go to the dealer's left. Nothing else changes, but a Portuguese player dropped into a Brazilian game will lead out of turn at least once.
 
-**Sueca Italiana** — An Italian reworking that bolts an auction onto the front. Players bid, and the winner names both the trump suit and a card they do not hold; whoever has that card becomes their partner without announcing it, so the partnerships are not the seating and stay concealed until the called card appears. The shape is closer to the five-handed Italian calling games than to Sueca proper.
+**Sueca Italiana** — Sueca with an auction, and not only for four. Pagat gives it to four or five players with the forty-card pack, ten or eight cards each, or to six with the eights and nines put back to make forty-eight, eight each; Wikipedia describes the five-handed game only. Tricks are played as usual.
 
-**Bisca** — The wider Portuguese family Sueca belongs to, and the way to play when there are not exactly four of you. Bisca games keep a stock: fewer cards are dealt, a trump is turned, and players draw back up to a full hand after every trick until the pack is exhausted. Versions exist for two, three, four and six players, and someone who knows Sueca can pick any of them up in a minute.
+Players bid card points, the dealer first. By pagat the dealer may not pass but has to open, at 61 or more; each later bid is higher than the last, and a player who passes is out of the auction. The last bidder names trumps and calls a card, any card at all; its holder is the silent partner. Wikipedia has the bidder name the one card, whose suit becomes trumps. A bidder who calls a card from their own hand plays alone. The bidder opens, or has the partner open instead.
+
+Pagat scores the bid itself: bidder and partner each add it if they make it; if not, they each lose it and every opponent gains it. Wikipedia allows a bid of zero, which is what the dealer plays at if nobody bids (needing 61); the bidder leads; only winners score, in game points: 1 for a bid of zero or of 61 to 70, 2 for 71 to 80, 3 for 81 to 90, 4 for 91 to 100, 5 for 101 to 119 and 6 for 120.
+
+**Bisca** — The wider Portuguese family Sueca belongs to, and another way to play when there are not exactly four of you. The main difference from Sueca is that there is no duty to follow suit: any card may be played to any trick. Bisca also keeps a stock. A trump is turned, and players draw back up to a full hand after every trick until the pack is exhausted.
+
+Two players hold three cards each, in Bisca de Três, or nine, in Bisca de Nove. Only the nine-card game ever adds a duty, and only once the stock is gone: a trump lead must then be answered with a trump by an opponent who has one. Six players form two teams of three, remove the twos to leave 36 cards and hold three each. A four-handed game in two partnerships uses all forty cards, again with three each.
 
 **Fixed match length** — Rather than racing to four games, some groups agree a number of deals in advance — often eight or twelve, so that every player deals the same number of times — and total the games at the end. It removes the sudden death of the flag and stops a match ending three minutes after it started, at the cost of the tension that makes the rubber worth playing.
 

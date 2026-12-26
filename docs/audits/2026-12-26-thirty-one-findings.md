@@ -6,11 +6,13 @@
 
 ## What was checked
 
-**14 entries, checked 2026-12-26** — the day's total across both records of the
-date, not this sitting's. This sitting read ten: `conquian`, `doppelkopf`,
-`five-hundred`, `gin-rummy`, `mau-mau`, `mus`, `president`, `sheepshead`,
-`tien-len` and `whist`. This file sorts last of the two, so it is the one the
-ledger test reads the day's count from; both state the same 14.
+**20 entries, checked 2026-12-26** — the day's total across all three records
+of the date, not this sitting's. This sitting read ten: `conquian`,
+`doppelkopf`, `five-hundred`, `gin-rummy`, `mau-mau`, `mus`, `president`,
+`sheepshead`, `tien-len` and `whist`. The others are in the
+[poker, casino and bluffing record](2026-12-26-poker-casino-and-bluffing-findings.md)
+and the [trick-taking record](2026-12-26-trick-taking-findings.md). That last
+file sorts last, so it is the one the ledger test reads the day's count from.
 
 Each of 31 findings reported against these entries was read against its source,
 and the entry was changed for it. **This was not an audit of the ten entries.**

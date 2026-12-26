@@ -6,9 +6,12 @@
 
 ## What was checked
 
-**14 entries, checked 2026-12-26** — the day's total across both records of the
-date, not this sitting's. This sitting moved four of them: `five-card-draw`,
-`red-dog`, `three-card-poker` and `truco`, whose main sections changed.
+**20 entries, checked 2026-12-26** — the day's total across all three records
+of the date, not this sitting's. The others are in the
+[thirty-one findings record](2026-12-26-thirty-one-findings.md) and the
+[trick-taking record](2026-12-26-trick-taking-findings.md).
+This sitting re-stamped four: `five-card-draw`, `red-dog`,
+`three-card-poker` and `truco`, whose main sections changed.
 
 Eleven more had only variant or scoring-table prose changed and carry the date
 in `checked.nested` alone: `baccarat`, `blackjack`, `bs`, `caribbean-stud`,

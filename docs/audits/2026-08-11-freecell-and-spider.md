@@ -6,9 +6,12 @@
 
 ## What was checked
 
-**8 entries, checked 2026-08-11** — the day's total across all seven records of
+**7 entries, checked 2026-08-11** — the day's total across all seven records of
 this date, for the reason [the first of them](2026-08-11-words-not-facts.md)
 sets out. This sitting read **two** entries: `freecell` and `spider`.
+
+`pitch` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-trick-taking-findings.md), not in this total.
 
 **Two audited, two faulty, ten wrong or unsupported statements between them** —
 six in `freecell`, four in `spider`. Both had carried a 2026-08-03 stamp from a
