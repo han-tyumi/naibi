@@ -143,7 +143,7 @@ claims a count the variant does not describe.
 In practice the picker is unharmed: it shows the variant group only for counts
 the main range misses, so a 3-6 range on a 4-4 game is consulted at 3, 5 and 6
 and inert at 4. But the *data* would assert something the prose does not, which
-is the same objection that keeps the five vague cases out. Whether the facet
+is the same objection that keeps the four vague cases out. Whether the facet
 should accept a list of counts, or whether `mus` should carry a range the picker
 happens to read correctly, is a third design question — smaller than the deck one
 and previously invisible, because a scan that never read `mus` in full could not

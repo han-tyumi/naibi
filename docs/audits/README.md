@@ -38,7 +38,7 @@ second copy of the rules.
 | [2026-08-11](2026-08-11-canfield-and-klondike.md) | `canfield` and `klondike`, read together for the name they share | 10 |
 | [2026-08-11](2026-08-11-freecell-and-spider.md) | `freecell` and `spider`, on Solitaire Laboratory rather than a general-audience page | 10 |
 | [2026-08-11](2026-08-11-golf-multiplayer.md) | `golf-multiplayer`; `golf` blocked by a source outage | 10 |
-| [2026-08-11](2026-08-11-whist-and-pitch.md) | `whist` and `pitch`, the first of the 2026-08-03 group to be audited | 2 |
+| [2026-08-11](2026-08-11-whist-and-pitch.md) | `whist` and `pitch`, the first of the 2026-08-03 group to be audited | 1 |
 | [2026-08-11](2026-08-11-words-not-facts.md) | `conquian`, `dou-dizhu` and `piquet` | 10 |
 | [2026-08-11](2026-08-11-zero-on-the-fifth.md) | `mau-mau`, emptying the 2026-08-05 pass; the 10 is the day's total across all seven records | 10 |
 | [2026-08-12](2026-08-12-golf-and-tripeaks.md) | `golf` and `tripeaks`, the same move in two games | 11 |
