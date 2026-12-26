@@ -272,7 +272,7 @@
   "variants": [
     {
       "name": "Coinche (Belote Contrée)",
-      "description": "The tournament form, and in France at least as popular as the parent game. No retourne: all eight cards are dealt and players bid points from 80 up, naming a suit. Opponents may coincher, bidders surcoincher. Bidders need at least their bid (82 for 80); some tables also require outscoring the defenders.\n\nMade, the bidders score their card points plus the bid, the defenders their own. Failed, the defenders score 160 plus the bid, the bidders nothing for cards. A capot is worth 250 in place of card points, plus the bid; 500 if bid. Coinche doubles the bid, surcoinche again; some double the whole score. Belote stays with its holders, though some give it to the defenders on failure. Other declarations: Pagat calls them a traditional option, scored by the side that wins them, by the defenders on failure, with belote counting toward the contract. French Wikipedia scores them as in belote, added afterwards, and some count them toward it. Agree. Round to the nearest ten. Targets: 2000, 3000 with declarations, 1000 or 1500 without."
+      "description": "The tournament form, and in France at least as popular as the parent game. No retourne: all eight cards are dealt. From dealer's right, pass or bid a suit and 80 or more in tens, beating the last bid; you may pass and bid later. Opponents may coincher, bidders surcoincher. Bidding ends on three passes after a bid, a coinche or a capot bid; four passes, redeal. Bidders need their bid (82 for 80); some also require outscoring the defenders.\n\nMade, bidders score card points plus bid, defenders their own. Failed, defenders score 160 plus bid, bidders no card points. Capot is 250 instead of card points, plus bid; if bid, 500, to the defenders if failed (some 410). Pagat's coinche doubles only the bid; French Wikipedia's doubles all the winners score, leaving losers only belote. Surcoinche doubles again. Belote counts for the contract and stays with its holders, though some give it to defenders on failure. Other declarations are optional: Pagat gives them to the best one's side, or the defenders on failure; French Wikipedia adds them afterwards; some count them in it. Agree on this before the first deal. Round to ten. Targets: 2000, 3000 with declarations, 1000 or 1500 without."
     },
     {
       "name": "Belote sans annonces",
@@ -287,7 +287,7 @@
       "description": "Belote for two or three players drops the partnership but keeps both rankings, the card values and the obligations to follow, beat and trump.\n\nFor two, the game is Belote Découverte, and it has no stock. Deal each player a row of eight cards face down, then cover each of them with a face-up card, so that all thirty-two are on the table and each player has sixteen. The last card dealt to the dealer shows the suit on offer as trump; bid as in the main game, except that the card stays where it is. The non-dealer leads. Play only face-up cards, and after each trick turn up any card that has been uncovered. There are sixteen tricks, and declarations and belote-rebelote do not count unless you agree that they do. The taker needs more than half of the 162. French accounts also describe similar layouts in which some cards are held in the hand.\n\nFor three, this is only a pointer: there is no settled deal. Some versions share out the cards and do without a talon, others keep the turned card and a face-down remainder. Fix the deal and the target score before you start.",
       "players": {
         "min": 2,
-        "max": 3
+        "max": 2
       }
     },
     {
@@ -327,7 +327,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "61419248e9636cfb",
+      "prose": "3415f0b23753dc61",
       "fields": [
         "decks",
         "variants[].name",
