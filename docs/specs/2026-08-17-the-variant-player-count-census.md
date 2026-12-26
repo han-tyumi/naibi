@@ -49,6 +49,10 @@ the variant, and the difference cost two rows.
 
 ## The census
 
+The table also carries three rows that came from checking entries against their
+sources after the read, which raises its total from 15 across 13 to 18 across 16:
+`hearts`' Cancellation Hearts, `spades`' Six-handed and `sueca`'s Sueca Italiana.
+
 Every variant whose stated count falls outside its entry's `players` range.
 Variants seating a count *inside* the range are not listed: `big-two`'s
 short-handed play, `briscola`'s five-handed calling game, `casino`'s Draw and
@@ -71,27 +75,28 @@ covered by the main range and need no facet.
 | `conquian` | 2-2 | Panguingue | 4-8 | up | blocked, wants 8 packs |
 | `five-hundred` | 3-5 | Six-handed | 6 | up | blocked, wants 2 packs |
 | `gin-rummy` | 2-2 | Three- and four-handed gin | 3-4 | up | blocked |
+| `hearts` | 3-6 | Cancellation Hearts | 5-11, sources differ | up | blocked, wants 2 packs |
 | `klondike` | 1-1 | Double Klondike | 2 | up | blocked, wants 2 packs |
 | `mus` | 4-4 | Three, five and six players | 3, 5, 6 | both | blocked, and see below |
 | `sheepshead` | 3-5 | Three-handed and four-handed | 6-8 | up | blocked |
 | `snap` | 2-6 | Menagerie | 4-8 | up | blocked |
+| `spades` | 2-4 | Six-handed Spades | 6 | up | blocked, wants 2 packs |
+| `sueca` | 4-4 | Sueca Italiana | 4-6, sources differ | up | blocked above 4 |
 | `tien-len` | 2-4 | Other player counts | 5-8 | up | blocked, wants 2 packs |
 | `whist` | 4-4 | Knock-Out Whist | 2-7 | both | blocked above 4 |
 
-### Five more, read and deliberately omitted
+### Four more, read and deliberately omitted
 
 The design's honesty constraint — *"Where the prose is vague, the field is
 omitted rather than guessed"* — decides these, and it is worth listing them so
 the next reader does not have to reach the same verdict from scratch.
 
-- **`hearts`, Cancellation Hearts** — "Built for six or more players". A minimum
-  and no maximum. A range needs both, and inventing the top of it is the failure
-  the constraint exists to prevent.
-- **`spoons`, Two packs for a crowd** — "a group past thirteen". Same shape.
+- **`spoons`, Two packs for a crowd** — "a group past thirteen": a minimum with
+  no maximum, while a range needs both.
 - **`spit`, Nertz** — "it takes two players or many". Same shape, and `nertz` is
   its own entry anyway.
 - **`palace`, Smeghead** — "for a bigger table", no number anywhere.
-- **`sueca`, Bisca** — "Versions exist for two, three, four and six players", but
+- **`sueca`, Bisca** — its prose gives two, four and six players, but
   Bisca is the wider family Sueca belongs to rather than Sueca at another count.
   This is the same judgement `caribbean-stud`'s "the stud game it borrows from"
   gets: a pointer to other games, not a claim about this one.
@@ -101,20 +106,21 @@ its variant did not exist at the time.
 
 ## Two things the census establishes that the design could not
 
-### Six of the ten upward cases need no extra decks at all
+### Seven of the thirteen upward cases need no extra decks at all
 
 This is the measurement the open question was missing. Splitting the blocked
 upward rows by what they actually require:
 
-- **Want more packs — 4:** `conquian`'s Panguingue (eight 40-card packs),
+- **Want more packs — 6:** `conquian`'s Panguingue (eight 40-card packs),
   `five-hundred`'s Six-handed (a second pack, or a purpose-made 63-card one),
-  `tien-len`'s five-to-eight (two packs), `klondike`'s two-player race (two).
-- **Want nothing extra — 6:** `conquian`'s three or four players, `gin-rummy`'s
+  `tien-len`'s five-to-eight (two packs), `klondike`'s two-player race (two), `hearts`' Cancellation Hearts (two),
+  `spades`' Six-handed (two).
+- **Want nothing extra — 7:** `conquian`'s three or four players, `gin-rummy`'s
   three- and four-handed, `mus`'s five and six, `sheepshead`'s six to eight,
-  `snap`'s Menagerie, `whist`'s Knock-Out. Every one of these is the same single
+  `snap`'s Menagerie, `whist`'s Knock-Out, `sueca`'s Italiana. Every one of these is the same single
   pack the entry already calls for.
 
-The design's **rule 3 as written** grants exactly these six a clear path:
+The design's **rule 3 as written** grants exactly these seven a clear path:
 
 > If the range extends past the main `max`, the entry must either carry
 > `decks_by_players` covering that count, **or need no more decks than it already
@@ -124,14 +130,14 @@ The design's **rule 3 as written** grants exactly these six a clear path:
 `decks_by_players` key strictly past `players.max`, whatever the variant needs,
 so a one-pack game extending from 6 to 8 is refused as firmly as one wanting
 eight packs. That is faithful to the *decision* — option 3, ship seats-fewer only
-— and not to the rule the design states. **Closing that gap alone unblocks six of
-the ten, and touches neither of the two contested options**: the step-map
+— and not to the rule the design states. **Closing that gap alone unblocks seven of
+the thirteen, and touches neither of the two contested options**: the step-map
 invariant stays exactly as it is, and no deck requirement moves onto a variant.
-The remaining four are the ones the real argument is about.
+The remaining six are the ones the real argument is about.
 
 This is left as a decision rather than done here, because the design is explicit
 that the choice among its three options belongs to a person. What has changed is
-that the choice now has a denominator: it is four cases, not ten.
+that the choice now has a denominator: it is six cases, not thirteen.
 
 ### A range is contiguous and at least one real variant is not
 
@@ -142,7 +148,7 @@ claims a count the variant does not describe.
 In practice the picker is unharmed: it shows the variant group only for counts
 the main range misses, so a 3-6 range on a 4-4 game is consulted at 3, 5 and 6
 and inert at 4. But the *data* would assert something the prose does not, which
-is the same objection that keeps the five vague cases out. Whether the facet
+is the same objection that keeps the four vague cases out. Whether the facet
 should accept a list of counts, or whether `mus` should carry a range the picker
 happens to read correctly, is a third design question — smaller than the deck one
 and previously invisible, because a scan that never read `mus` in full could not
