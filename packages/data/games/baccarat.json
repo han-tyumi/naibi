@@ -139,7 +139,7 @@
   "variants": [
     {
       "name": "Chemin de Fer",
-      "description": "The older game, still dealt in a few European casinos, and the one in the early Bond films. A player holds the bank rather than the house, stakes an amount, and the others bet against it up to that total; calling banco covers the whole bank single-handed. Only two hands are dealt and you cannot choose which to back — your money is on the players' side by definition. The player with the largest bet acts for everyone and, crucially, chooses whether to take a third card instead of being told, as does the banker; the two-card hands stay hidden until the decisions are made, which is what makes the choice worth anything. Win or tie and you keep the bank, with the whole of it staked again next time. Lose and it passes on."
+      "description": "The older game, still dealt in a few European casinos, and the one in the early Bond films. A player holds the bank rather than the house, stakes an amount, and the others bet against it up to that total; calling banco covers the whole bank single-handed. Only two hands are dealt and you cannot choose which to back — your money is on the players' side by definition. The player with the largest bet acts for everyone, and the two-card hands stay hidden while the third cards are decided. The choice is narrow. When others have money on the hand, the acting player draws on 0 to 4, stands on 6 or 7 and is free only on 5; one account says that someone betting alone against the bank is forced only to draw on 0. The banker either follows a set table with two squares left open, a 3 facing a player's third card of 9 and a 5 facing a 4, or, in another account, simply decides. Win or tie and you keep the bank, with the whole of it staked again next time, unless you retire between hands and take the winnings with you. Lose and it passes on."
     },
     {
       "name": "Baccarat Banque",
@@ -150,8 +150,8 @@
       "description": "The same game and the same odds on a blackjack-sized table, with one dealer handling every card rather than passing the shoe around. It is much faster, which is a mixed blessing when the house has an edge on every hand, but the minimums are a fraction of the big table's and it sits on the main floor instead of behind a rope. Midi-baccarat is the identical arrangement on a larger table, generally in the high-limit room."
     },
     {
-      "name": "Super 6",
-      "description": "Also sold as Punto 2000, and usually found on a mini table. The five percent commission goes altogether: a winning Banker bet pays even money, unless the Banker's winning total is exactly 6, in which case only half the stake comes back. An eight-deck shoe throws that total up around five times, and it costs more than the commission it replaces — the Banker bet's edge rises from about 1.06 percent to about 1.46 percent, the equivalent of charging nearly 5.9 percent instead of 5. What the casino gets for it is speed, since there is no commission to calculate and collect on every winning hand."
+      "name": "Super 6 and EZ Baccarat",
+      "description": "Also sold as Punto 2000, and usually found on a mini table. The five percent commission goes altogether: a winning Banker bet pays even money, unless the Banker's winning total is exactly 6, in which case only half the stake comes back. An eight-deck shoe throws that total up around five times, and it costs more than the commission it replaces — the Banker bet's edge rises from about 1.06 percent to about 1.46 percent, the equivalent of charging nearly 5.9 percent instead of 5. What the casino gets for it is speed, since there is no commission to calculate and collect on every winning hand. EZ Baccarat also drops the commission and pays even money, but its catch is a Banker win on a three-card 7, which is a push. Two side bets come with it: Dragon 7 pays 40 to 1 when the Banker wins with a three-card 7, and Panda 8 pays 25 to 1 when the Player wins with a three-card 8. It is described here from a single account."
     },
     {
       "name": "Reduced commission on Banker",
@@ -186,8 +186,8 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "ff22d200048cd37b",
+      "date": "2026-12-26",
+      "prose": "dcf5031f200cd9f8",
       "fields": [
         "decks",
         "variants[].name",

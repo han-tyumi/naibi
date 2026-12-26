@@ -26,7 +26,7 @@ Hands here are three cards, which quietly reorders poker. A straight beats a flu
 Every player looks at their three cards and makes exactly one decision.
 
 - Play. Add a second stake equal to your ante. This is not a raise and there is no amount to choose; you are simply staying in.
-- Fold. Give the hand up. The ante is lost, and so is the hand bet if you made one, whatever your cards were worth.
+- Fold. Give the hand up. The ante is lost. What happens to a hand bet is not agreed: one account says outright that a fold does not cost you a winning one, and others say only that it is judged on your own cards, so agree it before dealing. It seldom matters, because a pair is always worth playing.
 
 The usual advice is to play any hand as good as queen-six-four and to fold everything below it, which is the point where staying in stops costing more than folding does. That one line is the whole of optimal play here.
 
@@ -44,7 +44,7 @@ Each remaining player's hand is compared against the dealer's, and the better ha
 - Lose to the dealer, and both are lost.
 - Tie exactly, and both stakes are returned.
 
-The hand bet is settled separately and takes no notice of any of this. It pays if you hold a pair or better, and it pays whether the dealer qualified, beat you, or never got involved — the only way to lose it is to hold less than a pair, or to fold before the showdown.
+The hand bet is settled separately and takes no notice of any of this. It pays if you hold a pair or better, and it pays whether the dealer qualified, beat you, or never got involved — you lose it by holding less than a pair and, at a table that says so, by folding.
 
 ## Goal & scoring
 
@@ -62,7 +62,7 @@ The pay tables above are the common ones and they are not universal — the hand
 
 Played as well as it can be played, the ante side costs about 2 per cent, and adding the hand bet costs a little more rather than less. You will also see the figure quoted as around 3.4 per cent: that one measures against the ante alone, where the first measures against everything you stake in a hand, and neither is wrong. The strategy that gets you there is short — play queen-six-four or better, fold below it, and leave the hand bet alone.
 
-Hands rank the same way whichever bet is being settled, and the order is the three-card one: straight flush, three of a kind, straight, flush, pair, high card. Between two hands of the same shape the higher ranks decide it, ace high down to two, and a hand identical all the way down is a tie.
+Hands rank the same way whichever bet is being settled, and the order is the three-card one: straight flush, three of a kind, straight, flush, pair, high card. Between two hands of the same shape the higher ranks decide it, ace high down to two, and a hand identical all the way down is a tie. Between two straights the ace counts at either end: A-K-Q is the highest and 3-2-A the lowest, and 2-A-K is no straight at all.
 
 | Scores | Value | Notes |
 | --- | --- | --- |
@@ -83,11 +83,11 @@ Hands rank the same way whichever bet is being settled, and the order is the thr
 
 **Prime** — A side stake on all your cards being the same colour, red or black, usually paying three to one, with a larger payout if the dealer's three match your colour as well. It is offered mostly in the United Kingdom.
 
-**Playing it at home** — The house edge is what pays a casino's dealer, so at a kitchen table it just makes the dealer's seat the good one. Rotate it every few hands, or drop the ante bonus and the hand bet and play only ante against play, which is close to an even game. Agree the pay table out loud before the first deal, because everyone at the table has met a different one.
+**Playing it at home** — The house edge is what pays a casino's dealer, so at a kitchen table it just makes the dealer's seat the good one. Rotate it every few hands. You can also leave out the hand bet and keep the ante bonus, and the dealer's edge on what is left is about 3.4 per cent of the ante. Dropping the bonus as well does not even things up, since it takes the edge to about 8.7 per cent. Agree the pay table out loud before the first deal, because everyone at the table has met a different one.
 
 **Tags:** beginner-friendly, betting, large-group, luck
 
-*Rules checked against: Pagat, Wikipedia.*
+*Rules checked against: Pagat, Wikipedia, Wizard of Odds.*
 
 ---
 

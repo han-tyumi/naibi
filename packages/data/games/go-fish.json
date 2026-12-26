@@ -39,7 +39,7 @@
     },
     {
       "name": "Happy Families and other purpose-made decks",
-      "description": "Dedicated illustrated packs replace ranks with themed sets. The best known is the British game Happy Families, whose 44-card pack holds eleven families of four members each. It is close to Go Fish rather than identical to it: you ask for one named card rather than a rank, a player who has not got it says \"not at home\", and the turn then passes to them instead of to your left. Many modern children's Go Fish decks work the same way, matching by picture rather than by rank, which lets players who cannot yet read card ranks join in."
+      "description": "Dedicated illustrated packs replace ranks with themed sets. The best known is the British game Happy Families, whose 44-card pack holds eleven families of four members each. It is close to Go Fish rather than identical to it. One account deals out the whole pack, so there is no stock and nobody draws. You ask for one named card, from a family you already hold part of; a player who has not got it says \"not at home\", and it is that player, not your left-hand neighbour, who asks next. Whoever collects the greatest number of families wins. Authors carries the no-stock idea to an ordinary pack: deal everything, ask for a rank (or an exact card, if you play it so), and a failed ask passes the turn to the left. The German Quartett asks for the exact card and passes the turn to the player who was asked. Many modern children's Go Fish decks match by picture rather than by rank, which lets players who cannot yet read card ranks join in."
     }
   ],
   "difficulty": "simple",
@@ -76,8 +76,8 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "1b511ced18f5bade",
+      "date": "2026-12-26",
+      "prose": "eaea827fb98dd3f4",
       "fields": [
         "decks",
         "variants[].name",
@@ -91,6 +91,7 @@
         "scoring_table[].note"
       ],
       "sources": [
+        "Bicycle Cards",
         "Pagat",
         "Wikipedia"
       ]
