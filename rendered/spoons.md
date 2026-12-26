@@ -23,7 +23,9 @@ Everyone picks up and looks at their four cards. Sort them fast, because nobody 
 
 There are no turns. Once the table has looked at its cards the dealer starts drawing, and from then on everybody runs continuously at whatever speed they can manage.
 
-Only the dealer draws, and each draw sets off a chain down the circle. The rule that governs everything is that you never hold more than four cards: you pass a card you do not want face down to the neighbour on your left, and only then do you pick up the card waiting for you from the neighbour on your right. Discard down to three, take one back up to four, over and over. One card at a time, always in that order, and never a queue of cards sitting in front of you to be sifted through at leisure. Cards travel leftward round the circle for as long as the round lasts.
+Only the dealer draws, and each draw sets off a chain down the circle. For everyone but the dealer, the rule that governs everything is that you never hold more than four cards: you pass a card you do not want face down to the neighbour on your left, and only then do you pick up the card waiting for you from the neighbour on your right. Discard down to three, take one back up to four, over and over. One card at a time, always in that order, and never a queue of cards sitting in front of you to be sifted through at leisure. Cards travel leftward round the circle for as long as the round lasts.
+
+Whether the dealer is bound by that limit is not agreed. One account has the dealer draw a fifth card and then pass one on; another lets no hand go past four, so the dealer has to get rid of a card before drawing. Settle it before the first draw.
 
 The player at the end of the chain, on the dealer's right, discards face down onto their own pile instead of passing. Should the stock run dry before anyone has four of a kind, the dealer takes that discard pile and carries on drawing from it, so the circle never actually stops.
 
@@ -31,7 +33,7 @@ What you are collecting is four of a kind. Four aces, four sevens, anything, and
 
 As soon as any spoon leaves the middle, everyone may grab, regardless of what they are holding; you never need four of a kind to save yourself, only a spoon. One player ends up empty-handed, because the middle was one spoon short to begin with.
 
-That player collects a letter, S on the first miss, then P, O, O, N, S. Complete the word and you are out. Every time somebody is eliminated, take a spoon out of the middle too, so the shortage stays at exactly one for the rest of the game.
+That player collects a letter, S on the first miss, then P, O, O, N, and is out on completing the word. One account stops there, at SPOON; another spells SPOONS and so allows a sixth miss. Agree which before you deal. Every time somebody is eliminated, take a spoon out of the middle too, so the shortage stays at exactly one for the rest of the game.
 
 Grabbing when nobody has legitimately gone is punished — one account has the offender pay for it with their place in the game — so agree before you deal whether a false grab costs a letter or the whole game. A spoon that has been touched and lifted belongs to whoever lifted it, however marginal the grab looked.
 
@@ -41,7 +43,7 @@ One deal is one round, and everything stops the moment the middle is bare. Gathe
 
 You are not really trying to win rounds, you are trying not to lose them. Assembling four of a kind guarantees you a spoon, but the far more common way to survive a round is simply to react quickly when somebody else does.
 
-The scoring is the word itself, one letter for each round you finish empty-handed, and elimination on completing it. Six lives makes a long game with a big group: every round hands out exactly one letter, so eight players takes at least forty-two rounds, seven of them having to collect six letters apiece before the last one is standing. That is usually what you want at a party. Shorten it by using a shorter word — Pig gives three lives and Donkey six — or drop the letters entirely and knock out the first player to miss.
+The scoring is the word itself, one letter for each round you finish empty-handed, and elimination on completing it. Whether that word is SPOON or SPOONS, it makes a long game with a big group. Every round hands out exactly one letter and seven of eight players have to fill the word before the last one is standing, so eight players need at least thirty-five rounds on five letters and forty-two on six. That is usually what you want at a party. Shorten it by using a shorter word, such as PIG for three lives, or drop the letters entirely and knock out the first player to miss.
 
 The last player still holding letters to spare wins, though some tables stop when two are left and call them joint winners. What everybody actually remembers afterwards is not the winner but whoever was caught staring at a pair of kings while the middle of the table quietly emptied.
 
@@ -53,7 +55,7 @@ The players who last are rarely the fastest; they are the ones taking in the spo
 
 **No stock, everyone passes at once** — Strip the pack down to exactly four cards per player — four ranks for four players and so on — and deal the whole thing out. There is no stock and no dealer advantage: everyone passes at once, sliding an unwanted card face down to the left and taking up whatever arrives from the right, over and over as fast as the group can go. When a player is knocked out, remove a spoon and one rank's worth of cards together so the arithmetic stays right. One account gives this as the base game and the stock version as the variation, and it is the older shape: the game was first recorded in this form.
 
-**Sudden death** — Forget the letters. Whoever fails to get a spoon is out on the spot, and a spoon comes off the table with them. A game with eight players is over in six quick rounds, which suits a group that wants the game as a filler rather than the evening's entertainment. It also raises the stakes on every single grab, since there is no cushion for one lapse of attention. Some stop when two players are left and call them joint winners rather than playing the last duel out.
+**Sudden death** — Forget the letters. Whoever fails to get a spoon is out on the spot, and a spoon comes off the table with them. A game with eight players is down to a winner in seven quick rounds, which suits a group that wants the game as a filler rather than the evening's entertainment. It also raises the stakes on every single grab, since there is no cushion for one lapse of attention. Some stop when two players are left, after six rounds, and call them joint winners rather than playing the last duel out.
 
 **Five-card hands** — Deal five cards each instead of four, passing one at a time as usual, but keep the target at four of a kind so the fifth card is spare. It gives everyone more to work with and makes a set easier to assemble, which speeds rounds up markedly on a big table. Some deal only three each instead and go for three of a kind, which is the version to use with very young children.
 

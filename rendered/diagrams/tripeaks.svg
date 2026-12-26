@@ -40,6 +40,6 @@
 <text x="203.0" y="127.3" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" fill="#5b6672">Shared base (face up)</text>
 <text x="183.0" y="224.9" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" fill="#5b6672">Stock</text>
 <text x="223.0" y="224.9" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" fill="#5b6672">Waste</text>
-<text x="203.0" y="250.9" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" fill="#5b6672">Three peaks stand on one ten-card base. A card turns face up once both cards below</text>
-<text x="203.0" y="262.9" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" fill="#5b6672">it are gone, so the board opens upward and the summits fall last.</text>
+<text x="203.0" y="250.9" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" fill="#5b6672">Three peaks stand on one ten-card base. Clearing the pair that overlaps a card from</text>
+<text x="203.0" y="262.9" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" fill="#5b6672">below flips it over, so the board opens upward and the summits fall last.</text>
 </svg>
