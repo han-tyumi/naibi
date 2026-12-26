@@ -13,7 +13,7 @@
 
 Four players, paired off across the table and staying paired all game. Shuffle two full 52-card decks together with four jokers: 108 cards. Cut for seats and first deal if you want a formal start, high card choosing; after that the deal passes clockwise each hand.
 
-Deal 11 cards to each player, one at a time. Set the remaining cards face down in the middle as the stock and turn its top card face up beside it to begin the discard pile. If that upcard is a joker, a two, or a red three, turn another card on top of it and keep going until an ordinary card is showing. When that happens the pile starts the hand frozen; leave the wild card or red three sticking out crossways so everyone can see it stays frozen.
+Each player receives 11 cards, dealt singly. Set the remaining cards face down in the middle as the stock and turn its top card face up beside it to begin the discard pile. If that upcard is a joker, a two, or a red three, turn another card on top of it and keep going until an ordinary card is showing. When that happens the pile starts the hand frozen; leave the wild card or red three sticking out crossways so everyone can see it stays frozen.
 
 Before the first turn, every player puts any red threes from their dealt hand face up on the table in front of them and draws one replacement card from the stock for each, repeating if a replacement is itself a red three. The player to the dealer's left plays first.
 
@@ -23,7 +23,7 @@ Melds belong to the partnership, not the player, so keep them all in one group i
 
 Play goes clockwise, and a turn has three parts: take cards, meld if you want to, then throw one card onto the discard pile to close it. Melding is optional; taking and discarding are not.
 
-Taking cards. Either draw the top card of the stock, or take the whole discard pile when you are entitled to. If you ever draw a red three, lay it down face up at once and draw another card to replace it.
+Taking cards. Draw from the stock, or, if the rules below allow it, pick up the discard pile in its entirety. If you ever draw a red three, lay it down face up at once and draw another card to replace it.
 
 Melds. A meld is a rank collected three deep or more, anything from a four up to an ace, with suits playing no part. Jokers and twos are wild and may be included, but a meld must always hold at least two natural cards and may never hold more than three wild cards. There are no sequences in Canasta. Your side may have only one meld of any given rank, so instead of starting a second you add to the one already on the table; either partner may add to any of the side's melds at any time. Cards on the table stay there and cannot be taken back into hand.
 
@@ -39,7 +39,7 @@ Canastas. Seven cards of one rank, or more, makes a canasta. Square it up and ma
 
 Going out. You go out when you play the last card from your hand, whether as a discard, a new meld, or an addition to an existing one; finishing with a meld and no discard is allowed. Your side must have completed at least one canasta first. Before you touch anything on your turn you are allowed one question across the table — "may I go out?" — and whichever answer comes back binds you. Once you have melded or reached for the pile, you have given up the right to ask.
 
-If your side has not melded yet and you draw from the stock into a hand you can lay down complete, canasta included, you may go out concealed on the spot without meeting the minimum count. Take the pile instead of drawing and that concession disappears: you must make the minimum, and the concealed bonus is not yours to claim.
+Going out concealed means emptying your hand in one turn, canasta included, having melded nothing earlier in the deal and adding nothing to your partner's melds on the way. If your side has not melded yet and you do it off a stock draw, the minimum count is waived. You may take the pile instead and still claim the concealed bonus, but a side that has not opened must then meet its minimum. Some local forms, the Viennese among them, withhold the bonus from a player who took the pile.
 
 When the stock runs out. If the last stock card is a red three, the player shows it and the hand ends immediately with no discard. Otherwise play carries on with no stock to draw from, so the discard pile is the only source of cards. Taking it is now compulsory rather than optional: if the top card can be added to one of your side's melds and the pile is not frozen against you, you must take the pile, meld, and discard as usual. You may still take it by the ordinary two-cards-from-hand route if that is open to you, but only the add-to-a-meld case is forced. The moment a player has no legal way to take the pile, the hand stops there: nobody goes out, no going-out bonus is scored, and the deal is counted as it stands.
 
@@ -51,7 +51,7 @@ The partnership target is 5,000 points, played out over as many deals as it take
 
 Every card carries a point value fixed by its rank, wild cards counting for most and the low cards for least. Add up everything your side has melded and subtract the value of every card still in either partner's hand.
 
-Bonuses: 500 for each natural canasta, 300 for each mixed canasta, and 100 for going out. Going out concealed is worth 200 instead: you lay your whole hand down in one turn, canasta included, having put nothing on the table earlier in the deal, neither a meld of your own nor an addition to your partner's. Your partner may already have melds down; some rule sets are stricter and require the whole side to have stayed off the table.
+On top of that, a finished canasta earns 500 if it is natural and 300 if mixed, and the side that goes out adds 100. Going out concealed is worth 200 instead: you lay your whole hand down in one turn, canasta included, having put nothing on the table earlier in the deal, neither a meld of your own nor an addition to your partner's. Your partner may already have melds down; some rule sets are stricter and require the whole side to have stayed off the table.
 
 Red threes count 100 each for the side that laid them down, but only if that side made its initial meld; a side that never melded has the same 100 per red three deducted. Holding all four doubles it to 800 for or 800 against.
 
@@ -80,13 +80,17 @@ A deal can easily come out negative. Add each deal to the running total, since t
 
 ## Variants
 
-**Two- and three-player Canasta** — With two players, each is dealt 15 cards, a stock draw takes two cards rather than one (you still discard only one), everyone plays alone, and you need two canastas to go out. With three, deal 13 cards each and again play as individuals with the standard one-canasta requirement. Everything else follows the four-hand game.
+**Two- and three-player Canasta** — With two players, each is dealt 15 cards, a stock draw takes two cards while you still discard one, and you need two canastas to go out. The target stays 5,000.
+
+With three, deal 13 each (some tables deal 11); again a stock draw takes two and you discard one. The first player to take the discard pile in a deal plays that deal alone, and the other two become partners against them, pooling their melds. If somebody goes out before the pile has ever been taken, that player is the lone one; if the stock runs out first, all three score separately. Everybody keeps a running score of their own: partners each add what their shared cards and canastas made, but each counts only their own red threes. Where the partners' opening minimums differ, the one who melds first must meet their own. The game ends at 7,500, highest score winning. Some accounts instead have all three play for themselves, so agree which you mean.
 
 **Samba** — Three decks and six jokers, 162 cards, usually four players in two partnerships, dealt 15 each. Alongside ordinary rank melds you may build sequences in a single suit running anywhere from the four up to the ace; a sequence of seven is a samba, counts as a canasta for going out, and scores 1,500. Sequences never accept wild cards, and ordinary melds are held to two wild cards rather than three. Stock draws take two cards, going out needs two canastas, and the game runs to 10,000 with the initial meld minimum climbing to 150 once a side passes 7,000.
 
 **Hand and Foot** — The most popular North American descendant, usually four to six decks with jokers. Each player gets two packets of equal size, most often eleven cards each though thirteen is just as widely played; you play the hand first and only pick up the foot after emptying it. Melds are built toward books of seven, clean (no wilds) or dirty (with wilds), and going out typically demands a set quota of each, so a partnership cannot finish early on a thin table.
 
-**Modern American Canasta** — The version most tournament and club play now uses. Nothing from the discard pile may go towards the opening meld — it comes out of the hand and nowhere else — and a partnership needs two canastas rather than one before it may go out. Wild cards may be gathered into a meld of their own: a canasta of seven wild cards pays a bonus far larger than a natural one, most published rule sets putting it at 1,000, and an unfinished pile of wilds is penalised at the end of the deal instead. A rank whose remaining copies are all buried or already melded elsewhere can no longer reach seven cards and is treated as dead, which changes what is safe to throw. League rule sets differ on the exact bonus figures, so check whose rules the table is using.
+**Six-player Canasta** — Shuffle three packs with six jokers and deal 13 cards each. Play as three pairs, partners opposite, or as two teams of three seated alternately. A side needs two canastas to go out. Red threes score 400 for four, 1,000 for five and 1,200 for six. Three pairs play to 7,500. Two teams of three play to 10,000, and a team on 7,000 or more needs 150 points to open. Everything else follows the four-hand game.
+
+**Modern American Canasta** — A newer four-player partnership game, and only a pointer here: it cannot be played from this text, so take a full rule set from pagat.com or your own group, since versions differ. It is far from the classic game. Players get 13 cards, no card opens the discard pile, and taking the pile always needs a natural pair from hand. A side's opening melds need 125 points below 3,000, 155 from there and 180 from 5,000. No meld passes seven cards. Threes are only laid out and replaced. Sevens never take wild cards, and aces only when the wild card was in the side's opening meld from the start. Wild cards may form melds of their own. Going out takes two canastas and a final discard. A canasta of seven wild cards scores 2,000, or 3,000 if all are twos, a canasta of sevens or aces 2,500, and the game runs to 8,500. Unfinished melds of sevens, aces or wild cards are penalised.
 
 **Tags:** classic, counting, long-game, partnership, strategy
 

@@ -13,7 +13,7 @@
 
 Use one 52-card pack with the jokers removed. Any fair method picks the first dealer; drawing cards and giving the deal to the highest is common, with tied drawers drawing again. The deal then passes to the left after each hand, which means it simply alternates in the two-player game.
 
-How many cards you get depends on the size of the table. With two players, deal 10 each. With three or four, deal 7 each. With five or six, deal 6 each. Deal one card at a time, face down and clockwise, beginning on the dealer's left.
+How many cards you get depends on the size of the table. With two players, deal 10 each. With three or four, deal 7 each. With five or six, deal 6 each. Cards go out singly and face down, clockwise from the dealer's left.
 
 What is left becomes the stock, face down in the middle, with a single card turned beside it to open the discard pile. Only the top card of that pile is ever available, so keep it squared up rather than spread.
 
@@ -33,7 +33,7 @@ You are trying to get rid of every card in your hand by arranging them into meld
 
 A turn has three parts and always happens in this order.
 
-First, draw. Take either the top card of the stock, sight unseen, or the top card of the discard pile, which everyone can see. You draw exactly one card, and you may not dig deeper into the discard pile.
+First, draw. Choose between the unseen card on the stock and the visible one on the discards. You draw exactly one card, and you may not dig deeper into the discard pile.
 
 Second, meld if you want to. Lay any complete set or run from your hand face up in front of you. You may also lay off: add a card to any meld already on the table, yours or an opponent's, by putting a fourth card on a set or extending either end of a run. Laying off is how single cards get used up late in a hand; the card you add simply becomes part of that meld, and since melds score nothing for anybody in the basic game it does not matter whose spread it joined. Melding is always optional, even when you can. Holding a completed meld back keeps your options open but risks getting caught with it.
 
@@ -43,7 +43,7 @@ Two points worth agreeing before you deal, because tables differ and the account
 
 The hand ends when somebody goes out, which means playing their last card. You can go out by melding, by laying off, or by discarding your final card, and any mix of those in one turn. In the basic game you do not need to keep a card back for a final discard, though a good number of households insist on it.
 
-If nobody has gone out by the time the stock is empty, take the discard pile, leave its top card where it is as the only card of a new discard pile, and turn the rest face down as a fresh stock. Shuffling that new stock first is common and harmless. The player who found the stock empty draws from the new one and finishes their turn as normal, and play continues to the left. A stubborn hand can in principle circle for ever, so cap it before you start: ending after the stock has run out for the third time, or allowing the discard pile just one reuse, are both suggested. When the cap is reached the hand ends and the cards are scored as they stand.
+If nobody has gone out by the time the stock is empty, take the discard pile, leave its top card where it is as the only card of a new discard pile, and turn the rest face down as a fresh stock. Shuffling that new stock first is common and harmless. The player who found the stock empty draws from the new one and finishes their turn as normal, and play continues to the left. A stubborn hand can in principle circle for ever, so cap it before you start: ending after the stock has run out for the third time, or allowing the discard pile just one reuse, are both suggested. When the cap is reached the hand ends with nobody out, and it is scored by comparing what is left in each hand.
 
 Going out in a single turn, with no previous melds or lay-offs at all, is going rummy and pays double. To do it you must put your entire hand down on one turn, having laid nothing on the table earlier in the deal.
 
@@ -57,15 +57,17 @@ When a player goes out, everyone else counts the cards still in their hand. Meld
 
 Going rummy doubles the whole amount collected for that hand.
 
+If the hand ends with nobody out, the player holding the lowest count wins it and scores the difference between that count and each other player's. So counts of 6, 15, 7 and 21 give the first player 9, 1 and 15, or 25 in all. Players level for lowest share the score.
+
 The common alternative is penalty scoring: instead of the winner collecting, each losing player writes down the value of their own leftover cards as a plus score, the winner writes zero, and the game runs until someone crosses an agreed limit, at which point the lowest total wins.
 
 Ties are settled the same way under either method: if two or more players are level for the win once the target has been passed, deal again and keep playing until one of them is clear on their own.
 
 ## Variants
 
-**Block Rummy** — The discard pile is never recycled. Once the stock is gone, the hand stops the moment somebody declines the top discard, and nobody goes out. Everyone counts the cards in their hand as penalty points, including the player who would otherwise have won. It makes hoarding a big hand far more dangerous and speeds the game up noticeably.
+**Block Rummy** — The discard pile is never recycled. Once the stock is gone, the hand stops the moment somebody declines the top discard, and nobody goes out. Under the main scoring the lowest count wins the differences from each other hand; only under penalty scoring does everyone, the lowest included, write down their own count. It makes hoarding a big hand far more dangerous and speeds the game up noticeably.
 
-**Boathouse Rum** — A sharper two-player version. If you take the top discard you must then draw a second card, either the next discard or the top of the stock, but you still discard only one, so your hand grows. An ace may be used high or low, but not both ends at once, and it costs 11 points if you are caught holding it. You may not meld or lay off at all until the turn on which you go out, so every hand is played entirely from concealment.
+**Boathouse Rum** — A rummy for two to six, dealing ten cards each to two players, seven to three or four and six to five or six. Each turn you pick up a pair, either off the stock or off the discards, and throw just one, so hands grow. Sources differ on the stock draw: Bicycle and one account of 500 Rum give two cards, while an ordinary rummy draw is one, so agree it. Bicycle lets a sequence go round the corner, as in K-A-2, and lets players meld and lay off as they go; some tables forbid one or both, keeping every hand concealed until somebody goes out. A player caught with cards pays the pip value of everything unmatched, an ace counting 11, and going out all at once with nothing laid down earlier doubles what the others pay.
 
 **Knock Rummy** — Also called Poker Rum. Nothing is laid on the table during play. Instead, any player may end the hand on their turn by discarding face down and knocking, then spreading their hand. Everyone reveals, counts their unmelded cards, and the lowest count wins the difference from each of the others. A knocker who turns out not to be lowest usually pays a flat 10-point penalty to the player who is, on top of the differences, and a tie for lowest is normally judged against the knocker. Many tables also pay the knocker an agreed bonus, commonly 25, for knocking with a count of zero. The bluff is in deciding how early you dare to stop the hand.
 

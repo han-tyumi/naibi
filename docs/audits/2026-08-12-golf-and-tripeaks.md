@@ -6,7 +6,7 @@
 
 ## What was checked
 
-**12 entries, checked 2026-08-12** — the day's total across all six records of
+**10 entries, checked 2026-08-12** — the day's total across all six records of
 the date, not this sitting's. This sitting read `golf` and `tripeaks`; the day's other ten are in
 [the Yukon and Forty Thieves record](2026-08-12-yukon-and-forty-thieves.md),
 [the Beggar-My-Neighbour and Egyptian Ratscrew record](2026-08-12-beggar-and-ratscrew.md),

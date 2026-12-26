@@ -55,7 +55,7 @@
     "caption": "The two-handed deal: three cards each and four face up in the middle. The stock only ever refills hands, never the table."
   },
   "play": "A turn is one card from your hand, played face up, and nothing else. Either it catches something or it does not.\n\nCatching by rank. If the card you play has the same value as a card lying on the table, you take that card, and both go into your capture pile. Only the one card: when two cards of the same rank are lying there, a third of that rank takes whichever of them you name, not both, and picking the coin one over the other is a real decision.\n\nCatching by sum. If it has the same value as two or more table cards added together, you take that whole group. A seven lifts a five and a two, or a four, a two and an ace. Court cards join in on their numbers like everything else, so a king can be caught by a seven and a three.\n\nWhen both are available, rank wins. A player holding a six who sees a six on the table alongside a four and a two must take the six; the choice of which group to lift only exists when no single card matches. This is the standard Italian rule and the one point where house rules most often drift, so settle it first.\n\nWhen more than one group of the same total is lying there, you pick which group you take, and that choice is most of the skill in the game.\n\nCapturing is not optional in the sense you might hope. You choose freely which card to play, but a card that can catch something must do so — you cannot play a seven onto a table with a seven on it and simply leave both lying. What you can do is play a card that catches nothing at all, in which case it stays face up in the middle and joins the pool for everyone. Feeding the table on purpose, to set up a sum only you can complete, is a normal and often necessary move.\n\nSweeps. A capture that empties the table completely is a scopa. Turn one card of your pile face up so the sweep can be counted later. Whoever plays next faces bare wood and can only add a card to it, which is why leaving a table your opponent can clear is the cardinal sin.\n\nRunning the pack out. When every hand is empty, the dealer deals three more to each player from the stock, and again nothing goes to the middle. This repeats until the stock is gone. Once the final card of the round has gone down there is normally something still sitting in the middle. It is not left there and not returned to the pack: claiming it falls to whichever player captured most recently, who simply adds the lot to their pile. That can be a fat handful, and every card of it counts toward the majorities for cards and for coins. What it does not do is score as a scopa — nor does a genuine clearance made with that closing card.",
-  "goal_and_scoring": "The round ends when the pack runs out, and then each side sorts the pile it has been building all round. Play continues over as many rounds as it takes to pass the target, which is 11 points in most of Italy; 21 is the other common figure, and it suits the variants that hand out extra points.\n\nFour points are contested each round, plus a point for every sweep:\n\n- Most cards captured: 1 point. There are forty, so 21 takes it and a 20-20 split scores for nobody.\n- Most coins: 1 point. Ten in the suit, so six wins it, and five apiece goes unscored.\n- The settebello, the seven of coins: 1 point to whoever caught it. Never tied, never worth giving away.\n- The best primiera: 1 point.\n- Each scopa: 1 point, banked during play rather than counted at the end.\n\nPrimiera is the one that needs explaining. Take the single best card you captured in each of the four suits, rate each on the prime scale — a scale used for nothing else in the game, on which the small pip cards outrank every court card and the order is not the one the capture values would suggest — and add the four figures. High total wins the point. A side that captured nothing at all in some suit cannot compete for it, which is why a lone seven of an otherwise ignored suit is quietly valuable — and if both sides are missing a suit, the one holding cards in more suits takes the point. An exact tie on the prime total scores for nobody, like the other two countable points.\n\nAt three players, where there are no partnerships, the same points are contested but the two counting ones turn on a plurality rather than a majority: most cards and most coins go to whoever simply has more than the other two, and a tie for the lead on either scores for nobody.\n\nSweeps are the swing. The four fixed points tend to split, so a round is usually decided by who cleared the table more often, and a player who never watches for it will lose steadily without ever understanding why.\n\nIf two sides pass the target in the same round, the higher total wins; if they are exactly level, play another round.",
+  "goal_and_scoring": "The round ends when the pack runs out, and then each side sorts the pile it has been building all round. Play continues over as many rounds as it takes to pass the target, which is 11 points in most of Italy; 21 is the other common figure, and it suits the variants that hand out extra points.\n\nFour points are contested each round, plus a point for every sweep:\n\n- Most cards captured: 1 point. There are forty, so 21 takes it and a 20-20 split scores for nobody.\n- Most coins: 1 point. Ten in the suit, so six wins it, and five apiece goes unscored.\n- The settebello, the seven of coins: 1 point to whoever caught it. Never tied, never worth giving away.\n- The best primiera: 1 point.\n- Each scopa: 1 point, banked during play rather than counted at the end.\n\nPrimiera is the one that needs explaining. Take the single best card you captured in each of the four suits, rate each on the prime scale — a scale used for nothing else in the game, on which the small pip cards outrank every court card and the order is not the one the capture values would suggest — and add the four figures. High total wins the point. A side that captured nothing at all in some suit cannot compete for it, which is why a lone seven of an otherwise ignored suit is quietly valuable. If each side is missing a suit, nobody scores the primiera. An exact tie on the prime total scores for nobody, like the other two countable points.\n\nAt three players, where there are no partnerships, the same points are contested but the two counting ones turn on a plurality rather than a majority: most cards and most coins go to whoever simply has more than the other two, and a tie for the lead on either scores for nobody.\n\nSweeps are the swing. The four fixed points tend to split, so a round is usually decided by who cleared the table more often, and a player who never watches for it will lose steadily without ever understanding why.\n\nIf two sides pass the target in the same round, the higher total wins; if they are exactly level, play another round.",
   "scoring_table": [
     {
       "item": "Most cards captured",
@@ -119,11 +119,11 @@
   "variants": [
     {
       "name": "Scopone and Scopone Scientifico",
-      "description": "The serious four-handed forms, always two against two with partners opposite. In Scopone the whole pack is dealt out, nine to a player, with four to the table as usual. Scopone Scientifico deals ten each and leaves the middle empty, so the opening player has no choice but to feed the table, and every card in the game is accounted for from the first move — no stock, no refills, nothing hidden but the three other hands. The scientific version also allows a sweep on the very last card of the deal, which the ordinary game does not."
+      "description": "The serious four-handed forms, always two against two with partners opposite. In Scopone the whole pack is dealt out, nine to a player, with four to the table as usual. Scopone Scientifico deals ten each and leaves the middle empty, so the opening player has no choice but to feed the table, and every card in the game is accounted for from the first move — no stock, no refills, nothing hidden but the three other hands. Some players also count a sweep made by the dealer with the very last card of the deal, so agree that before you start."
     },
     {
       "name": "Asso piglia tutto",
-      "description": "Also called Scopa d'Assi. An ace played from the hand takes the entire table, whatever is on it, and this counts as a sweep. The exception is a table with an ace already sitting on it, where the normal rank rule applies and your ace simply pairs with it. Four guaranteed sweeps a round makes for a much louder and much luckier game."
+      "description": "An ace played from the hand takes everything on the table. If an ace is already lying there, the usual rule is that yours takes only that ace. Whether the clearance counts as a sweep depends on whom you ask: pagat scores it in Asso Pigliatutto and not in the game it calls Scopa d'Assi, while Wikipedia treats the two names as one game and does not score it. An ace played to an empty table stays there, though some let it take itself. Settle both points before the deal. Either way the aces make for a much louder and luckier game."
     },
     {
       "name": "Scopa di Quindici",
@@ -131,7 +131,7 @@
     },
     {
       "name": "Neapolitan extras",
-      "description": "Two bonus points seen mainly around Naples. Re bello, the king of coins, is worth a point to whoever captures it, like a second settebello. Napola pays a side that captured the ace, two and three of coins: the point value is the length of the unbroken run of coins they hold counting up from the ace, so ace through five is worth five. Both inflate the round considerably, and tables using them normally play to 21 rather than 11."
+      "description": "Two bonus points seen mainly around Naples. Re bello, the king of coins, is worth a point to whoever captures it, like a second settebello. Napola needs the three lowest coins in one pile. Count upward from the ace until a coin is missing: the last one held is the number of points, so a run stopping at the five earns five. Both inflate the round considerably, and tables using them normally play to 21 rather than 11."
     }
   ],
   "difficulty": "medium",
@@ -154,8 +154,8 @@
     "Official Game Rules"
   ],
   "checked": {
-    "date": "2026-08-08",
-    "prose": "fc0b3886cdec99a6",
+    "date": "2026-12-26",
+    "prose": "b77926d046e89a45",
     "fields": [
       "setup",
       "play",
@@ -167,8 +167,8 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "08c9887b80269960",
+      "date": "2026-12-26",
+      "prose": "d7e98934e62cab87",
       "fields": [
         "decks",
         "variants[].name",
