@@ -45,7 +45,7 @@ Because you may trump at will, the hand is not a contest to take tricks. It is a
 
 Reaching the target has two rules, so fix one before the deal. In pagat's partnership rules you can only win on a hand you bid and made: reaching 21 on somebody else's contract leaves you stuck there, while they bid three, make it and win from 18. Bicycle's rule is that anybody who reaches the target wins, bidder or not. Wikipedia lists the first as a variation, as bidder goes out.
 
-So what is being bid for. Four points are on offer in every hand, and all four live in or around the trump suit:
+Four points are on offer in every hand, and all four live in or around the trump suit:
 
 - High, for the top trump that was dealt at all. Not necessarily the ace — if no ace of trumps came out, the king is high, and so on down.
 - Low, for the bottom trump that was dealt. Not necessarily the two, by the same argument.
@@ -56,7 +56,7 @@ High goes to whoever was dealt it, so that point is settled before a card is pla
 
 Low is where accounts genuinely part company, and they part company over which rule is the ordinary one. Some score it for the player who was dealt the lowest trump and treat the alternative as a variation; others give the point to whichever side captures that card once it is played, and treat that as the rule. Neither version is the clear majority, so this entry does not pick one. The difference is not a detail — it turns the two of trumps from a card you merely hold into one you have to shepherd home — so settle it before the first deal.
 
-Now the settlement, and the mechanism the game's other name is built on. Make your bid and you score everything you took, not merely what you bid — bid two, take all four, score four. Fall short and nothing you took counts: you are set back the amount you bid, which comes straight off the total and can put you below zero. Meanwhile your opponents score whatever they picked up, whether or not they were involved in the auction. Smudge is scored according to the form you are playing. The six-trick smudge is worth five when made and costs five when a single trick is dropped, and the hand still has to be played to the end so the other side can collect. The four-point smudge wins the game outright when made, unless the bidder was below zero, in which case it scores only the four.
+Now the settlement, and the mechanism the game's other name is built on. Make your bid and you score everything you took, not merely what you bid — bid two, take all four, score four. Fall short and nothing you took counts: you are set back the amount you bid, which comes straight off the total and can put you below zero. Meanwhile your opponents score whatever they picked up, whether or not they were involved in the auction. Smudge is scored according to the form you are playing. The six-trick smudge is worth five when made and costs five when a single trick is dropped, and the hand still has to be played to the end so the other side can collect. By Bicycle's rules, making the four-point smudge wins the game outright, unless the bidder was below zero and scores just four; Wikipedia calls that a variation.
 
 One last piece of bookkeeping belongs to the rule that lets anybody win. When two sides cross the target on the same hand, award the points strictly in order — the pitcher's first, then High, Low, Jack and Game — and whoever arrives first has won it.
 
@@ -66,7 +66,7 @@ One last piece of bookkeeping belongs to the rule that lets anybody win. When tw
 | Low | 1 point | lowest trump in play; sources differ on whether it scores for whoever held it or whoever wins the trick it falls in |
 | Jack | 1 point | jack of trumps, to whoever takes the trick; nobody scores it if it was not dealt |
 | Game | 1 point | most pips taken in tricks; not awarded on a tie |
-| Smudge, bid and made | 5 points | partnership bid: all four points and six tricks. Individual four-bid smudge wins outright unless bidder was below zero |
+| Smudge, bid and made | 5 points | partnership: 4 points, 6 tricks. Individual: Bicycle wins outright unless below zero (in Wikipedia a variation) |
 | Bid not made | minus the bid | — |
 | Revoke | minus the bid | — |
 | Each ten, for Game | 10 pips | — |

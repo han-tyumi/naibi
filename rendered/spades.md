@@ -14,7 +14,7 @@ Spades is a four-player partnership game. Partners sit opposite each other so th
 
 Choose the first dealer by cutting, high card taking the deal, and move the deal one seat to the left after each hand. The dealer shuffles, offers a cut to the player on their right, then deals the whole pack out one card at a time clockwise starting with the player on their left, so everyone finishes with 13 cards. Each hand is therefore 13 tricks.
 
-Set up the score sheet before you start. You need one column per partnership for points and, next to each, a small separate running tally of bags. The bag count carries across the entire game rather than resetting each hand, and forgetting to track it is the single most common way a Spades game goes wrong.
+Set up the score sheet before you start. You need one column per partnership for points and, next to each, a small separate running tally of bags. The bag count carries across the entire game rather than resetting each hand, and it is easy to forget.
 
 ## Play
 
@@ -28,7 +28,7 @@ The first trick is led by whoever sits to the dealer's left, and it may not be o
 
 Nobody may open a trick with a spade until the suit is broken, which happens once some spade has fallen on a trick led in another suit, whether that was a deliberate ruff or a helpless discard. The one exception is a player holding nothing but spades, who may lead one. Nothing stops you trumping in the first time you are void; that is normally how spades get broken.
 
-Following suit is compulsory, but neither account read for this entry sets any penalty for failing to. Since a side that quietly reneges can break an opponent's nil or steal a contract, agree beforehand what happens — the usual answers are that the offending side is set for the hand or that it hands over three tricks — and agree too that the correction only stands while the hand is live.
+Following suit is compulsory. Pagat and Bicycle set no penalty for failing to; Wikipedia gives two penalties, either that the offender's side loses its bid outright or that three tricks are added to the bid, so that the side may still make it by taking that many more. Since a side that quietly reneges can break an opponent's nil or steal a contract, agree beforehand which applies, and agree too that the correction only stands while the hand is live.
 
 Everyone keeps their side's tricks together where both partnerships can count them. When the thirteenth trick is finished, count the tricks each side took and score the hand, then pass the deal to the left.
 
@@ -38,7 +38,7 @@ The first partnership to 500 points wins.
 
 Make the contract and it pays 10 a trick — counted on what you bid, not on what you took — with anything over that worth 1 apiece. Those extras are bags, also called sandbags, and the single point each one pays now is really a loan against a penalty later. Bid 7 and take 9 and you score 72: seventy for the contract and two for the bags.
 
-A side that falls short is set and loses 10 points per trick bid, with no credit at all for the tricks it did win. Bid 7 and take 6 and you lose 70. One of the two accounts here scores a broken contract as simply nothing rather than as a loss, on a simpler form of the game that has no nil bid either, so it is worth saying which you are playing.
+A side that falls short is set and loses 10 points per trick bid, with no credit at all for the tricks it did win. Bid 7 and take 6 and you lose 70. Bicycle scores a broken contract as simply nothing rather than as a loss, on a simpler form of the game that has no nil bid either, so it is worth saying which you are playing.
 
 Bags accumulate for the whole game in their own tally. The moment a side reaches 10 bags, 100 points are deducted from that side's score and 10 comes off the bag count, leaving any surplus in place to start the next batch. Games are routinely decided by a sandbag penalty rather than by anything that happened in a trick, which is why deliberately underbidding a strong hand is a losing habit.
 

@@ -90,7 +90,8 @@ The design's honesty constraint — *"Where the prose is vague, the field is
 omitted rather than guessed"* — decides these, and it is worth listing them so
 the next reader does not have to reach the same verdict from scratch.
 
-- **`spoons`, Two packs for a crowd** — "a group past thirteen". Same shape.
+- **`spoons`, Two packs for a crowd** — "a group past thirteen": a minimum with
+  no maximum, while a range needs both.
 - **`spit`, Nertz** — "it takes two players or many". Same shape, and `nertz` is
   its own entry anyway.
 - **`palace`, Smeghead** — "for a bigger table", no number anywhere.

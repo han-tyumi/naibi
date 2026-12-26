@@ -10,17 +10,17 @@
 
 ## Setup
 
-Sueca is the national card game of Portugal and is played in Brazil, Angola and wherever else Portuguese is spoken. It is for four and only four, in two fixed partnerships, partners sitting opposite one another.
+Sueca is played all over Portugal, and in Brazil and Angola too. It is for four and only four, in two fixed partnerships, partners sitting opposite one another.
 
 Take an ordinary pack, drop the jokers and pull out every eight, nine and ten. Forty cards remain. Deal and play go counter-clockwise in Portugal, so cards move to the dealer's right and the deal passes right after each hand; in Brazil the whole rotation is reversed and everything runs to the left instead.
 
-Choose the first dealer by cutting, low card taking it. Preparing the pack is split between the dealer's two neighbours — the right hand shuffles it, the left hand cuts it — and then the whole forty goes out, ten cards apiece. The mechanics of that are described differently wherever you look — singly or in one block of ten, starting from the dealer's right or the dealer's left — and the sources do not even agree on which form is Portuguese and which Brazilian, so take your table's and do not worry about it. Dealing in blocks is quick and, since every card is dealt anyway, gives nothing away. Nobody chooses trumps; they fall out of the deal. One of the dealer's own ten is exposed to the table before the dealer takes it up, and the suit on its face governs the entire deal. The dealer then picks it up and holds it like any other card. Some tables would rather it stayed face up in front of the dealer until the moment it is actually played. Either way the suit is public and the card is the dealer's to play, but say which before the first deal so that nobody thinks a card is being concealed. Nothing is left over, there is no stock and no bidding, so within a few seconds of the shuffle everybody is looking at a complete hand and a known trump suit.
+Choose the first dealer at random. Preparing the pack is split between the dealer's two neighbours — the right hand shuffles it, the left hand cuts it — and then the whole forty goes out, ten cards apiece. The mechanics of that are described differently wherever you look — singly or in one block of ten, starting from the dealer's right or the dealer's left — and the sources do not even agree on which form is Portuguese and which Brazilian, so take your table's and do not worry about it. Dealing in blocks is quick and, since every card is dealt anyway, gives nothing away. Nobody chooses trumps; they fall out of the deal. One of the dealer's own ten is exposed to the table before the dealer takes it up, and the suit on its face governs the entire deal. The dealer then picks it up and holds it like any other card. Some tables would rather it stayed face up in front of the dealer until the moment it is actually played. Either way the suit is public and the card is the dealer's to play, but say which before the first deal so that nobody thinks a card is being concealed. Nothing is left over, there is no stock and no bidding, so within a few seconds of the shuffle everybody is looking at a complete hand and a known trump suit.
 
 The Azores do two things differently. The sevens come out of the pack in place of the tens, and the ten takes over as the second-highest card of its suit, worth 10. The twelve cards left out are then cut to fix the trump suit, so no card of the dealer's is shown.
 
 Two things then need to be in your head. The first is the ranking, which is not the order printed on the cards and cannot be worked out from them: it is arranged so that the two cards carrying the heaviest point values are also the two that win tricks, which means the cards you most want are the cards hardest to take. The second is that the pack is worth 120 in all and each suit carries thirty of it, so the counters are spread evenly and there is no cheap suit to attack.
 
-Unusually for a partnership game of this family, there is no signalling tradition here. Portuguese practice bans it outright: no table talk, no faces, nothing but the cards.
+Partners may not talk or signal to each other; the cards are all they have. Wikipedia adds that a casual game may override this, with signs agreed between partners beforehand.
 
 ## Play
 
@@ -34,7 +34,7 @@ Ten tricks exhaust the hands and the deal is over.
 
 Because every card is dealt and the trump card was shown, nothing is hidden except the distribution across the three hands you cannot see. Good players work it out from the discards, and this is where the ban on signals bites: the only way to tell your partner that you are out of hearts and full of trumps is to demonstrate it, which necessarily tells the opponents too. Leading a suit your partner can ruff, or leading trumps early to strip them from the opposition before the aces and sevens come out, are the two standard plans.
 
-Revoking — failing to follow suit when you held the suit — is treated seriously, and the deal stops the moment it is spotted. What it costs is a table rule. The usual penalty is two games to the innocent side, and some tables make it the whole four-game rubber, there and then. Agree which applies before anybody deals, because under the harsher one a single careless card can end the entire session.
+Revoking — failing to follow suit when you held the suit — is treated seriously, but what it costs is a table rule. Pagat notes that some play the offending side loses two games. Agree the penalty before anybody deals.
 
 ![Sueca card figure](diagrams/sueca-fig1.svg)
 

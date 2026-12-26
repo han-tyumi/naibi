@@ -10,9 +10,24 @@ only: its nested stamp moved and its `checked.date` did not.
 Each was read against its cited source. All 21 led to a change. Where sources
 differ, the entry now says who gives which rule.
 
-The facts read were the passages the findings concern and the text written to
-replace them. The rest of each entry was not re-read for fact in this pass, so
-the stamp date does not vouch for it more than the earlier passes did.
+For the six stamped entries, `setup`, `play` and `goal_and_scoring` were then
+read in full against the sources each stamp names (none has a `background`), and
+what did not hold up was corrected:
+
+- `hearts`: the trimmed pack for three and six players, the six-player passing
+  cycle, the first-trick restriction (a variation in both accounts), a target of
+  50, and the rule for a tied low score.
+- `spades`: what the accounts set for failing to follow suit, which account
+  scores a broken contract as nothing, and a claim about the commonest mistake.
+- `pitch`: whose rule the instant win is.
+- `briscola`: the signals for the horse and jack, and the claim that no extra is
+  ever scored past 61.
+- `sueca`: how the first dealer is chosen, the signalling ban, the revoke
+  penalty, and how widely the game is played.
+- `twenty-nine`: nothing changed.
+
+Small table advice, such as who keeps the tricks or whether cards are counted
+aloud, is in none of these sources and was left as advice.
 
 Wording was compared over every checked field with `npm run originality`. One
 verbatim run remains, in `pitch`: the order of trumps in Ten-point Pitch, which
@@ -20,8 +35,6 @@ is a rank list. The tool cannot certify an entry clean.
 
 ## Where a finding or a source was not quite as described
 
-- `pitch`: the finding says Wikipedia lists the instant win among variations.
-  Its account of auction pitch gives it in the main rules.
 - `twenty-nine`: the cited Wikipedia address now serves the article on
   Twenty-eight, which has a section on Twenty-nine.
 - `sueca`: the Bisca description claimed a three-player game. The Bisca page
