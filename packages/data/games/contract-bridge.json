@@ -169,7 +169,7 @@
     },
     {
       "name": "Auction bridge",
-      "description": "The direct ancestor, played until the late 1920s and still occasionally dealt. The bidding and the play are familiar, but the score sheet is not, so do not use the figures above. Declarer scores for every trick above six, whether or not the contract called for them: 10 each in no trumps, 9 in spades, 8 in hearts, 7 in diamonds and 6 in clubs. Overtricks therefore count toward game, so there is no reason to reach for a risky contract when a low one that takes the same tricks scores identically. Contract bridge's insistence on being paid only for what you promised is exactly what killed it. Only those points count toward game, which is 30, and the first side to two games takes a rubber bonus of 250. A side that falls short gives its opponents 50 for each undertrick. In the later schedule a small slam is worth 50 and a grand slam 100; an older American table gives 20 and 40. There is no vulnerability. A doubled contract scores twice as much; making it adds 50, plus 50 for each overtrick. Redoubling doubles the doubled score. Honours are left out here."
+      "description": "The direct ancestor, played until the late 1920s and still occasionally dealt. The bidding and the play are familiar, but the score sheet is not, so do not use the figures above. Declarer scores for every trick above six, whether or not the contract called for them: 10 each in no trumps, 9 in spades, 8 in hearts, 7 in diamonds and 6 in clubs. Only those points count toward game, which is 30, and the first side to two games takes a rubber bonus of 250. Overtricks therefore count toward game, so there is no reason to reach for a risky contract when a low one that takes the same tricks scores identically. A side that falls short gives its opponents 50 for each undertrick. In the later schedule a small slam is worth 50 and a grand slam 100; an older American table gives 20 and 40. There is no vulnerability. A doubled contract scores twice as much; making it adds 50, plus 50 for each overtrick. Redoubling doubles the doubled score. Honours are left out here. Contract bridge's insistence on being paid only for what you promised is exactly what killed it."
     }
   ],
   "difficulty": "complex",
@@ -208,7 +208,7 @@
     ],
     "nested": {
       "date": "2026-12-26",
-      "prose": "395293500307928c",
+      "prose": "d4d4f5831b718006",
       "fields": [
         "decks",
         "variants[].name",
