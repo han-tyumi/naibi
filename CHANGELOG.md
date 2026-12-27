@@ -28,6 +28,12 @@ release procedure is in
 
 ## [Unreleased]
 
+## [0.16.0] — 2026-12-27
+
+### Added
+
+- match variants by players and decks in the filter and picker (#77)
+
 ## [0.15.6] — 2026-12-27
 
 ### Fixed
@@ -519,7 +525,8 @@ than served out of the default branch.
 - A difficulty the filter could not rank passed every difficulty filter, because
   `undefined > undefined` is false whichever way round it is written.
 
-[Unreleased]: https://github.com/han-tyumi/naibi/compare/v0.15.6...HEAD
+[Unreleased]: https://github.com/han-tyumi/naibi/compare/v0.16.0...HEAD
+[0.16.0]: https://github.com/han-tyumi/naibi/compare/v0.15.6...v0.16.0
 [0.15.6]: https://github.com/han-tyumi/naibi/compare/v0.15.5...v0.15.6
 [0.15.5]: https://github.com/han-tyumi/naibi/compare/v0.15.4...v0.15.5
 [0.15.4]: https://github.com/han-tyumi/naibi/compare/v0.15.3...v0.15.4
