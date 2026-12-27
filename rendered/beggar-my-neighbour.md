@@ -15,7 +15,7 @@ One 52-card pack with the jokers taken out, two players for the standard game, a
 
 Only four ranks do anything at all. Everything from the 2 up to the 10 is an ordinary card: inert, interchangeable, no different in play from any other. The jack, queen, king and ace are the exceptions, and the game calls them pay cards because turning one puts the other player in debt. Beyond that distinction nothing about a card matters — no card beats another, sequence never comes into it, and suits are ignored from the first turn to the last.
 
-Whoever shuffles deals. Who turns the very first card is not something the accounts settle, so fix it between you before you shuffle rather than after: although neither player will make a single choice all game, who starts is one of the two things — the shuffle being the other — that decides the whole result. Leave the middle clear: a single face-up pile grows there and changes hands over and over until somebody is cleaned out.
+Whoever shuffles deals. Not every account says who turns the very first card. Wikipedia has the player who did not deal lead off, which makes a sensible default. Either way, settle it before you shuffle rather than after: although neither player will make a single choice all game, who starts is one of the two things — the shuffle being the other — that decides the whole result. Leave the middle clear: a single face-up pile grows there and changes hands over and over until somebody is cleaned out.
 
 With three or four players, deal the pack round as evenly as it will go and set aside nothing — an odd card or two makes no difference to a game with no scoring in it.
 

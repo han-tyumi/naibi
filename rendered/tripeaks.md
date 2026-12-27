@@ -39,9 +39,11 @@ The deal ends when the last of the 28 peak cards reaches the waste, which is a w
 
 You win by clearing all 28 cards of the three peaks onto the waste. Whatever is left in the stock does not count, so the last peak card ends the deal on the spot.
 
-The original scoring is built around one idea: consecutive removals. A run of cards taken without touching the stock is called a streak, and each card in a streak is worth more than the one before it, so the value of a chain climbs steeply the longer you keep it alive. Drawing from the stock breaks the run and the count restarts. Clearing a peak pays a bonus on top, and the peak that finishes the deal pays double what the earlier two pay. The system was tuned so that a player who builds chains, rather than grabbing whichever card is legal first, comes out ahead across a session — which is why the wrap at the ace is worth so much more than it looks.
+The original scoring is built around one idea: consecutive removals. A run of cards taken without touching the stock is called a streak, and each card in a streak is worth more than the one before it, so the value of a chain climbs steeply the longer you keep it alive. Drawing from the stock costs 5 points as well as breaking the run, so the count restarts; taking all 23 draws comes to 115. Clearing a peak pays a bonus on top, and the peak that finishes the deal pays double what the earlier two pay. The system was tuned so that a player who builds chains, rather than grabbing whichever card is legal first, comes out ahead across a session — which is why the wrap at the ace is worth so much more than it looks.
 
-Commercial versions layer their own arrangements over this — a clock, a deduction for each draw, a penalty for cards left standing — and a far simpler scheme also circulates, in which you count the cards left on the peaks at one point each and zero is the win. None of that belongs to the original game, though conceding does: it was played as much for limiting a bad hand's losses as for clearing the peaks.
+Conceding is part of the original game, which was played as much for limiting a bad hand's losses as for clearing the peaks, and it has a price: 5 points for every card still on the peaks. Some rule sets waive that once the stock is used up, while another charges it whenever you deal afresh with peak cards left.
+
+Commercial versions layer arrangements of their own over this, a clock for one, and a far simpler scheme also circulates, in which you count the cards left on the peaks at one point each and zero is the win. Neither belongs to the original game.
 
 Most deals can be cleared. The inventor's own statistical analysis of the original game puts more than 90 percent of them completely solvable, and the same work finds that a perfectly played average of 60 is theoretically available under the original scoring — which is the sense in which that scoring is called balanced, since the cost of the stock is covered by the streaks and the bonuses are left over. What people actually average is about 12 a hand, and stronger players a little over 17. That gap is not luck. It is the price of spending draws in the wrong order, and of committing to a first move with most of the board still face down.
 
@@ -50,11 +52,12 @@ Most deals can be cleared. The inventor's own statistical analysis of the origin
 | First card of a streak | 1 | — |
 | Second card of the same streak | 2 | — |
 | Each card after that | 3, then 4, then 5, upward | — |
-| Drawing from the stock | 0 | Breaks the streak; the next card removed scores 1 again. |
+| Drawing from the stock | -5 | Breaks the streak; the next card removed scores 1 again. |
 | A seven-card streak, all told | 28 | One plus two on up to seven, against 7 for the same cards taken singly. |
 | Clearing the first peak | 15 | — |
 | Clearing the second peak | 15 | — |
 | Clearing the third peak | 30 | — |
+| Giving up a deal | -5 per card left on the peaks | Some rule sets waive it once the stock is used up. |
 
 ## Variants
 
@@ -74,7 +77,7 @@ TriPeaks is a modern game with a known author. Robert Hogue designed it in 1989,
 
 **Tags:** beginner-friendly, classic, family-friendly, luck, quick, solo, strategy
 
-*Rules checked against: Wikipedia, GameRules.com, Semicolon Solitaire Rules, BVS Solitaire, Solitaire Association, TrySolitaire, Solitaire Bliss, Solitaire Network.*
+*Rules checked against: Wikipedia, GameRules.com, Semicolon Solitaire Rules, BVS Solitaire, Solitaire Association, TrySolitaire, Solitaire Bliss, Solitaire Network, SuitedGames, Tcl Wiki.*
 
 ---
 

@@ -37,7 +37,7 @@ Draw one: turn a single card at a time. Every card in the stock reaches the top 
 
 Draw three: turn three at once, overlapped so you can read all three but only the outermost is playable. The two behind it become available only after the card in front of them is played. Because the stock is consumed in blocks of three, roughly two thirds of it is unreachable at any given moment, and every card you take shifts which cards surface on the next pass. If fewer than three cards are left when you reach the end of the stock, turn up however many remain and treat the outermost of them as the playable one. This is the older of the two and the harder, though plenty of rule books present the single card as the ordinary way to play.
 
-When the stock runs out, turn the waste over without shuffling to form a new stock. That is a redeal, and its limit is the other point players argue about. Casual play generally allows unlimited redeals in both draw modes. Scored versions restrict it in two different ways. Standard scoring keeps redeals unlimited but bills you for each one past the first pass. Vegas scoring caps the passes outright: one pass and no redeal at draw one, three passes and two redeals at draw three. Timed and competitive settings commonly borrow the three-pass cap for draw three. None of this is standardised, so settle the limit before you deal.
+When the stock runs out, turn the waste over without shuffling to form a new stock. That is a redeal, and its limit is the other point players argue about. Casual play generally allows unlimited redeals in both draw modes. Scored versions restrict it in two different ways. Standard scoring keeps redeals unlimited but starts charging for them: after the third pass at draw three, after the first at draw one. Vegas scoring caps the passes outright: one pass and no redeal at draw one, three passes and two redeals at draw three. Timed and competitive settings commonly borrow the three-pass cap for draw three. None of this is standardised, so settle the limit before you deal.
 
 Taking the top card back off a foundation into the tableau is sometimes the only way to free a card you need, but the older rules do not allow it at all and later ones split over it; where it is allowed, scored versions charge you for it. Settle it before you deal.
 
@@ -47,7 +47,7 @@ The deal ends when all four foundations are complete, or when you are stuck: the
 
 You win by getting all 52 cards onto the foundations, each suit built ace through king. Most people simply play win or lose and keep no score.
 
-Standard scoring, the system most software uses, awards 5 points for moving a card from the waste to the tableau, 10 for moving a card to a foundation, and 5 for turning up a face-down tableau card. Pulling a card back from a foundation costs 15. Recycling the stock costs points once you are past the first pass: 20 per recycle at draw three and 100 per recycle at draw one, where a fresh pass is worth far more. The running total is not allowed to fall below zero. Timed play adds a clock to that: you shed 2 points for every 10 seconds at the table and collect a finishing bonus that shrinks the longer you took, so a fast win scores far above a slow one.
+Standard scoring, the system most software uses, awards 5 points for moving a card from the waste to the tableau, 10 for moving a card to a foundation, and 5 for turning up a face-down tableau card. Pulling a card back from a foundation costs 15. Going back through the stock eventually costs points. At draw three you lose 20 for every pass after the third; at draw one, where a fresh pass is worth far more, 100 for every pass after the first. The running total is not allowed to fall below zero. Timed play adds a clock to that: you shed 2 points for every 10 seconds at the table and collect a finishing bonus that shrinks the longer you took, so a fast win scores far above a slow one.
 
 Vegas scoring treats the deal as a wager. You buy the deck for 52 units, one per card, and collect 5 units for every card you land on a foundation, so eleven cards puts you 3 ahead and break-even is closer than it looks. Passes through the stock are capped rather than penalised: one at draw one, three at draw three. Many players carry a running bankroll from deal to deal instead of settling each deal on its own.
 
@@ -59,8 +59,8 @@ Klondike is not always winnable, which matters more than beginners expect. Solve
 | Standard: card to a foundation | 10 | — |
 | Standard: turning up a tableau card | 5 | — |
 | Standard: foundation back to tableau | -15 | — |
-| Standard: recycling the stock, draw three | -20 | Each recycle once you are past the first pass. |
-| Standard: recycling the stock, draw one | -100 | Each recycle once you are past the first pass. |
+| Standard: recycling the stock, draw three | -20 | For each pass after the third. |
+| Standard: recycling the stock, draw one | -100 | For each pass after the first. |
 | Standard: lowest possible total | 0 | The running total is not allowed to fall below zero. |
 | Timed play: time cost | -2 | Every 10 seconds, plus a finishing bonus that shrinks the longer you take. |
 | Vegas: buying the deck | -52 | One unit per card, paid before the deal. The casino form it copies is described at 50. |
@@ -74,11 +74,11 @@ Klondike is not always winnable, which matters more than beginners expect. Solve
 
 **Double Klondike** — Two decks, 104 cards, nine tableau piles dealt one through nine, and eight foundations, two per suit. Building rules are unchanged: foundations up in suit from the ace, tableau down in alternating colours, kings only into empty columns. The extra piles make it noticeably easier to win than single-deck Klondike. The name is also used for a two-player race in which each player has their own tableau but both feed a shared set of foundations.
 
-**Whitehead** — The same 28-card, seven-pile layout as Klondike, but everything is dealt face up so there is nothing hidden. The tableau builds down in matching colour rather than alternating colour, red on red and black on black. Only runs that are entirely of one suit may be moved as a block, and an empty column will take any card or run, not just a king.
+**Whitehead** — The same 28-card, seven-pile layout as Klondike, but everything is dealt face up so there is nothing hidden. The stock is turned one card at a time and gone through only once, with no redeal. The tableau builds down in matching colour rather than alternating colour, red on red and black on black. A run travels as a unit only when every card in it shares one suit, and an empty column will take any card or run, not just a king.
 
 **Tags:** beginner-friendly, classic, family-friendly, luck, solo, strategy
 
-*Rules checked against: Wikipedia, Solitaire Laboratory, GameRules.com, Solitaired, Solitaire.com, BVS Solitaire, Solvitaire winnability study (Blake and Gent).*
+*Rules checked against: Wikipedia, Solitaire Laboratory, GameRules.com, Solitaired, Solitaire.com, BVS Solitaire, Solvitaire winnability study (Blake and Gent), Microsoft Solitaire help file, Dummies, PySolFC, Solitaire Central Rulebook.*
 
 ---
 

@@ -41,7 +41,7 @@ Foundations are common property — you play onto other people's aces exactly as
 
 YOUR OWN SIDE
 
-The four work piles build downward in alternating colours, red on black and black on red, overlapped so that everything underneath the exposed card stays readable. You may shift the exposed card of a work pile onto another work pile that continues the sequence, and anything sitting on top of it travels with it. Clear a work pile out and the space is yours to fill from the top of your Nertz pile, the top of your waste, or another work pile.
+The four work piles build downward in alternating colours, red on black and black on red, overlapped so that everything underneath the exposed card stays readable. Any card in a work pile may move to another of your work piles where it continues the sequence, taking every card on top of it. Clear a work pile out and the space is yours to fill from the top of your Nertz pile, the top of your waste, or another work pile.
 
 While a space is open there is a shortcut worth knowing. Instead of laying a card into the space and then rebuilding on top of it, you may slide that card straight underneath an existing work pile, provided it ranks one higher than the card at that pile's head — the highest one, which the rest of the pile descends from — and is the opposite colour. A black queen goes under a pile headed by a red jack in one movement rather than three.
 

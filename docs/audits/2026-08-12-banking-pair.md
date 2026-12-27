@@ -6,8 +6,8 @@
 
 ## What was checked
 
-**8 entries, checked 2026-08-12** — the day's total across all six records of
-the date, not this sitting's. This sitting read `baccarat` and `red-dog`; the day's other seven are in
+**6 entries, checked 2026-08-12** — the day's total across all six records of
+the date, not this sitting's. This sitting read `baccarat` and `red-dog`; the day's other five are in
 [the golf and TriPeaks record](2026-08-12-golf-and-tripeaks.md),
 [the Yukon and Forty Thieves record](2026-08-12-yukon-and-forty-thieves.md),
 [the Beggar-My-Neighbour and Egyptian Ratscrew record](2026-08-12-beggar-and-ratscrew.md),
@@ -19,6 +19,12 @@ the date, not this sitting's. This sitting read `baccarat` and `red-dog`; the da
 
 `red-dog` has since been re-stamped 2026-12-26 and is counted in
 [that day's record](2026-12-26-poker-casino-and-bluffing-findings.md), not in this total.
+
+`beggar-my-neighbour` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.
+
+`tripeaks` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.
 
 **Two audited, two faulty, eight wrong or unsupported statements between them** —
 five in `baccarat` and three in `red-dog`.

@@ -116,7 +116,7 @@
     },
     {
       "name": "All in a Row",
-      "description": "Also by Parlett. The whole deck is dealt into 13 overlapping fans of four cards in a single row, with no stock and no starting foundation card. The first card you take becomes the base of the waste and you build up or down with wraparound from there, aiming to absorb all 52 cards."
+      "description": "A game Henry Preble published in 1909, and probably invented. In the one-pile form the whole deck is dealt into 13 overlapping fans of four cards, with no stock and no starting card: take any exposed card to begin a single pile, then build up or down on it with wraparound, aiming to absorb all 52. PySol calls that a misreading of the rules. In the original, cards go from the fans into a separate row that is built up by rank, suit ignored, with the ace following the king. Once the row holds at least two in sequence, that run can go off to the foundation; a lone card has to stay put. You then start a fresh run with whichever exposed card you like, carrying on until the deck is cleared."
     },
     {
       "name": "Double Golf",
@@ -140,7 +140,8 @@
     "Solitaire Laboratory",
     "Wikibooks Solitaire card games",
     "Parlett Games",
-    "Bicycle Cards"
+    "Bicycle Cards",
+    "PySolFC"
   ],
   "checked": {
     "date": "2026-08-12",
@@ -156,8 +157,8 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "b74d9256de075b1e",
+      "date": "2026-12-26",
+      "prose": "572ddc095161d3a3",
       "fields": [
         "decks",
         "variants[].name",
@@ -171,6 +172,7 @@
         "scoring_table[].note"
       ],
       "sources": [
+        "PySolFC",
         "Solitaire Laboratory",
         "Wikipedia"
       ]

@@ -63,9 +63,9 @@ One thing to settle before the first deal either way, rather than after the argu
 
 ## Variants
 
-**A named seven leads** — Rather than letting the player on the dealer's left choose which suit opens, the holder of one particular card must lead it, and everything else follows from there. The seven of hearts opens the Swedish Sjuan and the Indian Satti Centre, the seven of clubs the Finnish Ristiseiska, and one account nominates the seven of diamonds instead. It removes the game's first decision, which is a small loss, and guarantees somebody can move on turn one, which at a big table is a real gain.
+**A named seven leads** — Rather than letting the player on the dealer's left choose which suit opens, the holder of one particular card must lead it, and everything else follows from there. The seven of hearts opens the Swedish Sjuan and the Indian Satti Centre, the seven of clubs the Finnish Ristiseiska (whose way with a stuck player is described under the six-and-eight variant), and one account nominates the seven of diamonds instead. It removes the game's first decision, which is a small loss, and guarantees somebody can move on turn one, which at a big table is a real gain.
 
-**Six and eight before anything else** — A seven blocks its own suit: nothing further of it can go down until both the six and the eight have joined it. Played in Finland as Ristiseiska and in Germany as Siebener raus. Accounts vary on the detail: one fixes the order at the six and then the eight, one asks only for the eight before the rest of the suit opens, and one puts the eight before the six. The effect is much stronger than it sounds: a suit cannot start running away in one direction, three specific cards have to surface before the row does anything at all, and holding the six or the eight becomes as powerful as holding the seven itself. Expect more passing and a longer game.
+**Six and eight before anything else** — A seven blocks its own suit: nothing further of it can go down until both the six and the eight have joined it. Played in Finland as Ristiseiska and in Germany as Siebener raus. Accounts vary on the detail: one fixes the order at the six and then the eight, one asks only for the eight before the rest of the suit opens, and one puts the eight before the six. The effect is much stronger than it sounds: a suit cannot start running away in one direction, three specific cards have to surface before the row does anything at all, and holding the six or the eight becomes as powerful as holding the seven itself. Expect more passing and a longer game. Ristiseiska also handles being stuck differently when no score is kept. Instead of merely passing, you are given a card by the player before you, who chooses it, usually a very high or low one or another with no place on the table, or in another reading you take one from their hand at random, and the turn then moves on. That player needs to be holding at least two cards.
 
 **Shichi Narabe** — The Japanese form. Everyone lays every seven they hold onto the table before the first turn, so all four rows are open from the start and there is no suit to strangle. In exchange, passing becomes a scarce resource: you may pass three times in a game. Some accounts add that a fourth pass puts you out, laying your remaining cards into their places on the table. Since the sevens are spent immediately, the game is entirely about which end of which row you feed.
 
@@ -73,9 +73,11 @@ One thing to settle before the first deal either way, rather than after the argu
 
 **Ace low** — Put the ace at the bottom of each suit, below the two, rather than at the top above the king. Each row then runs from the ace up to the king. It changes nothing structurally, and under a tally that prices the ace at fifteen it changes the shape of the risk: the dearest card in the pack moves from the top of each row to the bottom, so it and the courts can no longer strand you at the same end. Worth agreeing before the deal rather than discovering mid-hand.
 
+**French Domino** — The French game lets the player on the dealer's left lead a card of any rank, not only a seven. Whatever rank is led takes over the seven's job: each of the other three suits has to be started with its card of that same rank, and the rows are built from there.
+
 **Tags:** beginner-friendly, classic, family-friendly, kids, large-group, quick, strategy
 
-*Rules checked against: Pagat, Wikipedia, Bicycle Cards.*
+*Rules checked against: Pagat, Wikipedia, Bicycle Cards, Finnish Wikipedia.*
 
 ---
 

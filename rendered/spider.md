@@ -13,7 +13,7 @@
 
 Spider is played with 104 cards, the equivalent of two standard decks. Which suits those cards come from is the difficulty setting. The four-suit game uses two full decks, two of each suit. The two-suit game uses four copies each of two suits, usually spades and hearts. The one-suit game uses eight copies of a single suit. With real cards you are effectively playing four-suit unless you go to the trouble of assembling a stripped pack, which is why the easier settings are mainly a computer thing.
 
-Shuffle all 104 cards together and deal 54 of them into ten tableau columns: six cards each to the first four columns and five cards each to the remaining six. Deal them face down, then turn the exposed card of each column face up. The 50 cards left over become the stock, set aside face down. It will feed the tableau in five deals of ten.
+Shuffle all 104 cards together and deal 54 of them into ten tableau columns: six cards each to the first four columns and five cards each to the remaining six. Deal them face down, then turn the exposed card of each column face up. The 50 cards left over become the stock, set aside face down. It will feed the tableau in five deals of ten. Bicycle lays out less to begin with, ten columns of five, which leaves 54 in the stock; that makes a sixth deal, of just four cards, onto the first four columns.
 
 There are no foundation piles to build on. Just leave a clear area beside the tableau for completed sequences, which come off the table intact. You will need room for eight of them.
 
@@ -31,7 +31,7 @@ An empty column will accept any card, or any block you are allowed to move. Noth
 
 When you have no move worth making, deal from the stock: one card face up onto the end of every one of the ten columns, all at once. Dealing is never forced and never has to wait for the tableau to dry up, so you may take a deal whenever you judge the position is as good as it is going to get. You may do this five times, which exactly exhausts the 50-card stock. There is one hard condition attached. Every column must contain at least one card before you deal. If any column is empty you cannot deal, and you have to fill it first, even with a single junk card. Players regularly lose games by clearing a column and then discovering they have locked themselves out of the stock, so plan the deal before you empty anything. Note also that a deal drops a card onto every column whether it helps or not, so it will usually bury runs you were part way through assembling.
 
-Whenever a full descending same-suit sequence from king down to ace sits at the end of a column, it is removed from the table and set aside. That sequence is finished and can never be touched again. Removing it exposes whatever was underneath, which is very often the real reason you built it. Where removal is offered as a choice rather than done for you, there is never a reason to decline, since nothing can be built on an ace anyway.
+Whenever a full descending same-suit sequence from king down to ace sits at the end of a column, it is removed from the table and set aside. That sequence is finished and can never be touched again. Removing it exposes whatever was underneath, which is very often the real reason you built it. Some rules leave removal up to you, and there can be a reason to wait: while the run is still on the table, you may split it and use part of it to help untangle other columns.
 
 You win the moment the eighth sequence comes off. You lose when the stock is exhausted and no legal move remains, though in practice a game is over well before that, as soon as the cards you still need are buried under a card of lower rank in every column that could reach them. Shuffling, undoing a deal, or restarting is not part of the rules; the deal you were given is the deal you play.
 
@@ -55,9 +55,11 @@ Not every deal can be won, and the suit setting changes the odds enormously. One
 
 **Simple Simon** — One deck, no stock, nothing hidden. All 52 cards go face up into ten columns of eight, eight, eight, seven, six, five, four, three, two and one. Build down by rank ignoring suit, move blocks only when they are same-suit descending runs, and put any card into an empty column. Remove the four king-to-ace suit sequences to win. With no stock and full information it is a pure puzzle rather than a game of chance.
 
+**Relaxed Spider** — Drops the one condition on dealing: you may deal from the stock while a column is still empty. Emptying a column can then no longer lock you out of the cards you have left, so there is no junk card to find before you can carry on. Everything else is played as usual.
+
 **Tags:** classic, family-friendly, luck, solo, strategy
 
-*Rules checked against: Wikipedia, Solitaire Laboratory, Semicolon Solitaire Rules, Solitaired, BVS Solitaire, SuitedGames, TrySolitaire, Solitaire Bliss.*
+*Rules checked against: Wikipedia, Solitaire Laboratory, Semicolon Solitaire Rules, Solitaired, BVS Solitaire, SuitedGames, TrySolitaire, Solitaire Bliss, Bicycle Cards.*
 
 ---
 

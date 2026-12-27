@@ -6,7 +6,7 @@
 
 ## What was checked
 
-**24 entries, checked 2026-12-26** — the day's total across all four records of
+**35 entries, checked 2026-12-26** — the day's total across all five records of
 this date. This pass read seven: `contract-bridge`, `skat`, `belote`,
 `schieber-jass`, `pinochle`, `bezique` and `euchre`.
 
