@@ -16,68 +16,120 @@
  *   --category X    trick-taking, shedding, rummy-type, solitaire, ...
  *   --tag X         require a tag; repeatable
  *
+ * A game that fits only through one of its variants is listed after the rest,
+ * with the variant named. The site's filter gives the same answers, apart from
+ * one default: this assumes you have no jokers until you say --jokers, and the
+ * site assumes nothing until you tick a box.
+ *
  * This is a proof that the data supports the filtering an app will need, not
  * the companion picker described in tools/README.md.
  */
 
 import { pathToFileURL } from "node:url";
 
-import type { CardGame } from "naibi";
-import { categoryLabel, decksNeeded, durationLine, loadGames, playableWith, playersLine } from "naibi";
+import type { CardGame, Variant } from "naibi";
+import {
+  asPlayed,
+  categoryLabel,
+  decksNeeded,
+  durationLine,
+  loadGames,
+  playableWith,
+  playersLine,
+} from "naibi";
 
 const DIFFICULTY_ORDER = ["simple", "easy", "medium", "complex"] as const;
 
+/** What the reader said they have. Anything left out rules nothing out. */
+export type PickOptions = {
+  players?: number;
+  decks?: number;
+  minutes?: number;
+  /** A position in DIFFICULTY_ORDER, and whether anything simpler will do. */
+  difficulty?: { rank: number; upTo: boolean };
+  category?: string;
+  tags?: string[];
+  /** They have jokers. Without this, games needing jokers are left out. */
+  jokers?: boolean;
+  /** They have purpose-built packs. Without this, games needing one are left out. */
+  special?: boolean;
+};
+
+/** A game that fits only when it is played as one of its variants. */
+export type VariantPick = { game: CardGame; variant: Variant };
+
 /**
- * The games a reader holding `decks` packs can play, at `players` if they said.
+ * Does this game, at this table and with these packs, work?
  *
- * Extracted from `main` so it can be tested: everything else here reads
- * `process.argv`, which is why the deck filter went wrong unnoticed. Without a
- * player count the smallest table is the only thing knowable, and that is
- * exactly what `standard_decks` already means, so judging a game at its own
- * `players.min` is correct by construction, not merely a shortcut for it.
+ * Without a player count the smallest table is the only thing knowable, and
+ * that is exactly what `standard_decks` already means, so judging a game at its
+ * own `players.min` is correct by construction, not merely a shortcut for it.
  */
-/**
- * Games that seat this many only through a variant.
- *
- * `players.max` is a hard bound and the main filter is exact, so a game whose
- * variant serves a different table is invisible at that number: Officers' Skat
- * is two-handed inside a three-to-four player entry, German Whist inside a
- * four-to-four one. Those are collected separately rather than mixed in, because
- * "the game this entry teaches" and "a variation of it" are different answers to
- * the reader's question. A game seating N outright is excluded, or it would
- * appear twice.
- */
-export function alsoPlayableWith(
-  games: readonly CardGame[],
-  players: number,
-): Array<{ game: CardGame; variant: string }> {
-  const rows: Array<{ game: CardGame; variant: string }> = [];
-  for (const game of games) {
-    if (game.players.min <= players && players <= game.players.max) continue;
-    for (const variant of game.variants ?? []) {
-      const range = variant.players;
-      if (range && range.min <= players && players <= range.max) {
-        rows.push({ game, variant: variant.name });
-        break;
-      }
-    }
-  }
-  return rows;
+function fitsTable(game: CardGame, { players, decks }: PickOptions): boolean {
+  const { min, max } = game.players;
+  if (players !== undefined && (players < min || players > max)) return false;
+  return decks === undefined || playableWith(game, players ?? min, decks);
 }
 
-export function withDecksOnHand(
+/** Everything the reader asked for that a variant does not change. */
+function fitsOtherwise(game: CardGame, options: PickOptions): boolean {
+  const { minutes, difficulty, category, tags = [], jokers = false, special = false } = options;
+
+  if (!jokers && game.equipment.jokers > 0) return false;
+
+  // Games needing their own pack are out of reach unless you say you have one.
+  if (!special && game.equipment.standard_decks === 0) return false;
+
+  if (minutes !== undefined) {
+    const longest = longestGame(game);
+    if (longest === null || longest > minutes) return false;
+  }
+
+  if (difficulty) {
+    const rank = DIFFICULTY_ORDER.indexOf(game.difficulty);
+    if (difficulty.upTo ? rank > difficulty.rank : rank !== difficulty.rank) return false;
+  }
+
+  if (category !== undefined && game.category !== category) return false;
+  return tags.every((tag) => (game.tags as string[]).includes(tag));
+}
+
+/**
+ * What fits, split into games that fit by their own rules and games that fit
+ * only through a variant.
+ *
+ * The two are kept apart because "the game this entry teaches" and "a variation
+ * of it" are different answers to the reader's question, and a game is only ever
+ * in one of them. The variant named is the first that fits, in the order the
+ * entry lists them, which is the one the site names too.
+ *
+ * Extracted from `main` so it can be tested: `main` reads `process.argv`.
+ */
+export function pick(
   games: readonly CardGame[],
-  decks: number,
-  players?: number,
-): CardGame[] {
-  return games.filter((game) => playableWith(game, players ?? game.players.min, decks));
+  options: PickOptions,
+): { base: CardGame[]; viaVariant: VariantPick[] } {
+  const base: CardGame[] = [];
+  const viaVariant: VariantPick[] = [];
+
+  for (const game of games) {
+    if (!fitsOtherwise(game, options)) continue;
+    if (fitsTable(game, options)) {
+      base.push(game);
+      continue;
+    }
+    const variant = game.variants.find((each) => fitsTable(asPlayed(game, each), options));
+    if (variant) viaVariant.push({ game, variant });
+  }
+
+  return { base, viaVariant };
 }
 
 /**
  * The deck requirement as the picker prints it, at the table size asked for
  * (or the game's minimum, if none was given).
  *
- * Extracted for the same reason `withDecksOnHand` was: reading
+ * Extracted for the same reason `pick` was: reading
  * `standard_decks` straight off the entry prints the requirement at the
  * SMALLEST table, which understates every other one -- 500 Rummy, BS,
  * Egyptian Ratscrew and President all want a second pack by eight players and
@@ -93,6 +145,22 @@ export function deckLabel(game: CardGame, players?: number): string {
   return game.equipment.decks_by_players
     ? `${game.equipment.special_deck}; ${count} at this table`
     : game.equipment.special_deck;
+}
+
+/**
+ * The same for a variant. One wanting a different number of packs is not played
+ * with the game's special pack -- six-handed 500 needs 63 cards, not 43 -- so
+ * only the count is said. Any other keeps the game's pack and its label.
+ */
+export function variantDeckLabel({ game, variant }: VariantPick, players?: number): string {
+  const played = asPlayed(game, variant);
+  if (played.equipment.standard_decks === game.equipment.standard_decks) {
+    return deckLabel(played, players);
+  }
+  return deckLabel(
+    { ...played, equipment: { ...played.equipment, special_deck: null } },
+    players,
+  );
 }
 
 function argValue(flag: string): string | undefined {
@@ -132,7 +200,6 @@ function main(): number {
   const players = argNumber("--players");
   const decks = argNumber("--decks");
   const minutes = argNumber("--minutes");
-  const hasJokers = process.argv.includes("--jokers");
   const category = argValue("--category");
   const tags = allTags();
 
@@ -150,60 +217,32 @@ function main(): number {
     return 1;
   }
 
+  const jokers = process.argv.includes("--jokers");
+  const special = process.argv.includes("--special");
+
+  const { base: games, viaVariant } = pick(loadGames(), {
+    players,
+    decks,
+    minutes,
+    difficulty: difficultyCap === -1 ? undefined : { rank: difficultyCap, upTo },
+    category,
+    tags,
+    jokers,
+    special,
+  });
+
   const reasons: string[] = [];
-  let games = loadGames();
-
-  if (players !== undefined) {
-    games = games.filter((g) => g.players.min <= players && players <= g.players.max);
-    reasons.push(`${players} players`);
-  }
-
-  if (decks !== undefined) {
-    games = withDecksOnHand(games, decks, players);
-    reasons.push(`${decks} deck${decks === 1 ? "" : "s"}`);
-  }
-
-  if (!hasJokers) {
-    games = games.filter((g) => g.equipment.jokers === 0);
-  } else {
-    reasons.push("jokers available");
-  }
-
-  // Games needing their own pack are out of reach unless you say you have one.
-  if (!process.argv.includes("--special")) {
-    games = games.filter((g) => g.equipment.standard_decks > 0);
-  } else {
-    reasons.push("specialty decks included");
-  }
-
-  if (minutes !== undefined) {
-    games = games.filter((g) => {
-      const longest = longestGame(g);
-      return longest !== null && longest <= minutes;
-    });
-    reasons.push(`under ${minutes} minutes`);
-  }
-
-  if (difficultyCap !== -1) {
-    games = games.filter((g) => {
-      const rank = DIFFICULTY_ORDER.indexOf(g.difficulty);
-      return upTo ? rank <= difficultyCap : rank === difficultyCap;
-    });
-    reasons.push(upTo ? `up to ${difficulty}` : `${difficulty} only`);
-  }
-
-  if (category !== undefined) {
-    games = games.filter((g) => g.category === category);
-    reasons.push(category);
-  }
-
-  for (const tag of tags) {
-    games = games.filter((g) => (g.tags as string[]).includes(tag));
-    reasons.push(tag);
-  }
+  if (players !== undefined) reasons.push(`${players} players`);
+  if (decks !== undefined) reasons.push(`${decks} deck${decks === 1 ? "" : "s"}`);
+  if (jokers) reasons.push("jokers available");
+  if (special) reasons.push("specialty decks included");
+  if (minutes !== undefined) reasons.push(`under ${minutes} minutes`);
+  if (difficultyCap !== -1) reasons.push(upTo ? `up to ${difficulty}` : `${difficulty} only`);
+  if (category !== undefined) reasons.push(category);
+  reasons.push(...tags);
 
   const filter = reasons.length > 0 ? reasons.join(", ") : "no filters";
-  if (games.length === 0) {
+  if (games.length === 0 && viaVariant.length === 0) {
     console.log(`Nothing matches (${filter}). Try loosening a constraint.`);
     return 0;
   }
@@ -223,20 +262,15 @@ function main(): number {
   }
 
   // Printed after, and labelled, because a variation of a game is a different
-  // answer from a game that seats the table outright. The deck filter is the
-  // same one the list above went through: a reader who said what they own is
-  // never offered a variant they cannot pack for.
-  if (players !== undefined) {
-    let extra = alsoPlayableWith(loadGames(), players);
-    if (decks !== undefined) {
-      extra = extra.filter(({ game }) => decksNeeded(game, players) <= decks);
-    }
-    if (extra.length > 0) {
-      const wide = Math.max(...extra.map((r) => r.game.name.length));
-      console.log(`\nAlso playable at ${players}, with a variant:`);
-      for (const { game, variant } of extra) {
-        console.log(`  ${game.name.padEnd(wide)}  ${variant} — ${deckLabel(game, players)}`);
-      }
+  // answer from a game that fits outright.
+  if (viaVariant.length > 0) {
+    const wide = Math.max(...viaVariant.map((row) => row.game.name.length));
+    const table = players === undefined ? "" : ` at ${players}`;
+    console.log(`${games.length > 0 ? "\n" : ""}Also playable${table}, with a variant:`);
+    for (const row of viaVariant) {
+      console.log(
+        `  ${row.game.name.padEnd(wide)}  ${row.variant.name} — ${variantDeckLabel(row, players)}`,
+      );
     }
   }
 

@@ -104,7 +104,13 @@
     },
     {
       "name": "Two packs, four-card rows",
-      "description": "Bicycle's Spit gives each player a whole pack. Lay the top four cards of yours face up in a row and hold the rest as your stock. To start, and again whenever neither player can move, each of you takes the top card of your stock and puts it in the middle. Play from your row one up or one down, with the ace high or low, using one hand and moving one card at a time, and replace each card from your stock as you go, never showing more than four. There is no slapping and no dealing of further rounds: the first to get rid of everything wins. A player whose stock runs out plays on from the row alone, and if both stocks are gone and neither can move, whoever has fewer cards left is the winner."
+      "decks": {
+        "standard_decks": 2
+      },
+      "description": "Bicycle's Spit gives each player a whole pack. Lay the top four cards of yours face up in a row and hold the rest as your stock. To start, and again whenever neither player can move, each of you takes the top card of your stock and puts it in the middle. Play from your row one up or one down, with the ace high or low, using one hand and moving one card at a time, and replace each card from your stock as you go, never showing more than four. There is no slapping and no dealing of further rounds: the first to get rid of everything wins. A player whose stock runs out plays on from the row alone, and if both stocks are gone and neither can move, whoever has fewer cards left is the winner.",
+      "sources": [
+        "Bicycle Cards"
+      ]
     }
   ],
   "difficulty": "easy",

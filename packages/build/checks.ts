@@ -150,14 +150,18 @@ export function checkPlayers(data: Entry): string[] {
 /**
  * A variant may serve a different table from the game it belongs to — Officers'
  * Skat is two-handed inside a three-to-four player entry, Six-handed 500 is six
- * inside a three-to-five. The picker offers those rows, so the range has to be a
- * real range, has to actually differ from the game's own (a restatement would
- * just double the game's rows), and where it seats MORE it has to say what that
- * costs in packs.
+ * inside a three-to-five — or want different packs at the same table. The site
+ * and the picker both offer those, so the range has to be a real range, has to
+ * actually differ from the game's own (a restatement claims a difference that is
+ * not there), and where it seats MORE it has to say what that costs in packs,
+ * even when the answer is the same number.
  *
- * That last rule is the one worth having. It is what keeps the picker from
+ * That last rule is the one worth having. It is what keeps the filter from
  * offering a game the reader cannot pack for, which is the one thing it must
  * never do — and it makes that checkable rather than a matter of care.
+ *
+ * Both values send people to a table, so both have to name the source that
+ * settled them.
  */
 export function checkVariantPlayers(data: Entry): string[] {
   const players = asRecord(data["players"]);
@@ -168,38 +172,55 @@ export function checkVariantPlayers(data: Entry): string[] {
   const gameMax = asNumber(players["max"]);
   if (gameMin === null || gameMax === null) return [];
 
-  const equipment = asRecord(data["equipment"]) ?? {};
-  const steps = asRecord(equipment["decks_by_players"]);
-  const covered = Object.keys(steps ?? {}).map(Number);
+  const consulted = Array.isArray(data["sources_consulted"]) ? data["sources_consulted"] : [];
 
   const problems: string[] = [];
   for (const raw of variants) {
     const variant = asRecord(raw);
     if (!variant) continue;
     const range = asRecord(variant["players"]);
-    if (!range) continue;
-
+    const decks = asRecord(variant["decks"]);
+    const sources = Array.isArray(variant["sources"]) ? variant["sources"] : [];
     const name = typeof variant["name"] === "string" ? variant["name"] : "a variant";
-    const min = asNumber(range["min"]);
-    const max = asNumber(range["max"]);
+
+    if ((range || decks) && sources.length === 0) {
+      problems.push(`variant "${name}": states players or decks but names no sources for them`);
+    }
+    for (const source of sources) {
+      if (!consulted.includes(source)) {
+        problems.push(`variant "${name}": source "${source}" is not in sources_consulted`);
+      }
+    }
+
+    const min: number | null = range ? asNumber(range["min"]) : gameMin;
+    const max: number | null = range ? asNumber(range["max"]) : gameMax;
     if (min === null || max === null) continue;
 
     if (min > max) {
       problems.push(`variant "${name}": players.min (${min}) is greater than players.max (${max})`);
       continue;
     }
-    if (min === gameMin && max === gameMax) {
+    if (range && min === gameMin && max === gameMax) {
       problems.push(`variant "${name}": player range ${min}-${max} does not differ from the game's`);
       continue;
     }
-    // decks_by_players is read as "the value for the largest key at or below the
-    // table size", so a key at 5 already answers for 8. What it must not be is a
-    // key inside the game's own range: that speaks to the main game and says
-    // nothing about the extension the variant is asking the picker to offer.
-    if (max > gameMax && !covered.some((key) => key > gameMax && key <= max)) {
+
+    // The base game's requirement was written for the base game's tables, so it
+    // cannot be read as an answer for a larger one.
+    if (max > gameMax && !decks) {
       problems.push(
-        `variant "${name}": seats up to ${max} but no decks_by_players entry covers past ${gameMax}`,
+        `variant "${name}": seats up to ${max}, past the game's ${gameMax}, but states no decks`,
       );
+    }
+
+    // A key below the variant's smallest table would override standard_decks
+    // everywhere, and one above its largest would never be read.
+    for (const key of Object.keys(asRecord(decks?.["decks_by_players"]) ?? {})) {
+      if (Number(key) < min || Number(key) > max) {
+        problems.push(
+          `variant "${name}": decks_by_players has ${key}, outside the ${min}-${max} it seats`,
+        );
+      }
     }
   }
   return problems;
@@ -687,6 +708,7 @@ export const NOT_PROSE = new Set([
   "duration_minutes",
   "tags[]",
   "sources_consulted[]",
+  "variants[].sources[]",
   "figure_refs[]",
   "checked.date",
   "checked.prose",

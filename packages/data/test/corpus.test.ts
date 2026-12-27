@@ -453,7 +453,7 @@ const EVERY_KIND = {
   goal_and_scoring: "three",
   background: "four",
   decks: "a",
-  variants: [{ name: "b", description: "c" }],
+  variants: [{ name: "b", description: "c", changes: "k" }],
   layout: { caption: "d" },
   figures: [{ caption: "e", rows: [{ label: "f", cards: [{ note: "g" }] }] }],
   deal: [{ note: "h" }],
@@ -463,7 +463,7 @@ const EVERY_KIND = {
 test("the order the walk reads fields in is pinned, because the fingerprint depends on it", () => {
   assert.equal(
     nestedProseFingerprint(EVERY_KIND),
-    "98064a85a5962e86",
+    "39d15e8c7f03000f",
     "the nested walk emits its fields in a different order or shape than it did; every stamp in " +
       "the corpus has just gone stale, and not because any entry was edited",
   );

@@ -49,6 +49,10 @@ the variant, and the difference cost two rows.
 
 ## The census
 
+**Every row marked blocked below can now be expressed**: a variant states its own
+decks, by [0031](../decisions/0031-a-variant-states-its-own-packs.md). The table
+is left as the read found it.
+
 Since the read, the two-handed forms of `five-hundred` and `sheepshead` have
 been written, `sheepshead`'s larger tables have a variant of their own, and
 `gin-rummy`'s four-handed game is recorded as wanting a second pack. Checking

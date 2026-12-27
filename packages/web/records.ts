@@ -10,8 +10,8 @@
  * with the code by construction.
  */
 
-import type { CardGame } from "naibi";
-import { categoryLabel, decksNeeded } from "naibi";
+import type { CardGame, Variant } from "naibi";
+import { asPlayed, categoryLabel, decksNeeded, variantText } from "naibi";
 
 import { PREP, PREP_OWN_PACK } from "./assets/facets.js";
 
@@ -47,7 +47,7 @@ export function searchRecords(games: CardGame[]): SearchRecord[] {
     setup: game.setup,
     play: game.play,
     goal_and_scoring: game.goal_and_scoring,
-    variants: game.variants.map((v) => `${v.name} ${v.description}`).join(" "),
+    variants: game.variants.map((v) => `${v.name} ${variantText(v)}`).join(" "),
   }));
 }
 
@@ -81,7 +81,43 @@ export type Facet = {
   p: number;
   max: number | null;
   diff: string;
+  /**
+   * The variants that seat a different table or want different packs, in the
+   * order the page lists them. Absent when the game has none, so most games pay
+   * nothing for it.
+   */
+  v?: VariantFacet[];
 };
+
+/** Who can sit at a table and what packs it takes, in the filter's own fields. */
+type TableFacet = Pick<Facet, "lo" | "hi" | "d" | "dn">;
+
+/**
+ * What one variant changes about its game's facet. Laid over the game's own, it
+ * is the facet of the game played that way.
+ */
+export type VariantFacet = TableFacet & {
+  /** The variant's name, as the page prints it. */
+  n: string;
+  /** Where on the game's page the variant is described. */
+  a: string;
+};
+
+/**
+ * The id a variant's paragraph carries, and the fragment a link to it uses.
+ *
+ * Led by the game's id because the print sheet holds every game on one page,
+ * where two games' "Two-handed" would otherwise collide.
+ */
+export function variantAnchor(game: CardGame, variant: Variant): string {
+  const slug = variant.name
+    .normalize("NFKD")
+    .replace(/\p{M}/gu, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+  return `${game.id}-${slug}`;
+}
 
 /**
  * The values each numeric chip row offers, taken from the corpus.
@@ -129,27 +165,44 @@ function preparation(game: CardGame): number {
   );
 }
 
+function tableFacet(game: CardGame): TableFacet {
+  const { min, max } = game.players;
+  return {
+    lo: min,
+    hi: max,
+    d: game.equipment.standard_decks,
+    dn: game.equipment.decks_by_players
+      ? Array.from({ length: max - min + 1 }, (_, i) => decksNeeded(game, min + i))
+      : null,
+  };
+}
+
+function variantFacets(game: CardGame): VariantFacet[] {
+  return game.variants
+    .filter((variant) => variant.players || variant.decks)
+    .map((variant) => ({
+      n: variant.name,
+      a: variantAnchor(game, variant),
+      ...tableFacet(asPlayed(game, variant)),
+    }));
+}
+
 export function facetsFor(games: CardGame[]): Facet[] {
   return games.map((game) => {
+    const variants = variantFacets(game);
     const range = /^(\d{1,3})-(\d{1,3})$/.exec(game.duration_minutes);
     return {
       s: [game.name, ...game.aliases, categoryLabel(game.category), ...game.tags]
         .join(" ")
         .toLowerCase(),
       c: game.category,
-      lo: game.players.min,
-      hi: game.players.max,
+      ...tableFacet(game),
       i: game.players.ideal,
-      d: game.equipment.standard_decks,
-      dn: game.equipment.decks_by_players
-        ? Array.from({ length: game.players.max - game.players.min + 1 }, (_, i) =>
-            decksNeeded(game, game.players.min + i),
-          )
-        : null,
       p: preparation(game),
       // Only a closed range promises an end; "60+" does not.
       max: range?.[2] ? Number(range[2]) : null,
       diff: game.difficulty,
+      ...(variants.length > 0 ? { v: variants } : {}),
     };
   });
 }

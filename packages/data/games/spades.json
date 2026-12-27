@@ -85,7 +85,18 @@
     },
     {
       "name": "Six-handed Spades",
-      "description": "Three partnerships of two, partners sitting opposite each other. Shuffle two packs together and take out two matching low cards, either both 2s of diamonds or both 2s of clubs, leaving 102 cards, 17 each. Bidding and scoring are as in the four-handed game.\n\nWith two of nearly every card, agree what happens when a pair meets in one trick. Pagat has the second beat the first. Wikipedia records tables that do the opposite and give it to the first, and also a cancellation form, without both 2s of hearts, in which the two cancel and neither can win."
+      "players": {
+        "min": 6,
+        "max": 6
+      },
+      "decks": {
+        "standard_decks": 2
+      },
+      "description": "Three partnerships of two, partners sitting opposite each other. Shuffle two packs together and take out two matching low cards, either both 2s of diamonds or both 2s of clubs, leaving 102 cards, 17 each. Bidding and scoring are as in the four-handed game.\n\nWith two of nearly every card, agree what happens when a pair meets in one trick. Pagat has the second beat the first. Wikipedia records tables that do the opposite and give it to the first, and also a cancellation form, without both 2s of hearts, in which the two cancel and neither can win.",
+      "sources": [
+        "Pagat",
+        "Wikipedia"
+      ]
     }
   ],
   "difficulty": "medium",

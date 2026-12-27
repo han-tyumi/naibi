@@ -202,7 +202,18 @@
     },
     {
       "name": "Other player counts",
-      "description": "Thirteen cards each and the remainder set aside unseen, exactly as at four players. Three may agree on seventeen each instead, which leaves one card over; one account gives that card to whoever leads, and the same account deals seventeen each at two players too. Five to eight can play with two packs shuffled together, taking thirteen each or as many as divide evenly. At two or three the large block of unknown cards means the counting that makes the four-handed game rewarding barely functions, and chops turn up far less predictably. The two-handed game in particular becomes a contest of who can force the other to break up a run first."
+      "players": {
+        "min": 5,
+        "max": 8
+      },
+      "decks": {
+        "standard_decks": 2
+      },
+      "description": "Thirteen cards each and the remainder set aside unseen, exactly as at four players. Three may agree on seventeen each instead, which leaves one card over; one account gives that card to whoever leads, and the same account deals seventeen each at two players too. Five to eight can play with two packs shuffled together, taking thirteen each or as many as divide evenly. At two or three the large block of unknown cards means the counting that makes the four-handed game rewarding barely functions, and chops turn up far less predictably. The two-handed game in particular becomes a contest of who can force the other to break up a run first.",
+      "sources": [
+        "Pagat",
+        "Cats at Cards"
+      ]
     }
   ],
   "difficulty": "medium",

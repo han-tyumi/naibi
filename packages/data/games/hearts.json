@@ -84,7 +84,18 @@
     },
     {
       "name": "Cancellation Hearts",
-      "description": "Hearts for a crowd, using two full packs shuffled together. Pagat gives it for six to ten players; Wikipedia says six to eleven, and its separate article sets out deals from five. The 104 cards do not divide evenly among some of those numbers. Pagat deals as far as the cards will go round and leaves the rest face down for the winner of the first trick. Wikipedia instead removes twos or adds a joker until the deal comes out even, leaving a single card that decides who leads first.\n\nWith two 2s of clubs in the pack, somebody has to be named to start: by pagat it is the player at the dealer's left, leading any card.\n\nIdentical cards cancel each other: if the same rank and suit appears twice in one trick, neither copy can win it, and the trick goes to the highest surviving card of the suit led. If every candidate cancels out, nobody wins the trick; its cards wait on the table for the next winner, penalties included, while the lead stays where it was. When it is the last trick that nobody wins, pagat gives it to the winner of the trick before and Wikipedia to the player who led it."
+      "players": {
+        "min": 6,
+        "max": 10
+      },
+      "decks": {
+        "standard_decks": 2
+      },
+      "description": "Hearts for a crowd, using two full packs shuffled together. Pagat gives it for six to ten players; Wikipedia says six to eleven, and its separate article sets out deals from five. The 104 cards do not divide evenly among some of those numbers. Pagat deals as far as the cards will go round and leaves the rest face down for the winner of the first trick. Wikipedia instead removes twos or adds a joker until the deal comes out even, leaving a single card that decides who leads first.\n\nWith two 2s of clubs in the pack, somebody has to be named to start: by pagat it is the player at the dealer's left, leading any card.\n\nIdentical cards cancel each other: if the same rank and suit appears twice in one trick, neither copy can win it, and the trick goes to the highest surviving card of the suit led. If every candidate cancels out, nobody wins the trick; its cards wait on the table for the next winner, penalties included, while the lead stays where it was. When it is the last trick that nobody wins, pagat gives it to the winner of the trick before and Wikipedia to the player who led it.",
+      "sources": [
+        "Pagat",
+        "Wikipedia"
+      ]
     },
     {
       "name": "Spot Hearts",

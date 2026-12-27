@@ -103,7 +103,18 @@
     },
     {
       "name": "Sueca Italiana",
-      "description": "Sueca with an auction, and not only for four. Pagat gives it to four or five players with the forty-card pack, ten or eight cards each, or to six with the eights and nines put back to make forty-eight, eight each; Wikipedia describes the five-handed game only. Tricks are played as usual.\n\nPlayers bid card points, the dealer first. By pagat the dealer may not pass but has to open, at 61 or more; each later bid is higher than the last, and a player who passes is out of the auction. The last bidder names trumps and calls a card, any card at all; its holder is the silent partner. Wikipedia has the bidder name the one card, whose suit becomes trumps. A bidder who calls a card from their own hand plays alone. The bidder opens, or has the partner open instead.\n\nPagat scores the bid itself: bidder and partner each add it if they make it; if not, they each lose it and every opponent gains it. Wikipedia allows a bid of zero, which is what the dealer plays at if nobody bids (needing 61); the bidder leads; only winners score, in game points: 1 for a bid of zero or of 61 to 70, 2 for 71 to 80, 3 for 81 to 90, 4 for 91 to 100, 5 for 101 to 119 and 6 for 120."
+      "players": {
+        "min": 5,
+        "max": 5
+      },
+      "decks": {
+        "standard_decks": 1
+      },
+      "description": "Sueca with an auction, and not only for four. Pagat gives it to four or five players with the forty-card pack, ten or eight cards each, or to six with the eights and nines put back to make forty-eight, eight each; Wikipedia describes the five-handed game only. Tricks are played as usual.\n\nPlayers bid card points, the dealer first. By pagat the dealer may not pass but has to open, at 61 or more; each later bid is higher than the last, and a player who passes is out of the auction. The last bidder names trumps and calls a card, any card at all; its holder is the silent partner. Wikipedia has the bidder name the one card, whose suit becomes trumps. A bidder who calls a card from their own hand plays alone. The bidder opens, or has the partner open instead.\n\nPagat scores the bid itself: bidder and partner each add it if they make it; if not, they each lose it and every opponent gains it. Wikipedia allows a bid of zero, which is what the dealer plays at if nobody bids (needing 61); the bidder leads; only winners score, in game points: 1 for a bid of zero or of 61 to 70, 2 for 71 to 80, 3 for 81 to 90, 4 for 91 to 100, 5 for 101 to 119 and 6 for 120.",
+      "sources": [
+        "Pagat",
+        "Wikipedia"
+      ]
     },
     {
       "name": "Bisca",

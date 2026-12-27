@@ -235,6 +235,7 @@ export function nestedProse(game: CardGame): { where: string; text: string }[] {
   game.variants?.forEach((variant, i) => {
     add(`variants[${i}].name`, variant.name);
     add(`variants[${i}].description`, variant.description);
+    add(`variants[${i}].changes`, variant.changes);
   });
   add("layout.caption", game.layout?.caption);
   game.figures?.forEach((figure, i) => {
@@ -318,6 +319,7 @@ export const NESTED_FIELD_NAMES: Readonly<Record<string, string>> = {
   decks: "the deck line",
   "variants[].name": "variant names",
   "variants[].description": "variant descriptions",
+  "variants[].changes": "what variants change",
   "layout.caption": "the layout caption",
   "figures[].caption": "figure captions",
   "figures[].rows[].label": "figure labels",
@@ -436,6 +438,37 @@ export function decksNeeded(game: CardGame, players: number): number {
 export function playableWith(game: CardGame, players: number, decksHeld: number): boolean {
   if (game.equipment.standard_decks === 0) return false;
   return decksNeeded(game, players) <= decksHeld;
+}
+
+/** One of a game's variants. */
+export type Variant = CardGame["variants"][number];
+
+/** What an entry says about a variant, as every output format prints it. */
+export function variantText(variant: Variant): string {
+  return variant.changes ? `${variant.description} ${variant.changes}` : variant.description;
+}
+
+/**
+ * The game as one of its variants plays it: the variant's players and decks laid
+ * over the base game's, and everything it leaves out inherited.
+ *
+ * Returned as a game so `decksNeeded` and `playableWith` answer for a variant
+ * without a second copy of either. A variant that states its decks replaces the
+ * base count and the base step map together, because a step map written for the
+ * base game says nothing about another pack.
+ *
+ * A variant has no ideal count of its own. The game's is moved to the nearest
+ * count the variant seats, so the range stays a valid one.
+ */
+export function asPlayed(game: CardGame, variant: Variant): CardGame {
+  const { min, max } = variant.players ?? game.players;
+  const ideal = Math.min(Math.max(game.players.ideal, min), max);
+  const played: CardGame = { ...game, players: { min, max, ideal } };
+  if (variant.decks) {
+    const { decks_by_players: _baseSteps, ...equipment } = game.equipment;
+    played.equipment = { ...equipment, ...variant.decks };
+  }
+  return played;
 }
 
 /** The at-a-glance rows shown above the rules in every output format. */

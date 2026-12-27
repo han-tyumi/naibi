@@ -120,7 +120,13 @@
     },
     {
       "name": "Double Golf",
-      "description": "Two shuffled decks, 104 cards, dealt into a wider tableau. No layout is standard across sources, so fix one before you deal: eight columns of eight uses 64 cards and leaves 40 in the stock, which keeps the ratio of tableau to stock close to the single-deck game. Everything else, including scoring one stroke per card stranded in the columns, is unchanged. Duplicated ranks give more branching options, but the larger layout means a single dead run can still leave a heavy score."
+      "decks": {
+        "standard_decks": 2
+      },
+      "description": "Two shuffled decks, 104 cards, dealt into a wider tableau. No layout is standard across sources, so fix one before you deal: eight columns of eight uses 64 cards and leaves 40 in the stock, which keeps the ratio of tableau to stock close to the single-deck game. Everything else, including scoring one stroke per card stranded in the columns, is unchanged. Duplicated ranks give more branching options, but the larger layout means a single dead run can still leave a heavy score.",
+      "sources": [
+        "PySolFC"
+      ]
     }
   ],
   "difficulty": "simple",

@@ -34,10 +34,21 @@ if (data && labels && what && whole && button) {
 
   /** @param {Map<number, {s: number, m: number}> | null} hits */
   const apply = (hits) => {
-    const { order } = plan(facets, state, hits);
+    const { order, variants } = plan(facets, state, hits);
     const showing = new Set(order);
     articles.forEach((article, i) => {
       article.hidden = !showing.has(i);
+
+      // A sheet printed for six players says why a game for three to five is on
+      // it, in the words the index used.
+      article.querySelector(".covers")?.remove();
+      const variant = variants.get(i);
+      if (variant) {
+        const line = document.createElement("p");
+        line.className = "covers";
+        line.textContent = variant.label;
+        article.querySelector("h1")?.after(line);
+      }
     });
 
     // The filters, said in words, so a printed sheet explains itself. The same

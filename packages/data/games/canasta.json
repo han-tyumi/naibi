@@ -173,7 +173,13 @@
     },
     {
       "name": "Samba",
-      "description": "Three decks and six jokers, 162 cards, usually four players in two partnerships, dealt 15 each. Alongside ordinary rank melds you may build sequences in a single suit running anywhere from the four up to the ace; a sequence of seven is a samba, counts as a canasta for going out, and scores 1,500. Sequences never accept wild cards, and ordinary melds are held to two wild cards rather than three. Stock draws take two cards, going out needs two canastas, and the game runs to 10,000 with the initial meld minimum climbing to 150 once a side passes 7,000."
+      "decks": {
+        "standard_decks": 3
+      },
+      "description": "Three decks and six jokers, 162 cards, usually four players in two partnerships, dealt 15 each. Alongside ordinary rank melds you may build sequences in a single suit running anywhere from the four up to the ace; a sequence of seven is a samba, counts as a canasta for going out, and scores 1,500. Sequences never accept wild cards, and ordinary melds are held to two wild cards rather than three. Stock draws take two cards, going out needs two canastas, and the game runs to 10,000 with the initial meld minimum climbing to 150 once a side passes 7,000.",
+      "sources": [
+        "Wikipedia"
+      ]
     },
     {
       "name": "Hand and Foot",
@@ -181,7 +187,17 @@
     },
     {
       "name": "Six-player Canasta",
-      "description": "Shuffle three packs with six jokers and deal 13 cards each. Play as three pairs, partners opposite, or as two teams of three seated alternately. A side needs two canastas to go out. Red threes score 400 for four, 1,000 for five and 1,200 for six. Three pairs play to 7,500. Two teams of three play to 10,000, and a team on 7,000 or more needs 150 points to open. Everything else follows the four-hand game."
+      "players": {
+        "min": 6,
+        "max": 6
+      },
+      "decks": {
+        "standard_decks": 3
+      },
+      "description": "Shuffle three packs with six jokers and deal 13 cards each. Play as three pairs, partners opposite, or as two teams of three seated alternately. A side needs two canastas to go out. Red threes score 400 for four, 1,000 for five and 1,200 for six. Three pairs play to 7,500. Two teams of three play to 10,000, and a team on 7,000 or more needs 150 points to open. Everything else follows the four-hand game.",
+      "sources": [
+        "Pagat"
+      ]
     },
     {
       "name": "Modern American Canasta",

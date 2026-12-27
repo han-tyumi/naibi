@@ -1,40 +1,47 @@
 /**
- * The picker's filter and its deck label, pulled out of main() so they can run
- * without touching process.argv.
+ * The picker's filter and its deck labels, run without touching process.argv.
  *
- * main() reads process.argv directly for everything else, which is exactly why
- * the deck filter went wrong for a release without anyone noticing: there was
- * nothing here to run it against. withDecksOnHand and deckLabel are the two
- * pieces of that logic that need a game and a table size rather than the
- * command line, so both are extracted and tested on their own.
+ * Asserted against the real corpus rather than fixtures, because the answers
+ * under test are ones a reader would get.
  */
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import type { CardGame } from "naibi";
 import { loadGames } from "naibi";
-import { alsoPlayableWith, deckLabel, withDecksOnHand } from "../pick.ts";
+import type { PickOptions, VariantPick } from "../pick.ts";
+import { deckLabel, pick, variantDeckLabel } from "../pick.ts";
 
 const games = loadGames();
-const has = (list: { id: string }[], id: string) => list.some((g) => g.id === id);
+
+/** Everything on the shelf, so only the table and the pack count decide. */
+const pickAnyPack = (options: PickOptions) =>
+  pick(games, { jokers: true, special: true, ...options });
+
+const has = (list: CardGame[], id: string) => list.some((game) => game.id === id);
+
+const variantOf = (rows: VariantPick[], id: string) => rows.find((row) => row.game.id === id);
+
+const variantName = (options: PickOptions, id: string) =>
+  variantOf(pickAnyPack(options).viaVariant, id)?.variant.name;
 
 test("one deck and eight players does not offer a game that wants two packs", () => {
-  // The picker filtered on standard_decks alone, which is the requirement at
-  // the SMALLEST table. At eight players mau-mau wants a second pack and was
-  // offered anyway.
-  assert.equal(has(withDecksOnHand(games, 1, 8), "mau-mau"), false);
+  // standard_decks alone is the requirement at the SMALLEST table. At eight
+  // players mau-mau wants a second pack.
+  assert.equal(has(pickAnyPack({ decks: 1, players: 8 }).base, "mau-mau"), false);
 });
 
 test("the same game is still offered at a table it fits", () => {
-  assert.equal(has(withDecksOnHand(games, 1, 3), "mau-mau"), true);
+  assert.equal(has(pickAnyPack({ decks: 1, players: 3 }).base, "mau-mau"), true);
 });
 
 test("with no player count, the smallest table is judged", () => {
   // Nothing else is knowable: the reader has not said how many they are.
-  assert.equal(has(withDecksOnHand(games, 1), "mau-mau"), true);
+  assert.equal(has(pickAnyPack({ decks: 1 }).base, "mau-mau"), true);
 });
 
 test("a purpose-built pack is never offered for a count of standard decks", () => {
-  assert.equal(has(withDecksOnHand(games, 8, 2), "koi-koi"), false);
+  assert.equal(has(pickAnyPack({ decks: 8, players: 2 }).base, "koi-koi"), false);
 });
 
 // --- the printed deck count ------------------------------------------------
@@ -68,20 +75,68 @@ test("a special deck with no scaling still prints just the pack name", () => {
   assert.equal(deckLabel(koiKoi, 2), koiKoi.equipment.special_deck);
 });
 
+// --- variants --------------------------------------------------------------
+
 test("a game seating N only through a variant is offered separately, not hidden", () => {
-  // players.max is a hard bound and the main filter is exact, so Officers' Skat
-  // and German Whist were invisible to anyone asking for a two-player game.
-  const two = alsoPlayableWith(games, 2);
-  assert.ok(has(two.map((r) => r.game), "skat"), "Officers' Skat is two-handed and was not offered");
+  const { base, viaVariant } = pickAnyPack({ players: 2 });
+  assert.equal(variantOf(viaVariant, "skat")?.variant.name, "Officers' Skat");
+  assert.equal(has(base, "skat"), false);
 
-  const officers = two.find((r) => r.game.id === "skat");
-  assert.equal(officers?.variant, "Officers' Skat", "the variant name is what makes the row actionable");
-
-  // Anything seating N outright belongs in the first group, never here.
-  for (const row of two) {
+  // Anything seating two outright belongs in the first group, never here.
+  for (const { game } of viaVariant) {
     assert.ok(
-      row.game.players.max < 2 || row.game.players.min > 2,
-      `${row.game.id} seats 2 outright and should not be in the variant group`,
+      game.players.max < 2 || game.players.min > 2,
+      `${game.id} seats 2 outright and should not be in the variant group`,
     );
   }
+});
+
+test("a game that fits by its own rules names no variant, even when one fits too", () => {
+  // Four is inside both Five Hundred's own three to five and Menagerie's four
+  // to eight inside Snap's two to six.
+  const { base, viaVariant } = pickAnyPack({ players: 4 });
+  for (const id of ["five-hundred", "snap"]) {
+    assert.equal(has(base, id), true, `${id} seats four by its own rules`);
+    assert.equal(variantOf(viaVariant, id), undefined, `${id} is listed twice`);
+  }
+});
+
+test("six players find Five Hundred through its six-handed form", () => {
+  assert.equal(variantName({ players: 6 }, "five-hundred"), "Six-handed");
+  assert.equal(variantName({ players: 6, decks: 2 }, "five-hundred"), "Six-handed");
+});
+
+test("one deck finds no form that needs two", () => {
+  assert.equal(variantName({ players: 6, decks: 1 }, "five-hundred"), undefined);
+  for (const players of [undefined, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) {
+    for (const { game, variant } of pickAnyPack({ players, decks: 1 }).viaVariant) {
+      assert.match(
+        variantDeckLabel({ game, variant }, players),
+        /^1 deck$|pack/,
+        `${game.id}: "${variant.name}" was offered to somebody holding one deck`,
+      );
+    }
+  }
+});
+
+test("a variant that only changes the packs is found by packs alone", () => {
+  assert.equal(has(pickAnyPack({ decks: 1 }).base, "spider"), false, "Spider wants two packs");
+  assert.equal(variantName({ decks: 1 }, "spider"), "Spiderette");
+});
+
+test("what a variant does not change still rules it out", () => {
+  // Five Hundred needs a joker however many are playing.
+  const { viaVariant } = pick(games, { players: 6, special: true });
+  assert.equal(variantOf(viaVariant, "five-hundred"), undefined);
+});
+
+test("a variant's own pack count is printed, not the base game's special pack", () => {
+  const sixHanded = variantOf(pickAnyPack({ players: 6 }).viaVariant, "five-hundred");
+  assert.ok(sixHanded);
+  assert.equal(variantDeckLabel(sixHanded, 6), "2 decks");
+
+  // The same pack at a different table is still the game's pack.
+  const italiana = variantOf(pickAnyPack({ players: 5 }).viaVariant, "sueca");
+  assert.ok(italiana);
+  assert.equal(variantDeckLabel(italiana, 5), italiana.game.equipment.special_deck);
 });

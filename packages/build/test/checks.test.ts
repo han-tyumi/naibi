@@ -160,85 +160,95 @@ test("player counts have to be internally consistent", () => {
   assert.deepEqual(checkPlayers({}), []);
 });
 
-test("a variant's player range has to be a range, and has to differ", () => {
-  const base = { players: { min: 3, max: 5, ideal: 4 }, equipment: { standard_decks: 1 } };
+/** An entry seating three to five from one pack, with the one variant given. */
+const withVariant = (variant: Record<string, unknown>, decks: Record<string, unknown> = {}) => ({
+  players: { min: 3, max: 5, ideal: 4 },
+  equipment: { standard_decks: 1, ...decks },
+  sources_consulted: ["Pagat", "Wikipedia"],
+  variants: [{ name: "Other", description: "x", ...variant }],
+});
 
+const ONE_PACK = { standard_decks: 1 };
+const TWO_PACKS = { standard_decks: 2 };
+const SOURCES = ["Pagat"];
+
+test("a variant's player range has to be a range, and has to differ", () => {
   complains(
-    checkVariantPlayers({
-      ...base,
-      variants: [{ name: "Six-handed", description: "x", players: { min: 6, max: 4 } }],
-    }),
+    checkVariantPlayers(
+      withVariant({ players: { min: 6, max: 4 }, decks: TWO_PACKS, sources: SOURCES }),
+    ),
     "greater than",
   );
 
-  // Restating the game's own range is noise, and would double its picker rows.
+  // Restating the game's own range claims a difference that is not there.
   complains(
-    checkVariantPlayers({
-      ...base,
-      variants: [{ name: "Same", description: "x", players: { min: 3, max: 5 } }],
-    }),
+    checkVariantPlayers(withVariant({ players: { min: 3, max: 5 }, sources: SOURCES })),
     "does not differ",
   );
 
   assert.deepEqual(
-    checkVariantPlayers({
-      players: { min: 3, max: 5, ideal: 4 },
-      equipment: { standard_decks: 1, decks_by_players: { "6": 2 } },
-      variants: [{ name: "Six-handed", description: "x", players: { min: 6, max: 6 } }],
-    }),
+    checkVariantPlayers(
+      withVariant({ players: { min: 6, max: 6 }, decks: TWO_PACKS, sources: SOURCES }),
+    ),
     [],
   );
-
-  assert.deepEqual(
-    checkVariantPlayers({ ...base, variants: [{ name: "n", description: "x" }] }),
-    [],
-  );
+  assert.deepEqual(checkVariantPlayers(withVariant({})), []);
   assert.deepEqual(checkVariantPlayers({}), []);
 });
 
 test("a variant seating more players must say what it costs in decks", () => {
-  // The picker will offer this row. Recommending a game the reader cannot play
-  // is the one thing it must never do, so the rule makes that checkable.
+  // The filters will offer this table. Recommending a game the reader cannot
+  // pack for is the one thing they must never do, so the rule makes it checkable.
+  const six = { players: { min: 6, max: 6 }, sources: SOURCES };
+  complains(checkVariantPlayers(withVariant(six)), "states no decks");
+
+  // The base game's own steps are about the base game's tables, so they are not
+  // an answer even when they reach that far.
   complains(
-    checkVariantPlayers({
-      players: { min: 3, max: 5, ideal: 4 },
-      equipment: { standard_decks: 1 },
-      variants: [{ name: "Six-handed", description: "x", players: { min: 6, max: 6 } }],
-    }),
-    "decks_by_players",
+    checkVariantPlayers(withVariant(six, { decks_by_players: { "6": 2 } })),
+    "states no decks",
   );
 
-  // Seating fewer needs no deck cover: a smaller table cannot want more packs.
+  // One pack is an answer. It only has to be said.
+  assert.deepEqual(checkVariantPlayers(withVariant({ ...six, decks: ONE_PACK })), []);
+
+  // Seating fewer needs no deck cover: the base requirement already allows it.
   assert.deepEqual(
-    checkVariantPlayers({
-      players: { min: 4, max: 4, ideal: 4 },
-      equipment: { standard_decks: 1 },
-      variants: [{ name: "Short-handed", description: "x", players: { min: 2, max: 3 } }],
-    }),
+    checkVariantPlayers(withVariant({ players: { min: 2, max: 2 }, sources: SOURCES })),
     [],
   );
+});
 
-  // decks_by_players means "from this count upward", so an entry at 5 already
-  // answers for 8. Demanding a key on the exact number would make the rule ask
-  // for something the field does not mean -- tien-len says five to eight play
-  // with two packs, and {"5": 2} is the whole of that.
-  assert.deepEqual(
-    checkVariantPlayers({
-      players: { min: 2, max: 4, ideal: 4 },
-      equipment: { standard_decks: 1, decks_by_players: { "5": 2 } },
-      variants: [{ name: "Other player counts", description: "x", players: { min: 5, max: 8 } }],
-    }),
-    [],
-  );
+test("a variant's deck steps have to be tables it seats", () => {
+  const stepped = (step: string, players?: { min: number; max: number }) =>
+    checkVariantPlayers(
+      withVariant({
+        ...(players ? { players } : {}),
+        decks: { standard_decks: 1, decks_by_players: { [step]: 2 } },
+        sources: SOURCES,
+      }),
+    );
 
-  // But a key at or below the game's own max says nothing about the extension.
+  complains(stepped("9", { min: 6, max: 8 }), "outside the 6-8 it seats");
+  complains(stepped("5", { min: 6, max: 8 }), "outside the 6-8 it seats");
+  assert.deepEqual(stepped("7", { min: 6, max: 8 }), []);
+
+  // With no range of its own, it seats whoever the game does.
+  complains(stepped("6"), "outside the 3-5 it seats");
+  assert.deepEqual(stepped("5"), []);
+});
+
+test("a variant's players and decks have to name a source the entry consulted", () => {
+  const two = { players: { min: 2, max: 2 } };
+  complains(checkVariantPlayers(withVariant(two)), "names no sources");
+  complains(checkVariantPlayers(withVariant({ decks: TWO_PACKS })), "names no sources");
   complains(
-    checkVariantPlayers({
-      players: { min: 2, max: 4, ideal: 4 },
-      equipment: { standard_decks: 1, decks_by_players: { "3": 1 } },
-      variants: [{ name: "Bigger", description: "x", players: { min: 5, max: 8 } }],
-    }),
-    "decks_by_players",
+    checkVariantPlayers(withVariant({ ...two, sources: ["Pagat", "Hearsay"] })),
+    '"Hearsay" is not in sources_consulted',
+  );
+  assert.deepEqual(
+    checkVariantPlayers(withVariant({ decks: TWO_PACKS, sources: ["Pagat", "Wikipedia"] })),
+    [],
   );
 });
 

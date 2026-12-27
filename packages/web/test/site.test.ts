@@ -37,6 +37,9 @@ const text = (name: string): string => {
 
 const pages = [...site.keys()].filter((name) => name.endsWith(".html"));
 
+const idsOn = (page: string): string[] =>
+  [...text(page).matchAll(/\sid="([^"]+)"/g)].flatMap((found) => found[1] ?? []);
+
 /**
  * The precache list the service worker ships with, both tiers of it.
  *
@@ -49,6 +52,29 @@ const listOf = (name: string): string[] =>
 const shell: string[] = listOf("SHELL");
 const gamePages: string[] = listOf("PAGES");
 const precache: string[] = [...shell, ...gamePages];
+
+// --- variant links ---------------------------------------------------------
+
+test("every variant the filter can name is there to be linked to", () => {
+  let linked = 0;
+  facetsFor(games).forEach((facet, index) => {
+    const page = `games/${games[index]?.id}.html`;
+    const ids = new Set(idsOn(page));
+    for (const variant of facet.v ?? []) {
+      assert.ok(ids.has(variant.a), `${page} has nothing at #${variant.a}`);
+      linked++;
+    }
+  });
+  assert.ok(linked > 0, "no entry has a variant the filter can name");
+});
+
+test("no page uses an id twice, so a fragment lands where it says", () => {
+  for (const page of pages) {
+    const ids = idsOn(page);
+    const repeated = ids.filter((id, index) => ids.indexOf(id) !== index);
+    assert.deepEqual(repeated, [], `${page} repeats an id`);
+  }
+});
 
 // --- shape ----------------------------------------------------------------
 

@@ -70,15 +70,25 @@
     },
     {
       "name": "Two packs",
-      "description": "Shuffle two 52-card packs together and lay all 104 out in eight rows of thirteen for a much longer and more punishing game. A pair now has to be identical, the same rank and the same suit, so the ten of clubs waits for the other ten of clubs and nothing else will do. The kindest form uses packs with different backs, shuffled separately and dealt into alternating positions like a chequerboard: because a card's partner is always in the other pack, a red-backed card can only ever be matched with a blue-backed one. That halves the number of candidates you have to hold in your head and makes an otherwise unmanageable layout playable."
+      "decks": {
+        "standard_decks": 2
+      },
+      "description": "Shuffle two 52-card packs together and lay all 104 out in eight rows of thirteen for a much longer and more punishing game. A pair now has to be identical, the same rank and the same suit, so the ten of clubs waits for the other ten of clubs and nothing else will do. The kindest form uses packs with different backs, shuffled separately and dealt into alternating positions like a chequerboard: because a card's partner is always in the other pack, a red-backed card can only ever be matched with a blue-backed one. That halves the number of candidates you have to hold in your head and makes an otherwise unmanageable layout playable.",
+      "sources": [
+        "Wikipedia"
+      ]
     },
     {
       "name": "Solitaire Concentration",
-      "description": "Lay out the grid and play alone against your own record. Turn two cards at a time under the usual rules and keep count of how many turns you needed to clear the whole layout, or of how many turns failed to produce a pair. Fewer is better, and the running total is a surprisingly precise measure of how much attention you were actually paying.",
       "players": {
         "min": 1,
         "max": 1
-      }
+      },
+      "description": "Lay out the grid and play alone against your own record. Turn two cards at a time under the usual rules and keep count of how many turns you needed to clear the whole layout, or of how many turns failed to produce a pair. Fewer is better, and the running total is a surprisingly precise measure of how much attention you were actually paying.",
+      "sources": [
+        "Pagat",
+        "Wikipedia"
+      ]
     },
     {
       "name": "One flip",

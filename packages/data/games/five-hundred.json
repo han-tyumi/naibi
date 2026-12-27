@@ -207,7 +207,19 @@
     },
     {
       "name": "Six-handed",
-      "description": "Two partnerships of three, sitting alternately, playing by the four-handed rules. It wants a purpose-made 63-card pack with 11s and 12s in every suit and 13s in the red suits, ranking between the 10 and the jack — these are sold as six-handed 500 decks, and one account reports Australian players using the same pack for the four-handed game with the extras taken out. Lacking that pack, you can build its 63 cards from an ordinary one with the joker, borrowing both black and red 2s and 3s and the two red 4s from another. Agree in advance that when the same card lands twice in a trick, the earlier of the two takes it. Under a misère both of the contractor's partners lay their hands down. Six can also be played as three pairs rather than two threes."
+      "players": {
+        "min": 6,
+        "max": 6
+      },
+      "decks": {
+        "standard_decks": 2
+      },
+      "description": "Two partnerships of three, sitting alternately, playing by the four-handed rules. It wants a purpose-made 63-card pack with 11s and 12s in every suit and 13s in the red suits, ranking between the 10 and the jack — these are sold as six-handed 500 decks, and one account reports Australian players using the same pack for the four-handed game with the extras taken out. Lacking that pack, you can build its 63 cards from an ordinary one with the joker, borrowing both black and red 2s and 3s and the two red 4s from another. Agree in advance that when the same card lands twice in a trick, the earlier of the two takes it. Under a misère both of the contractor's partners lay their hands down. Six can also be played as three pairs rather than two threes.",
+      "changes": "Hands and kitty stay the size they are at four: ten cards apiece and three in the middle use up all 63. A trick now runs to six cards, and in the two-team form the contractor has two partners to help make the bid and three opponents out to break it.",
+      "sources": [
+        "Pagat",
+        "Wikipedia"
+      ]
     },
     {
       "name": "The joker in no trumps",
@@ -223,7 +235,11 @@
         "min": 2,
         "max": 2
       },
-      "description": "Use the 43-card pack. Each player gets ten cards in hand and, on the table, five piles of two: one card face up on top of one face down. Three cards go to the kitty, which the contractor exchanges with the hand only, never with the table piles. Bidding and scoring are as with four, but there is no open misère. Pagat allows a plain misère with no need for a seven bid first; Wikipedia says misère is generally not allowed.\n\nEach trick has four cards, one from each hand and one face-up card from each player's piles, following suit where possible. On the first trick the contractor leads from hand, the opponent answers from hand, then the contractor and the opponent each play a table card. After that, a winning card from the table means its owner leads the next trick from the table: both play table cards, then both play from hand, leader first each time. A winning card from a hand means its owner leads from hand: both play from hand, then both from the table. When a trick is over, turn up any card that has been uncovered."
+      "description": "Use the 43-card pack. Each player gets ten cards in hand and, on the table, five piles of two: one card face up on top of one face down. Three cards go to the kitty, which the contractor exchanges with the hand only, never with the table piles. Bidding and scoring are as with four, but there is no open misère. Pagat allows a plain misère with no need for a seven bid first; Wikipedia says misère is generally not allowed.\n\nEach trick has four cards, one from each hand and one face-up card from each player's piles, following suit where possible. On the first trick the contractor leads from hand, the opponent answers from hand, then the contractor and the opponent each play a table card. After that, a winning card from the table means its owner leads the next trick from the table: both play table cards, then both play from hand, leader first each time. A winning card from a hand means its owner leads from hand: both play from hand, then both from the table. When a trick is over, turn up any card that has been uncovered.",
+      "sources": [
+        "Pagat",
+        "Wikipedia"
+      ]
     }
   ],
   "difficulty": "complex",
@@ -254,12 +270,13 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-12-26",
-      "prose": "8904f5d6d15e4f10",
+      "date": "2026-12-27",
+      "prose": "e73da757b447e3c3",
       "fields": [
         "decks",
         "variants[].name",
         "variants[].description",
+        "variants[].changes",
         "layout.caption",
         "figures[].caption",
         "figures[].rows[].label",
