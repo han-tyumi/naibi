@@ -246,7 +246,13 @@
     },
     {
       "name": "Double TriPeaks",
-      "description": "Two decks and two full peak layouts side by side, 56 tableau cards in all, with the 48 cards left over feeding one shared waste and one shared stock: turn one up to start the waste and 47 remain to draw, so you get 47 draws rather than 23. The matching rule, the wrap and the face-down pattern are untouched, and all six peaks must come down to win. Roughly twice the board with roughly twice the draws, so it plays longer than the single game without being much harder per card. Sold under names including Six Peaks and Two Deck TriPeaks."
+      "decks": {
+        "standard_decks": 2
+      },
+      "description": "Two decks and two full peak layouts side by side, 56 tableau cards in all, with the 48 cards left over feeding one shared waste and one shared stock: turn one up to start the waste and 47 remain to draw, so you get 47 draws rather than 23. The matching rule, the wrap and the face-down pattern are untouched, and all six peaks must come down to win. Roughly twice the board with roughly twice the draws, so it plays longer than the single game without being much harder per card. Sold under names including Six Peaks and Two Deck TriPeaks.",
+      "sources": [
+        "Classic Klondike Solitaire"
+      ]
     },
     {
       "name": "Golf",
@@ -274,7 +280,8 @@
     "Solitaire Bliss",
     "Solitaire Network",
     "SuitedGames",
-    "Tcl Wiki"
+    "Tcl Wiki",
+    "Classic Klondike Solitaire"
   ],
   "checked": {
     "date": "2026-12-26",

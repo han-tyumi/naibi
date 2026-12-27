@@ -63,6 +63,19 @@ export const PREP = { jokers: 1, strip: 2 };
 export const PREP_OWN_PACK = 4;
 
 /**
+ * What one variant changes about its game's facet: who it seats and what packs
+ * it takes. Everything else a filter reads is the game's own.
+ *
+ * @typedef {object} VariantFacet
+ * @property {string} n the variant's name
+ * @property {string} a the id of its paragraph on the game's page
+ * @property {number} lo fewest players
+ * @property {number} hi most players
+ * @property {number} d standard decks needed
+ * @property {number[] | null} dn decks needed at each seat from `lo` upward
+ */
+
+/**
  * @typedef {object} Facet
  * @property {string} s name, aliases, category and tags, for the offline fallback
  * @property {string} c category id
@@ -74,6 +87,7 @@ export const PREP_OWN_PACK = 4;
  * @property {number[] | null} dn decks needed at each seat from `lo` upward
  * @property {number | null} max longest run in minutes, null if open-ended
  * @property {string} diff difficulty
+ * @property {VariantFacet[]} [v] variants that seat or pack differently
  */
 
 /**
@@ -108,6 +122,9 @@ export function playerRange(criteria) {
 }
 
 /**
+ * Does the game fit by its own rules? Its variants are not consulted here; see
+ * `fittingVariant`.
+ *
  * @param {Facet} facet
  * @param {{category?: string, players?: string, from?: string, decks?: string,
  *   minutes?: string, difficulty?: string, prep?: string}} criteria
@@ -209,6 +226,25 @@ export function matches(facet, criteria) {
   }
 
   return true;
+}
+
+/**
+ * The first variant that fits what the reader asked for, or null.
+ *
+ * Each is judged as the game played that way: its players and decks over the
+ * game's own, through the same `matches` the game went through. Family, time,
+ * difficulty and preparation are therefore the game's, because an entry records
+ * them for the game and not for each variant.
+ *
+ * First rather than best, because the page lists variants in the order their
+ * author chose and a card has room to name one.
+ *
+ * @param {Facet} facet
+ * @param {Parameters<typeof matches>[1]} criteria
+ * @returns {VariantFacet | null}
+ */
+export function fittingVariant(facet, criteria) {
+  return facet.v?.find((variant) => matches({ ...facet, ...variant }, criteria)) ?? null;
 }
 
 /**
@@ -464,7 +500,9 @@ export function countLabel(shown, total) {
  * What the list should show, in what order, for a given filter state.
  *
  * This is the whole of the index page's behaviour that is not the DOM: which
- * games survive the chips, which survive the query, and how they rank. It lives
+ * games survive the chips, which survive the query, and how they rank. A game
+ * survives the chips by its own rules or, failing that, by one of its variants,
+ * and `variants` names the variant for exactly the games that needed one. It lives
  * here rather than in app.js so it can be tested — app.js talks to the browser
  * and nothing else, and was for a long time the only file in the project with
  * neither tests nor type checking.
@@ -477,8 +515,13 @@ export function countLabel(shown, total) {
  * arriving in the same function with no precedence is how one of them silently
  * stops working:
  *
- *     with a query:  score ↓ · covers ↓ · ideal ↓ · source order
- *     without one:            covers ↓ · ideal ↓ · source order
+ *     with a query:  score ↓ · base ↓ · covers ↓ · ideal ↓ · source order
+ *     without one:            base ↓ · covers ↓ · ideal ↓ · source order
+ *
+ * `base` puts a game that fits by its own rules above one that fits only
+ * through a variant. The second is a real answer and a different one: the reader
+ * has to learn the game and then the variation. It gets no credit for coverage
+ * or `ideal`, which are both facts about the game's own table.
  *
  * The sort is stable, so source order is what holds inside every group rather
  * than something arbitrary.
@@ -486,34 +529,53 @@ export function countLabel(shown, total) {
  * @param {Facet[]} facets
  * @param {Record<string, string>} state
  * @param {Map<number, {s: number, m: number}> | null} hits ranked search results
- * @returns {{order: number[], count: string, marks: Map<number, string>}}
+ * @returns {{order: number[], count: string, marks: Map<number, string>,
+ *   variants: Map<number, {name: string, anchor: string, label: string}>}}
  */
 export function plan(facets, state, hits) {
   const range = playerRange(state);
-  /** @type {[number, number, number, number][]} index, score, covers, ideal */
+  /** @type {{i: number, score: number, base: number, covers: number, ideal: number}[]} */
   const ranked = [];
+  /** @type {Map<number, {name: string, anchor: string, label: string}>} */
+  const variants = new Map();
 
   facets.forEach((facet, i) => {
-    if (!matches(facet, state)) return;
+    const base = matches(facet, state);
+    const variant = base ? null : fittingVariant(facet, state);
+    if (!base && !variant) return;
     let score = 0;
     if (state.q) {
       const hit = hits ? hits.get(i) : nameMatch(facet, state.q) ? { s: 1, m: 0 } : null;
       if (!hit) return;
       score = hit.s;
     }
-    ranked.push([
+    if (variant) {
+      variants.set(i, {
+        name: variant.n,
+        anchor: variant.a,
+        label: `with a variant: ${variant.n}`,
+      });
+    }
+    ranked.push({
       i,
       score,
-      range && facet.lo <= range.lo && facet.hi >= range.hi ? 1 : 0,
-      range && facet.i >= range.lo && facet.i <= range.hi ? 1 : 0,
-    ]);
+      base: base ? 1 : 0,
+      covers: base && range && facet.lo <= range.lo && facet.hi >= range.hi ? 1 : 0,
+      ideal: base && range && facet.i >= range.lo && facet.i <= range.hi ? 1 : 0,
+    });
   });
 
   // The score only ranks when the index answered; the fallback has no scores
   // worth sorting on. Coverage and ideal still do, which is why they are not
   // inside that condition — they are facts about the game, not about the query.
   const scored = Boolean(state.q && hits);
-  ranked.sort((a, b) => (scored ? b[1] - a[1] : 0) || b[2] - a[2] || b[3] - a[3]);
+  ranked.sort(
+    (a, b) =>
+      (scored ? b.score - a.score : 0) ||
+      b.base - a.base ||
+      b.covers - a.covers ||
+      b.ideal - a.ideal,
+  );
 
   // Said on the card, not just sorted for, because "these sort first" is
   // invisible. Only when the range is wider than one: at a single count,
@@ -523,14 +585,15 @@ export function plan(facets, state, hits) {
   /** @type {Map<number, string>} */
   const marks = new Map();
   if (range && range.hi > range.lo) {
-    for (const [i, , covers] of ranked) {
+    for (const { i, covers } of ranked) {
       if (covers) marks.set(i, `plays with any of ${range.lo}-${range.hi}`);
     }
   }
 
   return {
-    order: ranked.map(([i]) => i),
+    order: ranked.map(({ i }) => i),
     count: countLabel(ranked.length, facets.length),
     marks,
+    variants,
   };
 }

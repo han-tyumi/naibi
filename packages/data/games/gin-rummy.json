@@ -180,7 +180,20 @@
     },
     {
       "name": "Three- and four-handed gin",
-      "description": "With three, whoever deals gives cards only to the other two, who play the hand between them. The loser of that hand deals the next, so the winner stays in and meets the previous dealer. For four, play as two partnerships: each player faces one opponent in a separate two-handed game, swapping opponents from hand to hand while partners stay the same. Two games running at once need two packs. When both partners win their hands the side scores the two results added together; when each side wins one, the side with the bigger result scores the difference. The partnership target is 125 rather than 100."
+      "players": {
+        "min": 3,
+        "max": 4
+      },
+      "decks": {
+        "standard_decks": 1,
+        "decks_by_players": {
+          "4": 2
+        }
+      },
+      "description": "With three, whoever deals gives cards only to the other two, who play the hand between them. The loser of that hand deals the next, so the winner stays in and meets the previous dealer. For four, play as two partnerships: each player faces one opponent in a separate two-handed game, swapping opponents from hand to hand while partners stay the same. Two games running at once need two packs. When both partners win their hands the side scores the two results added together; when each side wins one, the side with the bigger result scores the difference. The partnership target is 125 rather than 100.",
+      "sources": [
+        "Pagat"
+      ]
     }
   ],
   "difficulty": "easy",

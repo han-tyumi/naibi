@@ -68,15 +68,30 @@
     },
     {
       "name": "Knock-Out Whist",
-      "description": "A short elimination game for two to seven players and a staple of British family card play. The first hand is seven cards each, with the top card of the undealt remainder turned to set trump. Tricks are played as in ordinary whist, but nothing is scored: any player who wins no tricks at all is knocked out. After the opening hand no card is turned: whoever won most tricks last time looks at their cards and then chooses the trump suit, cutting to break a tie. That privilege is the only thing winning earns: the deal still rotates to the left, and the lead still belongs to the player on the new dealer's left. Hands shrink by one card every round, seven down to one, and the last player standing wins — or the game ends early if somebody takes every trick in a round, which knocks out everyone else at once. A common kindness is the dog's life: the first player to take no tricks is dealt a single card for the following hand and may hold it back until whichever trick they choose. Win with it and they re-enter properly; fail and they are out."
+      "players": {
+        "min": 2,
+        "max": 7
+      },
+      "decks": {
+        "standard_decks": 1
+      },
+      "description": "A short elimination game for two to seven players and a staple of British family card play. The first hand is seven cards each, with the top card of the undealt remainder turned to set trump. Tricks are played as in ordinary whist, but nothing is scored: any player who wins no tricks at all is knocked out. After the opening hand no card is turned: whoever won most tricks last time looks at their cards and then chooses the trump suit, cutting to break a tie. That privilege is the only thing winning earns: the deal still rotates to the left, and the lead still belongs to the player on the new dealer's left. Hands shrink by one card every round, seven down to one, and the last player standing wins — or the game ends early if somebody takes every trick in a round, which knocks out everyone else at once. A common kindness is the dog's life: the first player to take no tricks is dealt a single card for the following hand and may hold it back until whichever trick they choose. Win with it and they re-enter properly; fail and they are out.",
+      "sources": [
+        "Pagat",
+        "Wikipedia"
+      ]
     },
     {
       "name": "German Whist",
-      "description": "The two-player version, and the best-known one. Deal 13 cards each and put the remaining 26 face down as a stock with the top card turned up; its suit is trump for the entire hand. Nothing scores in the opening thirteen tricks, which are a contest for the stock. Winning one earns the face-up card; the other player draws the hidden one beneath it, and the following card is then exposed. When the stock is exhausted both players hold 13 known-quality cards and play them out, the winner of the thirteenth trick leading to the fourteenth. Only these last thirteen tricks count, and whoever takes the majority of them wins the hand; some score it instead, a point for each trick above six, and some count all 26. The first half is a card-drafting duel, the second half is pure technique.",
       "players": {
         "min": 2,
         "max": 2
-      }
+      },
+      "description": "The two-player version, and the best-known one. Deal 13 cards each and put the remaining 26 face down as a stock with the top card turned up; its suit is trump for the entire hand. Nothing scores in the opening thirteen tricks, which are a contest for the stock. Winning one earns the face-up card; the other player draws the hidden one beneath it, and the following card is then exposed. When the stock is exhausted both players hold 13 known-quality cards and play them out, the winner of the thirteenth trick leading to the fourteenth. Only these last thirteen tricks count, and whoever takes the majority of them wins the hand; some score it instead, a point for each trick above six, and some count all 26. The first half is a card-drafting duel, the second half is pure technique.",
+      "sources": [
+        "Pagat",
+        "Wikipedia"
+      ]
     },
     {
       "name": "Solo Whist",

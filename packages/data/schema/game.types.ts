@@ -555,6 +555,32 @@ export interface CardGame {
         min: number;
         max: number;
       };
+      /**
+       * The packs this variant needs, when that differs from the base game or when the variant seats more players than the base game does. It replaces the base game's standard_decks and decks_by_players together, so a variant that states this inherits neither. Omit it when the base requirement applies unchanged.
+       */
+      decks?: {
+        /**
+         * How many ordinary 52-card decks you must own to play this variant at its smallest table. Same meaning as equipment.standard_decks.
+         */
+        standard_decks: number;
+        /**
+         * How many decks this variant needs from a given player count upward. Same reading as equipment.decks_by_players: the value for the largest key at or below the table size, falling back to standard_decks. Every key must be a count this variant seats.
+         */
+        decks_by_players?: {
+          [k: string]: number;
+        };
+      };
+      /**
+       * What changes from the base game, in the project's own words, for a variant whose description does not already say so. Anything not mentioned is played as in the base game.
+       */
+      changes?: string;
+      /**
+       * Which of sources_consulted settled this variant's players and decks, by name. Required when either is stated.
+       *
+       * @minItems 1
+       * @maxItems 12
+       */
+      sources?: [string, ...string[]];
     },
     {
       name: string;
@@ -566,6 +592,32 @@ export interface CardGame {
         min: number;
         max: number;
       };
+      /**
+       * The packs this variant needs, when that differs from the base game or when the variant seats more players than the base game does. It replaces the base game's standard_decks and decks_by_players together, so a variant that states this inherits neither. Omit it when the base requirement applies unchanged.
+       */
+      decks?: {
+        /**
+         * How many ordinary 52-card decks you must own to play this variant at its smallest table. Same meaning as equipment.standard_decks.
+         */
+        standard_decks: number;
+        /**
+         * How many decks this variant needs from a given player count upward. Same reading as equipment.decks_by_players: the value for the largest key at or below the table size, falling back to standard_decks. Every key must be a count this variant seats.
+         */
+        decks_by_players?: {
+          [k: string]: number;
+        };
+      };
+      /**
+       * What changes from the base game, in the project's own words, for a variant whose description does not already say so. Anything not mentioned is played as in the base game.
+       */
+      changes?: string;
+      /**
+       * Which of sources_consulted settled this variant's players and decks, by name. Required when either is stated.
+       *
+       * @minItems 1
+       * @maxItems 12
+       */
+      sources?: [string, ...string[]];
     },
     ...{
       name: string;
@@ -577,6 +629,32 @@ export interface CardGame {
         min: number;
         max: number;
       };
+      /**
+       * The packs this variant needs, when that differs from the base game or when the variant seats more players than the base game does. It replaces the base game's standard_decks and decks_by_players together, so a variant that states this inherits neither. Omit it when the base requirement applies unchanged.
+       */
+      decks?: {
+        /**
+         * How many ordinary 52-card decks you must own to play this variant at its smallest table. Same meaning as equipment.standard_decks.
+         */
+        standard_decks: number;
+        /**
+         * How many decks this variant needs from a given player count upward. Same reading as equipment.decks_by_players: the value for the largest key at or below the table size, falling back to standard_decks. Every key must be a count this variant seats.
+         */
+        decks_by_players?: {
+          [k: string]: number;
+        };
+      };
+      /**
+       * What changes from the base game, in the project's own words, for a variant whose description does not already say so. Anything not mentioned is played as in the base game.
+       */
+      changes?: string;
+      /**
+       * Which of sources_consulted settled this variant's players and decks, by name. Required when either is stated.
+       *
+       * @minItems 1
+       * @maxItems 12
+       */
+      sources?: [string, ...string[]];
     }[]
   ];
   /**

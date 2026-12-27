@@ -127,11 +127,23 @@
   "variants": [
     {
       "name": "Spiderette",
-      "description": "One deck, Klondike-shaped. Deal 28 cards into seven columns of one through seven, exposed card face up, and keep the other 24 as stock. Building, group movement and sequence removal follow Spider exactly, but you only need four king-to-ace suit sequences. The stock is dealt seven at a time, one card onto each column, and the last deal is short: three cards, going to the leftmost columns."
+      "decks": {
+        "standard_decks": 1
+      },
+      "description": "One deck, Klondike-shaped. Deal 28 cards into seven columns of one through seven, exposed card face up, and keep the other 24 as stock. Building, group movement and sequence removal follow Spider exactly, but you only need four king-to-ace suit sequences. The stock is dealt seven at a time, one card onto each column, and the last deal is short: three cards, going to the leftmost columns.",
+      "sources": [
+        "Wikipedia"
+      ]
     },
     {
       "name": "Will o' the Wisp",
-      "description": "A faster one-deck Spider. Deal seven columns of three cards each, 21 in total, with only the exposed card of each column face up. The remaining 31 cards feed the tableau one card per column: four full deals of seven, then a final short deal of three that goes to the three leftmost columns. Everything else matches Spider, and four suit sequences win it. The shallow columns mean far less is hidden at the start, which makes it markedly kinder than Spiderette."
+      "decks": {
+        "standard_decks": 1
+      },
+      "description": "A faster one-deck Spider. Deal seven columns of three cards each, 21 in total, with only the exposed card of each column face up. The remaining 31 cards feed the tableau one card per column: four full deals of seven, then a final short deal of three that goes to the three leftmost columns. Everything else matches Spider, and four suit sequences win it. The shallow columns mean far less is hidden at the start, which makes it markedly kinder than Spiderette.",
+      "sources": [
+        "Wikipedia"
+      ]
     },
     {
       "name": "Black Widow",
@@ -139,7 +151,13 @@
     },
     {
       "name": "Simple Simon",
-      "description": "One deck, no stock, nothing hidden. All 52 cards go face up into ten columns of eight, eight, eight, seven, six, five, four, three, two and one. Build down by rank ignoring suit, move blocks only when they are same-suit descending runs, and put any card into an empty column. Remove the four king-to-ace suit sequences to win. With no stock and full information it is a pure puzzle rather than a game of chance."
+      "decks": {
+        "standard_decks": 1
+      },
+      "description": "One deck, no stock, nothing hidden. All 52 cards go face up into ten columns of eight, eight, eight, seven, six, five, four, three, two and one. Build down by rank ignoring suit, move blocks only when they are same-suit descending runs, and put any card into an empty column. Remove the four king-to-ace suit sequences to win. With no stock and full information it is a pure puzzle rather than a game of chance.",
+      "sources": [
+        "Wikipedia"
+      ]
     },
     {
       "name": "Relaxed Spider",

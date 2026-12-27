@@ -153,11 +153,24 @@
   "variants": [
     {
       "name": "Rubicon Bezique",
-      "description": "The four-pack game, 128 cards, and one of the two forms one account records as still played in the United States. Nine cards each, and no card is turned for trumps — the suit is set by the first marriage or sequence anybody scores, so the opening tricks are played blind. The dix loses its value entirely, the last trick jumps to 50, and a sequence in a plain suit is worth 150. Beziques multiply: 40, then 500 for two, 1,500 for three and 4,500 for four. Each deal is its own game, scores rounded down to the nearest 100, and the winner takes 500 plus the difference. Fail to reach 1,000 and you are rubiconed, which hands your opponent 1,000 plus both scores added together — so the target is not a finish line but a floor you have to clear. Brisques stay out of the score unless they are needed to settle a close result or to lift the loser to 1,000; Britannica and Foster also give the winner 300 more for them when the loser is rubiconed. The rule that sets this game furthest apart is re-forming: once a card from a scored combination has been played, a like card can take its place and the combination scores again."
+      "decks": {
+        "standard_decks": 4
+      },
+      "description": "The four-pack game, 128 cards, and one of the two forms one account records as still played in the United States. Nine cards each, and no card is turned for trumps — the suit is set by the first marriage or sequence anybody scores, so the opening tricks are played blind. The dix loses its value entirely, the last trick jumps to 50, and a sequence in a plain suit is worth 150. Beziques multiply: 40, then 500 for two, 1,500 for three and 4,500 for four. Each deal is its own game, scores rounded down to the nearest 100, and the winner takes 500 plus the difference. Fail to reach 1,000 and you are rubiconed, which hands your opponent 1,000 plus both scores added together — so the target is not a finish line but a floor you have to clear. Brisques stay out of the score unless they are needed to settle a close result or to lift the loser to 1,000; Britannica and Foster also give the winner 300 more for them when the loser is rubiconed. The rule that sets this game furthest apart is re-forming: once a card from a scored combination has been played, a like card can take its place and the combination scores again.",
+      "sources": [
+        "Pagat",
+        "Card Game Heaven"
+      ]
     },
     {
       "name": "Six-pack, or Chinese Bezique",
-      "description": "Rubicon again, scaled up: six packs, 192 cards, twelve dealt to each player. It is the version Winston Churchill played and was an early expert at, and the other of the two forms still recorded in play in the United States. The extra packs make the huge melds reachable rather than theoretical, and a hand takes correspondingly longer."
+      "decks": {
+        "standard_decks": 6
+      },
+      "description": "Rubicon again, scaled up: six packs, 192 cards, twelve dealt to each player. It is the version Winston Churchill played and was an early expert at, and the other of the two forms still recorded in play in the United States. The extra packs make the huge melds reachable rather than theoretical, and a hand takes correspondingly longer.",
+      "sources": [
+        "Pagat"
+      ]
     },
     {
       "name": "Polish Bezique",

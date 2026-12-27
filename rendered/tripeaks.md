@@ -77,7 +77,7 @@ TriPeaks is a modern game with a known author. Robert Hogue designed it in 1989,
 
 **Tags:** beginner-friendly, classic, family-friendly, luck, quick, solo, strategy
 
-*Rules checked against: Wikipedia, GameRules.com, Semicolon Solitaire Rules, BVS Solitaire, Solitaire Association, TrySolitaire, Solitaire Bliss, Solitaire Network, SuitedGames, Tcl Wiki.*
+*Rules checked against: Wikipedia, GameRules.com, Semicolon Solitaire Rules, BVS Solitaire, Solitaire Association, TrySolitaire, Solitaire Bliss, Solitaire Network, SuitedGames, Tcl Wiki, Classic Klondike Solitaire.*
 
 ---
 

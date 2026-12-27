@@ -24,6 +24,7 @@ import {
   renderDiagramSvg,
   renderFigureSvg,
   scoringTable as scoringModel,
+  variantText,
 } from "naibi";
 import { DIAGRAM_DIR, RENDERED_DIR } from "./paths.ts";
 
@@ -85,7 +86,7 @@ export function renderGame(game: CardGame): string {
 
   lines.push("## Variants", "");
   for (const variant of game.variants) {
-    lines.push(`**${variant.name}** — ${variant.description}`, "");
+    lines.push(`**${variant.name}** — ${variantText(variant)}`, "");
   }
 
   if (game.background) {

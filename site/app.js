@@ -128,16 +128,29 @@ if (list && data && count && empty && box) {
 
     // Every decision about what shows and in what order is made in facets.js,
     // which is tested. What is left here is moving DOM nodes about.
-    const { order, count: label, marks } = plan(facets, state, hits);
+    const { order, count: label, marks, variants } = plan(facets, state, hits);
     const showing = new Set(order);
 
     items.forEach((li, i) => {
       li.hidden = !showing.has(i);
 
-      // Says the game seats every count in the range, not just some of them.
-      // "These sort first" is otherwise invisible.
+      // Says the game seats every count in the range, not just some of them --
+      // "these sort first" is otherwise invisible -- or names the variant that
+      // is the only reason the game is here. Never both: see plan().
+      const variant = variants.get(i);
       const covers = li.querySelector(".covers");
-      if (covers) covers.textContent = showing.has(i) ? (marks.get(i) ?? "") : "";
+      if (covers) {
+        covers.textContent = showing.has(i) ? (variant?.label ?? marks.get(i) ?? "") : "";
+      }
+
+      // Straight to the variant when it is what matched, and back to the top of
+      // the page when it is not. Written on every pass because the card is the
+      // same element each time.
+      const link = li.querySelector("a");
+      if (link) {
+        const page = (link.getAttribute("href") ?? "").split("#")[0];
+        link.setAttribute("href", variant ? `${page}#${variant.anchor}` : `${page}`);
+      }
 
       const where = li.querySelector(".where");
       if (!where) return;

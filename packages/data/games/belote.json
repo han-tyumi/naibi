@@ -284,11 +284,14 @@
     },
     {
       "name": "Short-handed belote",
-      "description": "Belote for two or three players drops the partnership but keeps both rankings, the card values and the obligations to follow, beat and trump.\n\nFor two, the game is Belote Découverte, and it has no stock. Deal each player a row of eight cards face down, then cover each of them with a face-up card, so that all thirty-two are on the table and each player has sixteen. The last card dealt to the dealer shows the suit on offer as trump; bid as in the main game, except that the card stays where it is. The non-dealer leads. Play only face-up cards, and after each trick turn up any card that has been uncovered. There are sixteen tricks, and declarations and belote-rebelote do not count unless you agree that they do. The taker needs more than half of the 162. French accounts also describe similar layouts in which some cards are held in the hand.\n\nFor three, this is only a pointer: there is no settled deal. Some versions share out the cards and do without a talon, others keep the turned card and a face-down remainder. Fix the deal and the target score before you start.",
       "players": {
         "min": 2,
         "max": 2
-      }
+      },
+      "description": "Belote for two or three players drops the partnership but keeps both rankings, the card values and the obligations to follow, beat and trump.\n\nFor two, the game is Belote Découverte, and it has no stock. Deal each player a row of eight cards face down, then cover each of them with a face-up card, so that all thirty-two are on the table and each player has sixteen. The last card dealt to the dealer shows the suit on offer as trump; bid as in the main game, except that the card stays where it is. The non-dealer leads. Play only face-up cards, and after each trick turn up any card that has been uncovered. There are sixteen tricks, and declarations and belote-rebelote do not count unless you agree that they do. The taker needs more than half of the 162. French accounts also describe similar layouts in which some cards are held in the hand.\n\nFor three, this is only a pointer: there is no settled deal. Some versions share out the cards and do without a talon, others keep the turned card and a face-down remainder. Fix the deal and the target score before you start.",
+      "sources": [
+        "Pagat"
+      ]
     },
     {
       "name": "Litige",

@@ -202,7 +202,19 @@
     },
     {
       "name": "Other player counts",
-      "description": "Thirteen cards each and the remainder set aside unseen, exactly as at four players. Three may agree on seventeen each instead, which leaves one card over; one account gives that card to whoever leads, and the same account deals seventeen each at two players too. Five to eight can play with two packs shuffled together, taking thirteen each or as many as divide evenly. At two or three the large block of unknown cards means the counting that makes the four-handed game rewarding barely functions, and chops turn up far less predictably. The two-handed game in particular becomes a contest of who can force the other to break up a run first."
+      "players": {
+        "min": 5,
+        "max": 8
+      },
+      "decks": {
+        "standard_decks": 2
+      },
+      "description": "Thirteen cards each and the remainder set aside unseen, exactly as at four players. Three may agree on seventeen each instead, which leaves one card over; one account gives that card to whoever leads, and the same account deals seventeen each at two players too. Five to eight can play with two packs shuffled together, taking thirteen each or as many as divide evenly. Every card then has a twin, and Cats at Cards rules that the twin does not beat it: a play still has to be higher than the last one in rank or suit. English Wikipedia leaves that point open, and none of the accounts says which of two threes of spades leads, so agree both first. At two or three the large block of unknown cards means the counting that makes the four-handed game rewarding barely functions, and chops turn up far less predictably. The two-handed game in particular becomes a contest of who can force the other to break up a run first.",
+      "sources": [
+        "Pagat",
+        "Wikipedia",
+        "Cats at Cards"
+      ]
     }
   ],
   "difficulty": "medium",
@@ -242,12 +254,13 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-12-26",
-      "prose": "58c6ee1d18f7772d",
+      "date": "2026-12-27",
+      "prose": "e3eb5f135e4abc1a",
       "fields": [
         "decks",
         "variants[].name",
         "variants[].description",
+        "variants[].changes",
         "layout.caption",
         "figures[].caption",
         "figures[].rows[].label",
@@ -257,6 +270,7 @@
         "scoring_table[].note"
       ],
       "sources": [
+        "Cats at Cards",
         "Pagat",
         "Vietnamese Wikipedia",
         "Wikipedia"

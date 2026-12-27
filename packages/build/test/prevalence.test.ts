@@ -19,6 +19,7 @@ import { GAMES_DIR, NESTED_FIELDS, loadGames } from "naibi";
 
 import {
   OUTSIDE_FIELDS,
+  UNGATED_FIELDS,
   CONTROL,
   MARKERS,
   MARKERS_V2,
@@ -350,6 +351,27 @@ test("a claim added to an entry fails the gate, naming the sentence", () => {
   assert.equal(problems[0]!.entry, victim.id);
   assert.match(problems[0]!.problem, /which sentence in a source ranks this\?/);
   assert.match(problems[0]!.problem, /Most tables play it this way\./);
+});
+
+test("a claim in what a variant says fails the gate, in either field", () => {
+  const victim = games.find((game) => game.variants.length > 0);
+  assert.ok(victim);
+  const [first, ...rest] = victim.variants;
+  assert.ok(first);
+  const claim = "Most tables play it this way.";
+  const planted = {
+    "variants[].description": { ...first, description: `${first.description} ${claim}` },
+    "variants[].changes": { ...first, changes: claim },
+  };
+  for (const [field, variant] of Object.entries(planted)) {
+    const problems = gateProblems(
+      games.map((game) => (game === victim ? { ...victim, variants: [variant, ...rest] } : game)),
+      baseline.entries,
+    );
+    assert.equal(problems.length, 1, `${field}: one planted claim should raise one problem`);
+    assert.match(problems[0]?.problem ?? "", /Most tables play it this way\./);
+    assert.ok(!UNGATED_FIELDS.includes(field), `${field} is gated and reported as not gated`);
+  }
 });
 
 test("a claim leaving the corpus fails too, which is what makes it a ratchet", () => {

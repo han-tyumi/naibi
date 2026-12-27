@@ -44,11 +44,12 @@ import {
   renderDiagramSvg,
   renderFigureSvg,
   scoringTable,
+  variantText,
 } from "naibi";
 // The same module the browser loads, so the words this indexes and the words a
 // query is split into cannot drift apart.
 import { buildIndex } from "./assets/search.js";
-import { chipValues, facetsFor, searchRecords } from "./records.ts";
+import { chipValues, facetsFor, searchRecords, variantAnchor } from "./records.ts";
 
 const PACKAGE_ROOT = fileURLToPath(new URL(".", import.meta.url));
 const REPO_ROOT = fileURLToPath(new URL("../..", import.meta.url));
@@ -347,7 +348,8 @@ function gameArticle(game: CardGame): string {
   parts.push(`<h2>Variants</h2>`);
   for (const variant of game.variants) {
     parts.push(
-      `<p class="variant"><b>${esc(variant.name)}</b> — ${esc(variant.description)}</p>`,
+      `<p class="variant" id="${esc(variantAnchor(game, variant))}">` +
+        `<b>${esc(variant.name)}</b> — ${esc(variantText(variant))}</p>`,
     );
   }
 

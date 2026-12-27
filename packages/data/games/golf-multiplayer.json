@@ -99,7 +99,16 @@
     },
     {
       "name": "Nine-Card Golf",
-      "description": "Sometimes called Crazy Nines. Three rows of three, with three cards turned face up to start, and one rule change that matters far more than it sounds: a column has to hold three matching cards to cancel, not two. Hands run much longer and a two-out-of-three column is an expensive near miss. Nine cards each also eats the pack fast: four players take 36 of the 52 before a single card is drawn, so shuffle in a second deck from four players upwards."
+      "decks": {
+        "standard_decks": 1,
+        "decks_by_players": {
+          "4": 2
+        }
+      },
+      "description": "Sometimes called Crazy Nines. Three rows of three, with three cards turned face up to start, and one rule change that matters far more than it sounds: a column has to hold three matching cards to cancel, not two. Hands run much longer and a two-out-of-three column is an expensive near miss. Nine cards each also eats the pack fast: four players take 36 of the 52 before a single card is drawn, so shuffle in a second deck from four players upwards.",
+      "sources": [
+        "Wikipedia"
+      ]
     },
     {
       "name": "Knocking",

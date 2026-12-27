@@ -38,7 +38,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 import type { CardGame } from "naibi";
-import { NESTED_FIELDS, PROSE_FIELDS, loadGames, nestedFieldsInWords } from "naibi";
+import { NESTED_FIELDS, PROSE_FIELDS, loadGames, nestedFieldsInWords, variantText } from "naibi";
 
 import { sentences } from "./originality.ts";
 
@@ -168,7 +168,7 @@ export function markersIn(sentence: string, v2 = false): string[] {
 
 /**
  * The passages this scans, which are the ones the spec scanned: the four prose
- * fields plus every variant description.
+ * fields plus everything a variant says in prose.
  *
  * Captions, figure labels and scoring-table notes are scanned separately by
  * --outside, and kept out of the headline number so it stays comparable to the
@@ -183,10 +183,18 @@ function passages(game: CardGame): { field: string; text: string }[] {
     text: game[f] as string,
   }));
   for (const [i, v] of (game.variants ?? []).entries()) {
-    out.push({ field: `variants[${i}] ${v.name}`, text: v.description });
+    out.push({ field: `variants[${i}] ${v.name}`, text: variantText(v) });
   }
   return out;
 }
+
+/** Which of the walk's fields `passages` above reads, by the walk's names. */
+const SCANNED_NESTED_FIELDS: readonly string[] = ["variants[].description", "variants[].changes"];
+
+/** The walk's fields that neither the report's headline count nor the gate reads. */
+export const UNGATED_FIELDS: readonly string[] = NESTED_FIELDS.filter(
+  (field) => !SCANNED_NESTED_FIELDS.includes(field),
+);
 
 /**
  * Which of the walk's fields `outsidePassages` below reads, by the walk's names.
@@ -694,12 +702,11 @@ function main(): number {
     // line as beyond --outside when variant names and those same table rows are
     // beyond it too -- 15,623 characters this gate has never read and did not
     // say it had never read.
-    const ungated = NESTED_FIELDS.filter((field) => field !== "variants[].description");
-    console.log(`NOT scanned: ${nestedFieldsInWords(ungated)}.`);
+    console.log(`NOT scanned: ${nestedFieldsInWords(UNGATED_FIELDS)}.`);
     console.log("Run with --outside for the captions, labels, card notes and table notes.");
     console.log(
       `Not scanned by --outside either: ${nestedFieldsInWords(
-        ungated.filter((field) => !OUTSIDE_FIELDS.includes(field)),
+        UNGATED_FIELDS.filter((field) => !OUTSIDE_FIELDS.includes(field)),
       )}. Of the deck line's`,
     );
     console.log("44 distinct values 7 judge how people play, and this vocabulary sees 2.\n");

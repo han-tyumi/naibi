@@ -271,18 +271,28 @@ A few conventions worth knowing:
   otherwise. The field it replaced was a boolean saying a big group wanted a
   second pack, without saying how many or from what count, so nothing could
   ever filter on it.
-- A variant may carry its own `players` range where it seats a different table
-  from the game itself — Officers' Skat is two-handed inside a three-to-four
-  player entry, German Whist inside a four-to-four one. It is `{min, max}` and
-  has no `ideal`, because that is a recommendation about the game the entry
-  teaches. `npm run pick` offers these separately, after the games that seat the
-  table outright, so a reader can tell a main game from a variation of one. **Add
-  the range only where the variant's prose states a count plainly**: an absent
-  range costs a missed recommendation, a wrong one costs somebody an evening.
-  A variant seating **more** players than its entry is not yet expressible —
-  `decks_by_players` is keyed inside the game's own range by rule and by test, so
-  it cannot say what the larger table costs in packs. See
-  [the design](docs/specs/2026-08-14-variants-that-change-the-player-count-design.md).
+- A variant may say how it differs from the game in four optional fields, and
+  what it leaves out it inherits from the entry:
+  - `players` is `{min, max}`, where it seats a different table — Officers' Skat
+    is two-handed inside a three-to-four player entry. There is no `ideal`,
+    because that is a recommendation about the game the entry teaches.
+  - `decks` is `{standard_decks, decks_by_players}`, read exactly as the
+    entry's own are, but over the tables the variant seats. A variant seating
+    **more** players than the game must state it, even when the answer is still
+    one pack: the filters are about to offer that table to somebody. One seating
+    no more must differ from the game's packs somewhere, or leave `decks` out.
+  - `changes` is prose for what else the reader has to do differently — the
+    deal, the trick, the partnerships — when `description` does not say. It is
+    printed after the description and checked for originality like it.
+  - `sources` names the entries of `sources_consulted` that state the players or
+    decks. Required with either.
+
+  The site's filter and `npm run pick` both try a game by its own rules first and
+  then each variant in order, and name the variant when only it fits. **Add a
+  count only where a published source settles it**: an absent one costs a missed
+  recommendation, a wrong one costs somebody an evening. Time, difficulty and
+  jokers are always the entry's. Why the decks sit on the variant is
+  [decision 0031](docs/decisions/0031-a-variant-states-its-own-packs.md).
 - `aliases` never contains another game's real name. Where two games genuinely
   share a name — Speed and Spit swap names regionally, and Canfield means
   different games on different continents — the prose explains the clash instead,
@@ -644,9 +654,9 @@ happened.
 
 **The check has two halves, and so has the stamp.** `checked.prose` covers the
 four fields above; `checked.nested` covers everything else — the deck line,
-variant names, variant descriptions, the layout caption, figure captions, figure
-labels, card notes, deal notes, scoring-table rows and scoring-table notes. Most
-of that is nested and the name is from those; `decks` is a plain top-level field
+variant names, variant descriptions, what variants change, the layout caption,
+figure captions, figure labels, card notes, deal notes, scoring-table rows and
+scoring-table notes. Most of that is nested and the name is from those; `decks` is a plain top-level field
 and is in the set anyway, because the set is defined by exclusion rather than by
 shape. That is 32% of the corpus's prose and until 2026-08-15 nothing read it: a
 source sentence planted in a variant description came back clean, and a caption
@@ -785,9 +795,10 @@ doing, but scoping is what makes that not your problem
 ([0028](docs/decisions/0028-a-baseline-rewrite-is-scoped-and-never-silent.md)).
 
 Worth a minute on an entry you are editing, especially over your own corrections —
-that is where this category keeps turning up. It reads variant descriptions along
-with the rules fields; captions, figure labels, card notes and table notes are
-outside it, and `npm run prevalence -- --outside` is how you see those.
+that is where this category keeps turning up. It reads variant descriptions
+and `changes` along with the rules fields; captions, figure labels, card notes
+and table notes are outside it, and `npm run prevalence -- --outside` is how you
+see those.
 
 A flag is not a finding: it says a word about prevalence appears, not that no
 source ranks the thing. How often it is right was measured by reading 75 of them —

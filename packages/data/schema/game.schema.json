@@ -487,6 +487,53 @@
                 "maximum": 12
               }
             }
+          },
+          "decks": {
+            "description": "The packs this variant needs, when that differs from the base game or when the variant seats more players than the base game does. It replaces the base game's standard_decks and decks_by_players together, so a variant that states this inherits neither. Omit it when the base requirement applies unchanged.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "standard_decks"
+            ],
+            "properties": {
+              "standard_decks": {
+                "description": "How many ordinary 52-card decks you must own to play this variant at its smallest table. Same meaning as equipment.standard_decks.",
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8
+              },
+              "decks_by_players": {
+                "description": "How many decks this variant needs from a given player count upward. Same reading as equipment.decks_by_players: the value for the largest key at or below the table size, falling back to standard_decks. Every key must be a count this variant seats.",
+                "type": "object",
+                "propertyNames": {
+                  "pattern": "^[1-9][0-9]?$"
+                },
+                "additionalProperties": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 12
+                },
+                "minProperties": 1
+              }
+            }
+          },
+          "changes": {
+            "description": "What changes from the base game, in the project's own words, for a variant whose description does not already say so. Anything not mentioned is played as in the base game.",
+            "type": "string",
+            "minLength": 40,
+            "maxLength": 600
+          },
+          "sources": {
+            "description": "Which of sources_consulted settled this variant's players and decks, by name. Required when either is stated.",
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 12,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 2,
+              "maxLength": 120
+            }
           }
         }
       }

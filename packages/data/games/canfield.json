@@ -139,7 +139,13 @@
     },
     {
       "name": "Double-pack Canfield",
-      "description": "Two packs shuffled together and five tableau columns rather than four. The form the books describe goes under the name Variegated Demon: the base rank is fixed at the ace instead of being dealt for, with all eight aces taken out first and set up as the foundations, the thirteen-card reserve is dealt face up, single cards or whole sequences may be moved between columns rather than only entire columns, and two redeals are allowed. With two of every card a rank you need is rarely stuck in one place, and the extra column gives the alternating-colour build somewhere to go, so it is a reasonable answer for anyone who likes the shape of Canfield and has grown tired of losing to it."
+      "decks": {
+        "standard_decks": 2
+      },
+      "description": "Two packs shuffled together and five tableau columns rather than four. The form the books describe goes under the name Variegated Demon: the base rank is fixed at the ace instead of being dealt for, with all eight aces taken out first and set up as the foundations, the thirteen-card reserve is dealt face up, single cards or whole sequences may be moved between columns rather than only entire columns, and two redeals are allowed. With two of every card a rank you need is rarely stuck in one place, and the extra column gives the alternating-colour build somewhere to go, so it is a reasonable answer for anyone who likes the shape of Canfield and has grown tired of losing to it.",
+      "sources": [
+        "Wikipedia"
+      ]
     }
   ],
   "difficulty": "medium",

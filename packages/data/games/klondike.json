@@ -125,7 +125,13 @@
     },
     {
       "name": "Double Klondike",
-      "description": "Two decks, 104 cards, nine tableau piles dealt one through nine, and eight foundations, two per suit. Building rules are unchanged: foundations up in suit from the ace, tableau down in alternating colours, kings only into empty columns. The extra piles make it noticeably easier to win than single-deck Klondike. The name is also used for a two-player race in which each player has their own tableau but both feed a shared set of foundations."
+      "decks": {
+        "standard_decks": 2
+      },
+      "description": "Two decks, 104 cards, nine tableau piles dealt one through nine, and eight foundations, two per suit. Building rules are unchanged: foundations up in suit from the ace, tableau down in alternating colours, kings only into empty columns. The extra piles make it noticeably easier to win than single-deck Klondike. The name is also used for a two-player race in which each player has their own tableau but both feed a shared set of foundations.",
+      "sources": [
+        "BVS Solitaire"
+      ]
     },
     {
       "name": "Whitehead",

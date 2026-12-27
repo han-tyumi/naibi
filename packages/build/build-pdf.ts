@@ -44,6 +44,7 @@ import {
   gamesByCategory,
   loadGames,
   scoringTable,
+  variantText,
 } from "naibi";
 import { RENDERED_DIR } from "./paths.ts";
 
@@ -692,7 +693,7 @@ function gamePage(
     });
     doc.font(fonts.regular);
     doc.text(
-      ` — ${clean(variant.description, book.fonts.unicode).replace(/\n/g, " ")}`,
+      ` — ${clean(variantText(variant), book.fonts.unicode).replace(/\n/g, " ")}`,
       { width: book.contentWidth, lineGap: 2.6 },
     );
     doc.moveDown(0.4);

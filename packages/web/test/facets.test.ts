@@ -24,6 +24,7 @@ import {
   countLabel,
   describe,
   emptyReason,
+  fittingVariant,
   floorOptions,
   matches,
   nameMatch,
@@ -33,7 +34,7 @@ import {
   writeQuery,
 } from "../assets/facets.js";
 import { facetsFor } from "../records.ts";
-import type { Facet } from "../records.ts";
+import type { Facet, VariantFacet } from "../records.ts";
 
 const games = loadGames();
 const facets = facetsFor(games);
@@ -56,6 +57,24 @@ const facet = (fields: Partial<Facet> = {}): Facet => ({
   diff: "easy",
   ...fields,
 });
+
+const variantFacet = (fields: Partial<VariantFacet> = {}): VariantFacet => ({
+  n: "Other",
+  a: "test-other",
+  lo: 2,
+  hi: 4,
+  d: 1,
+  dn: null,
+  ...fields,
+});
+
+/** What the plan says about one game: absent, there outright, or by a variant. */
+function listing(id: string, state: Parameters<typeof plan>[1]) {
+  const index = games.findIndex((game) => game.id === id);
+  assert.notEqual(index, -1, `${id} is not in the corpus`);
+  const { order, variants } = plan(facets, state, null);
+  return { listed: order.includes(index), variant: variants.get(index) };
+}
 
 test("the family chip shows that family and nothing else", () => {
   // Family is the one facet that is an exact match rather than a ceiling, so
@@ -219,9 +238,13 @@ test("with nothing typed, every game that survives the chips is shown in order",
   assert.equal(all.count, `${games.length} games`);
 
   const solo = plan(facets, { players: "1" }, null);
+  const seatsOne = ({ min, max }: { min: number; max: number }) => min <= 1 && max >= 1;
   assert.deepEqual(
     solo.order.map((i) => games[i]!.name).sort(),
-    games.filter((g) => g.players.min <= 1 && g.players.max >= 1).map((g) => g.name).sort(),
+    games
+      .filter((g) => [g, ...g.variants].some(({ players }) => players && seatsOne(players)))
+      .map((g) => g.name)
+      .sort(),
   );
 });
 
@@ -266,7 +289,9 @@ test("ideal and coverage order the list, they never shorten it", () => {
   for (let hi = 1; hi <= 12; hi++) {
     for (const from of ["", "1", String(Math.max(1, hi - 2))]) {
       const state = { players: String(hi), from };
-      const survivors = facets.map((f, i) => (matches(f, state) ? i : -1)).filter((i) => i >= 0);
+      const survivors = facets
+        .map((f, i) => (matches(f, state) || fittingVariant(f, state) ? i : -1))
+        .filter((i) => i >= 0);
       const { order } = plan(facets, state, null);
       assert.deepEqual(
         [...order].sort((a, b) => a - b),
@@ -285,6 +310,73 @@ test("a game covering the whole range sorts above one that merely overlaps it", 
   const partial = facet({ lo: 5, hi: 5, i: 5 });
   const { order } = plan([partial, covering], { players: "6", from: "4" }, null);
   assert.deepEqual(order, [1, 0]);
+});
+
+// --- variants --------------------------------------------------------------
+
+test("a game that fits by its own rules names no variant, even when one fits too", () => {
+  // Menagerie seats four to eight and Snap itself two to six, so at four both
+  // fit and the game is the answer.
+  assert.deepEqual(listing("snap", { players: "4" }), { listed: true, variant: undefined });
+  assert.equal(listing("snap", { players: "8" }).variant?.name, "Menagerie");
+});
+
+test("six players find Five Hundred, and are told which form of it", () => {
+  const states: Record<string, string>[] = [{ players: "6" }, { players: "6", decks: "2" }];
+  for (const state of states) {
+    const { listed, variant } = listing("five-hundred", state);
+    assert.equal(listed, true);
+    assert.deepEqual(variant, {
+      name: "Six-handed",
+      anchor: "five-hundred-six-handed",
+      label: "with a variant: Six-handed",
+    });
+  }
+});
+
+test("one deck finds no form that needs two", () => {
+  assert.equal(listing("five-hundred", { players: "6", decks: "1" }).listed, false);
+
+  // The deck count a variant wants can climb with its table like a game's can.
+  const climbing = facet({ v: [variantFacet({ lo: 5, hi: 8, dn: [1, 1, 2, 2] })] });
+  const atTable = (players: string) => plan([climbing], { players, decks: "1" }, null).order;
+  assert.deepEqual(atTable("6"), [0]);
+  assert.deepEqual(atTable("7"), []);
+});
+
+test("a variant that only changes the packs is found by packs alone", () => {
+  assert.equal(listing("spider", { decks: "1" }).variant?.name, "Spiderette");
+  assert.equal(listing("spider", { decks: "2" }).variant, undefined, "Spider itself wants two");
+});
+
+test("what a variant does not change still rules it out", () => {
+  const state = { players: "6" };
+  assert.equal(listing("five-hundred", { ...state, category: "casino" }).listed, false);
+  assert.equal(listing("five-hundred", { ...state, category: "trick-taking" }).listed, true);
+});
+
+test("the variant named is the first that fits, in the order the page lists them", () => {
+  const variants = [
+    variantFacet({ n: "Too small", lo: 2, hi: 2 }),
+    variantFacet({ n: "First", lo: 6, hi: 6 }),
+    variantFacet({ n: "Second", lo: 5, hi: 8 }),
+  ];
+  assert.equal(fittingVariant(facet({ v: variants }), { players: "6" })?.n, "First");
+  assert.equal(fittingVariant(facet({ v: variants }), { players: "9" }), null);
+  assert.equal(fittingVariant(facet(), { players: "6" }), null);
+});
+
+test("games that fit by their own rules come before games that need a variant", () => {
+  const viaVariant = facet({ lo: 2, hi: 4, i: 3, v: [variantFacet({ lo: 6, hi: 6 })] });
+  const outright = facet({ lo: 5, hi: 8, i: 5 });
+  assert.deepEqual(plan([viaVariant, outright], { players: "6" }, null).order, [1, 0]);
+
+  // A search still puts its best answer first, however that answer fits.
+  const hits = new Map([
+    [0, { s: 9, m: 0 }],
+    [1, { s: 5, m: 0 }],
+  ]);
+  assert.deepEqual(plan([viaVariant, outright], { players: "6", q: "x" }, hits).order, [0, 1]);
 });
 
 test("ideal breaks ties inside a coverage group", () => {

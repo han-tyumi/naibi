@@ -46,6 +46,7 @@ part.
 | [0028](0028-a-baseline-rewrite-is-scoped-and-never-silent.md) | A baseline rewrite is scoped and never silent | Accepted |
 | [0029](0029-the-nested-set-is-defined-by-exclusion.md) | The nested set is defined by exclusion, not by shape | Accepted |
 | [0030](0030-a-stamp-records-which-fields-it-covered.md) | A stamp records which fields it covered | Accepted |
+| [0031](0031-a-variant-states-its-own-packs.md) | A variant states its own packs | Accepted |
 
 ## The format
 

@@ -29,7 +29,17 @@
     },
     {
       "name": "Menagerie",
-      "description": "Best at about four to eight, and the pause is the whole joke: hunting for the right animal puts adults and children on a far more even footing than a pure reaction test does. Everybody claims an animal before the deal, no two alike. Cards then go round face up, one at a time, so each player builds a pile of their own in view. When two piles show matching cards on top, their owners have to name each other's animal — not their own, and not \"snap\" — and the first to get it right takes the other's pile. The biggest pile when the pack runs out wins. Some play it with the noise rather than the name."
+      "players": {
+        "min": 4,
+        "max": 8
+      },
+      "decks": {
+        "standard_decks": 1
+      },
+      "description": "Made for a table of roughly four to eight, and the pause is the whole joke: hunting for the right animal puts adults and children on a far more even footing than a pure reaction test does. Everybody claims an animal before the deal, no two alike. Cards then go round face up, one at a time, so each player builds a pile of their own in view. When two piles show matching cards on top, their owners have to name each other's animal — not their own, and not \"snap\" — and the first to get it right takes the other's pile. The biggest pile when the pack runs out wins. Some play it with the noise rather than the name.",
+      "sources": [
+        "Pagat"
+      ]
     },
     {
       "name": "Grab instead of shout",
@@ -75,12 +85,13 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-12-26",
-      "prose": "e2537d4523170999",
+      "date": "2026-12-27",
+      "prose": "a82c26459c831b25",
       "fields": [
         "decks",
         "variants[].name",
         "variants[].description",
+        "variants[].changes",
         "layout.caption",
         "figures[].caption",
         "figures[].rows[].label",
