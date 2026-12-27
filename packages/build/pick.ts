@@ -247,7 +247,11 @@ function main(): number {
     return 0;
   }
 
-  console.log(`${games.length} game${games.length === 1 ? "" : "s"} — ${filter}\n`);
+  console.log(
+    games.length === 0
+      ? `No game fits by its own rules — ${filter}\n`
+      : `${games.length} game${games.length === 1 ? "" : "s"} — ${filter}\n`,
+  );
 
   const width = Math.max(...games.map((g) => g.name.length));
   for (const game of games) {
@@ -266,7 +270,8 @@ function main(): number {
   if (viaVariant.length > 0) {
     const wide = Math.max(...viaVariant.map((row) => row.game.name.length));
     const table = players === undefined ? "" : ` at ${players}`;
-    console.log(`${games.length > 0 ? "\n" : ""}Also playable${table}, with a variant:`);
+    const heading = games.length > 0 ? "\nAlso playable" : "Playable";
+    console.log(`${heading}${table}, with a variant:`);
     for (const row of viaVariant) {
       console.log(
         `  ${row.game.name.padEnd(wide)}  ${row.variant.name} — ${variantDeckLabel(row, players)}`,

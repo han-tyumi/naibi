@@ -15,8 +15,8 @@
 
 import { basename } from "node:path";
 
-import type { CardGame } from "naibi";
-import { NESTED_FIELDS, PROSE_FIELDS, fieldKind, nestedProse } from "naibi";
+import type { CardGame, DeckRequirement } from "naibi";
+import { NESTED_FIELDS, PROSE_FIELDS, decksNeeded, fieldKind, nestedProse } from "naibi";
 
 /** A parsed entry, before it is known to be a valid CardGame. */
 export type Entry = Record<string, unknown>;
@@ -62,6 +62,19 @@ function asRecord(value: unknown): Record<string, unknown> | undefined {
 
 function asNumber(value: unknown): number | null {
   return typeof value === "number" ? value : null;
+}
+
+/** The packs an unvalidated `equipment` or variant `decks` asks for, if it says. */
+function readDeckRequirement(value: unknown): DeckRequirement | null {
+  const stated = asRecord(value);
+  const standardDecks = asNumber(stated?.["standard_decks"]);
+  if (standardDecks === null) return null;
+
+  const steps: Record<string, number> = {};
+  for (const [players, count] of Object.entries(asRecord(stated?.["decks_by_players"]) ?? {})) {
+    if (typeof count === "number") steps[players] = count;
+  }
+  return { standard_decks: standardDecks, decks_by_players: steps };
 }
 
 /** "20-45" -> [20, 45]; "60+" -> [60, null]. */
@@ -211,6 +224,21 @@ export function checkVariantPlayers(data: Entry): string[] {
       problems.push(
         `variant "${name}": seats up to ${max}, past the game's ${gameMax}, but states no decks`,
       );
+    }
+
+    // Restated packs claim a difference that is not there. Past the game's own
+    // tables they are an answer the game cannot give, so there they may match.
+    const own = readDeckRequirement(data["equipment"]);
+    const stated = readDeckRequirement(decks);
+    if (max <= gameMax && own && stated) {
+      const tables = Array.from({ length: max - min + 1 }, (_, i) => min + i);
+      const differs = tables.some(
+        (table) =>
+          decksNeeded({ equipment: stated }, table) !== decksNeeded({ equipment: own }, table),
+      );
+      if (!differs) {
+        problems.push(`variant "${name}": decks do not differ from the game's at any table it seats`);
+      }
     }
 
     // A key below the variant's smallest table would override standard_decks

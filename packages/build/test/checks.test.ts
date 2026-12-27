@@ -219,6 +219,31 @@ test("a variant seating more players must say what it costs in decks", () => {
   );
 });
 
+test("a variant's decks have to differ from the game's, unless it seats more", () => {
+  const restated = "do not differ from the game's";
+  complains(checkVariantPlayers(withVariant({ decks: ONE_PACK, sources: SOURCES })), restated);
+  complains(
+    checkVariantPlayers(
+      withVariant({ players: { min: 2, max: 2 }, decks: ONE_PACK, sources: SOURCES }),
+    ),
+    restated,
+  );
+  assert.deepEqual(checkVariantPlayers(withVariant({ decks: TWO_PACKS, sources: SOURCES })), []);
+
+  // What counts is the requirement at each table, not how it is written.
+  const steppedGame = { decks_by_players: { "5": 2 } };
+  assert.deepEqual(
+    checkVariantPlayers(withVariant({ decks: ONE_PACK, sources: SOURCES }, steppedGame)),
+    [],
+  );
+  complains(
+    checkVariantPlayers(
+      withVariant({ players: { min: 3, max: 4 }, decks: ONE_PACK, sources: SOURCES }, steppedGame),
+    ),
+    restated,
+  );
+});
+
 test("a variant's deck steps have to be tables it seats", () => {
   const stepped = (step: string, players?: { min: number; max: number }) =>
     checkVariantPlayers(

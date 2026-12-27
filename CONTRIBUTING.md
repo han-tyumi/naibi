@@ -279,7 +279,8 @@ A few conventions worth knowing:
   - `decks` is `{standard_decks, decks_by_players}`, read exactly as the
     entry's own are, but over the tables the variant seats. A variant seating
     **more** players than the game must state it, even when the answer is still
-    one pack: the filters are about to offer that table to somebody.
+    one pack: the filters are about to offer that table to somebody. One seating
+    no more must differ from the game's packs somewhere, or leave `decks` out.
   - `changes` is prose for what else the reader has to do differently — the
     deal, the trick, the partnerships — when `description` does not say. It is
     printed after the description and checked for originality like it.
@@ -794,9 +795,10 @@ doing, but scoping is what makes that not your problem
 ([0028](docs/decisions/0028-a-baseline-rewrite-is-scoped-and-never-silent.md)).
 
 Worth a minute on an entry you are editing, especially over your own corrections —
-that is where this category keeps turning up. It reads variant descriptions along
-with the rules fields; captions, figure labels, card notes and table notes are
-outside it, and `npm run prevalence -- --outside` is how you see those.
+that is where this category keeps turning up. It reads variant descriptions
+and `changes` along with the rules fields; captions, figure labels, card notes
+and table notes are outside it, and `npm run prevalence -- --outside` is how you
+see those.
 
 A flag is not a finding: it says a word about prevalence appears, not that no
 source ranks the thing. How often it is right was measured by reading 75 of them —

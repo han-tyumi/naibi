@@ -23,8 +23,8 @@ import {
   renderFigureSvg,
 } from "naibi";
 import { buildSite, payloads } from "../build-web.ts";
-import { facetsFor, searchRecords } from "../records.ts";
-import { matches } from "../assets/facets.js";
+import { chipValues, facetsFor, searchRecords } from "../records.ts";
+import { matches, plan } from "../assets/facets.js";
 
 const games = loadGames();
 const site = buildSite(games);
@@ -755,14 +755,39 @@ test("the players and deck chips are derived from the corpus, not typed out", ()
     Array.from({ length: seats }, (_, i) => String(i + 1)),
   );
 
-  // Only thresholds present in the data change the answer, because the filter
-  // is an "at most" ceiling -- a "4" chip would return a list identical to "3".
-  const decks = [...new Set(games.map((g) => g.equipment.standard_decks))]
+  // A variant can want a count no game does, and the filter can find it.
+  const decks = [
+    ...new Set(
+      games.flatMap((g) => [
+        g.equipment.standard_decks,
+        ...g.variants.flatMap((variant) => variant.decks?.standard_decks ?? []),
+      ]),
+    ),
+  ]
     .filter((n) => n > 0)
     .sort((a, b) => a - b)
     .map(String);
   assert.deepEqual(values("Decks on hand"), decks);
   assert.ok(!values("Decks on hand").includes("0"), "a purpose-built pack got a deck chip");
+});
+
+test("every deck chip finds something the one below it does not", () => {
+  // The filter is an "at most" ceiling, so a chip that changed no answer at any
+  // table would be a control that does nothing.
+  const { players, decks } = chipValues(games);
+  const facets = facetsFor(games);
+  const found = (state: Record<string, string>) => plan(facets, state, null).order.length;
+  for (const [i, count] of decks.slice(1).entries()) {
+    const below = decks[i];
+    assert.ok(below);
+    assert.ok(
+      players.some((n) => found({ players: n, decks: count }) > found({ players: n, decks: below })),
+      `the ${count} chip lists what the ${below} chip does at every table`,
+    );
+  }
+
+  // Pennies from Heaven, inside an entry whose own game wants seven at six.
+  assert.ok(found({ players: "6", decks: "4" }) > found({ players: "6", decks: "3" }));
 });
 
 test("every game is reachable by some setting of every control", () => {

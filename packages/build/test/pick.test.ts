@@ -5,10 +5,12 @@
  * under test are ones a reader would get.
  */
 
+import { spawnSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import type { CardGame } from "naibi";
-import { loadGames } from "naibi";
+import { asPlayed, decksNeeded, loadGames } from "naibi";
 import type { PickOptions, VariantPick } from "../pick.ts";
 import { deckLabel, pick, variantDeckLabel } from "../pick.ts";
 
@@ -110,9 +112,9 @@ test("one deck finds no form that needs two", () => {
   assert.equal(variantName({ players: 6, decks: 1 }, "five-hundred"), undefined);
   for (const players of [undefined, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) {
     for (const { game, variant } of pickAnyPack({ players, decks: 1 }).viaVariant) {
-      assert.match(
-        variantDeckLabel({ game, variant }, players),
-        /^1 deck$|pack/,
+      const played = asPlayed(game, variant);
+      assert.ok(
+        decksNeeded(played, players ?? played.players.min) <= 1,
         `${game.id}: "${variant.name}" was offered to somebody holding one deck`,
       );
     }
@@ -139,4 +141,19 @@ test("a variant's own pack count is printed, not the base game's special pack", 
   const italiana = variantOf(pickAnyPack({ players: 5 }).viaVariant, "sueca");
   assert.ok(italiana);
   assert.equal(variantDeckLabel(italiana, 5), italiana.game.equipment.special_deck);
+});
+
+test("the heading over the variants fits whether or not a game came before it", () => {
+  const picker = fileURLToPath(new URL("../pick.ts", import.meta.url));
+  const printed = (...filters: string[]) =>
+    spawnSync(process.execPath, [picker, ...filters], { encoding: "utf8" }).stdout;
+
+  const onlyVariants = printed("--players", "9", "--decks", "2", "--category", "trick-taking");
+  assert.match(onlyVariants, /^No game fits by its own rules — 9 players, 2 decks, trick-taking$/m);
+  assert.match(onlyVariants, /^Playable at 9, with a variant:$/m);
+  assert.doesNotMatch(onlyVariants, /0 games|Also playable/);
+
+  const both = printed("--players", "6", "--decks", "2");
+  assert.match(both, /^\d+ games — 6 players, 2 decks$/m);
+  assert.match(both, /^Also playable at 6, with a variant:$/m);
 });

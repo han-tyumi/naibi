@@ -86,25 +86,11 @@
     },
     {
       "name": "Five-card Omaha, and Big O",
-      "players": {
-        "min": 2,
-        "max": 8
-      },
-      "description": "Five hole cards each rather than four, with the showdown rule untouched: still exactly two from your hand and three from the board. The extra card multiplies the possible two-card combinations from six to ten, which raises the winning hand again and makes the game markedly looser. Big O is used for five-card games both high-only and hi-lo, and for six-card ones too, so ask whether the pot is split. Nine players cannot all be dealt in: they would want 45 hole cards, and the board with three burns another 8, which is 53. Eight is the ceiling, at 48, or 49 where a card is burned before the deal. That is card arithmetic rather than a published limit.",
-      "sources": [
-        "Pagat"
-      ]
+      "description": "Five hole cards each rather than four, with the showdown rule untouched: still exactly two from your hand and three from the board. The extra card multiplies the possible two-card combinations from six to ten, which raises the winning hand again and makes the game markedly looser. Big O is used for five-card games both high-only and hi-lo, and for six-card ones too, so ask whether the pot is split. Nine players cannot all be dealt in: they would want 45 hole cards, and the board with three burns another 8, which is 53. Eight is the ceiling, at 48, or 49 where a card is burned before the deal. That is card arithmetic rather than a published limit."
     },
     {
       "name": "Courchevel",
-      "players": {
-        "min": 2,
-        "max": 8
-      },
-      "description": "Five hole cards, and the first of the shared cards is turned face up before the opening bets rather than as part of the flop. Everyone therefore acts before the flop already knowing a fifth of the board, and the flop itself adds only two more cards. Played both high and hi-lo. The same ceiling of eight applies.",
-      "sources": [
-        "Pagat"
-      ]
+      "description": "Five hole cards, and the first of the shared cards is turned face up before the opening bets rather than as part of the flop. Everyone therefore acts before the flop already knowing a fifth of the board, and the flop itself adds only two more cards. Played both high and hi-lo. The same ceiling of eight applies."
     },
     {
       "name": "No-limit and fixed-limit Omaha",
@@ -112,14 +98,7 @@
     },
     {
       "name": "Six-card Omaha",
-      "players": {
-        "min": 2,
-        "max": 7
-      },
-      "description": "Six hole cards, and still exactly two of them play with exactly three from the board, which makes fifteen two-card combinations to a hand. Hands run bigger again. Seven is the ceiling: 42 hole cards, five on the board and three burns make 50. An eighth player would need 48 hole cards, which does not fit even with no burns at all.",
-      "sources": [
-        "Pagat"
-      ]
+      "description": "Six hole cards, and still exactly two of them play with exactly three from the board, which makes fifteen two-card combinations to a hand. Hands run bigger again. Seven is the ceiling: 42 hole cards, five on the board and three burns make 50. An eighth player would need 48 hole cards, which does not fit even with no burns at all."
     }
   ],
   "difficulty": "medium",

@@ -23,7 +23,6 @@ import {
   PROSE_FIELDS,
   gameFiles,
   loadSharedFigures,
-  NESTED_FIELDS,
   nestedFieldsInWords,
   nestedProseFingerprint,
   proseFingerprint,
@@ -40,7 +39,7 @@ import {
   unreadProse,
 } from "./checks.ts";
 import { sourcesRead } from "./originality.ts";
-import { gateProblems, readBaseline } from "./prevalence.ts";
+import { UNGATED_FIELDS, gateProblems, readBaseline } from "./prevalence.ts";
 
 const SOURCES_DIR = fileURLToPath(new URL("../../.sources", import.meta.url));
 
@@ -422,9 +421,7 @@ function main(): number {
   // notes" and so left out scoring_table[].item -- 9,174 characters, the fourth
   // largest field in the check, named in none of them.
   console.log(
-    `  NOT gated: ${nestedFieldsInWords(
-      NESTED_FIELDS.filter((field) => field !== "variants[].description"),
-    )}.`,
+    `  NOT gated: ${nestedFieldsInWords(UNGATED_FIELDS)}.`,
   );
 
   const answeredTwice = sharedAliases(parsed);

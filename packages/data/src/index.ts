@@ -403,6 +403,12 @@ function titleCase(value: string): string {
   return value.charAt(0).toUpperCase() + value.slice(1);
 }
 
+/** The part of an entry, or of a variant's `decks`, that says how many packs a table needs. */
+export type DeckRequirement = {
+  standard_decks: number;
+  decks_by_players?: Record<string, number>;
+};
+
 /**
  * How many standard decks a game needs at a given table size.
  *
@@ -416,7 +422,7 @@ function titleCase(value: string): string {
  * Keys are sorted rather than trusted in insertion order, so a hand-edited
  * entry cannot change the answer by listing its steps out of order.
  */
-export function decksNeeded(game: CardGame, players: number): number {
+export function decksNeeded(game: { equipment: DeckRequirement }, players: number): number {
   const steps = game.equipment.decks_by_players;
   if (!steps) return game.equipment.standard_decks;
 

@@ -51,7 +51,8 @@ variants, in the order the entry lists them, and they name the first that fits.
 
 The validator requires `decks` on any variant seating more players than its game,
 even when one pack is still enough, and requires `sources`, drawn from
-`sources_consulted`, on any variant stating players or decks.
+`sources_consulted`, on any variant stating players or decks. A variant seating no
+more than its game may not restate the game's own packs.
 
 ## Consequences
 

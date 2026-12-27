@@ -130,10 +130,11 @@ export function variantAnchor(game: CardGame, variant: Variant): string {
  * games need more. This is that same pattern applied to the rows that never
  * got it.
  *
- * Decks are the distinct non-zero counts and nothing else, because the filter
- * is an "at most" ceiling: a "4" chip would return a list identical to "3".
- * Zero is excluded from every deck count -- a purpose-built pack is not
- * something a 52-card deck stands in for.
+ * Decks are the distinct non-zero counts that games and their variants state for
+ * their smallest table. The filter is an "at most" ceiling, so a count nothing
+ * asks for would return the list of the chip below it. Zero is excluded from
+ * every deck count -- a purpose-built pack is not something a 52-card deck
+ * stands in for.
  *
  * Players run from 1 to the largest table in the corpus. Correctness would
  * allow a much shorter row -- a game is unreachable only when its MINIMUM
@@ -142,7 +143,11 @@ export function variantAnchor(game: CardGame, variant: Variant): string {
  */
 export function chipValues(games: CardGame[]): { players: string[]; decks: string[] } {
   const seats = Math.max(...games.map((game) => game.players.max));
-  const decks = [...new Set(games.map((game) => game.equipment.standard_decks))]
+  const stated = games.flatMap((game) => [
+    game.equipment.standard_decks,
+    ...game.variants.flatMap((variant) => variant.decks?.standard_decks ?? []),
+  ]);
+  const decks = [...new Set(stated)]
     .filter((n) => n > 0)
     .sort((a, b) => a - b);
   return {
