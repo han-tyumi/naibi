@@ -15,6 +15,15 @@ Both have since been re-stamped 2026-12-26: `pitch` is counted in
 [the trick-taking record](2026-12-26-trick-taking-findings.md) and `whist` in
 [the thirty-one findings record](2026-12-26-thirty-one-findings.md).
 
+`dou-dizhu` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.
+
+`klondike` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.
+
+`spider` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.
+
 This is the same day as [the alias sweep](2026-08-11-alias-sweep.md), which
 moved no stamp and is recorded separately because it read names rather than
 rules.

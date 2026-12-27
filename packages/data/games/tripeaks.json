@@ -119,7 +119,7 @@
         }
       ]
     ],
-    "caption": "Three peaks stand on one ten-card base. A card turns face up once both cards below it are gone, so the board opens upward and the summits fall last.",
+    "caption": "Three peaks stand on one ten-card base. Clearing the pair that overlaps a card from below flips it over, so the board opens upward and the summits fall last.",
     "overlapping_rows": 4
   },
   "play": "A card is playable only when nothing overlaps it. The ten cards of the base are free from the start; every other card is pinned by the two cards below it and turns face up the instant the second of those leaves.\n\nThe move is one rule. Take any free card whose rank is one step from the card showing on the waste and lay it on the waste, where it becomes the new target. Suit is irrelevant; rank is the whole question. With a 9 showing, any free 8 and any free 10 are yours, and whichever you take is what the next card must match.\n\nRanks run in a circle for this purpose. The ace sits between the king and the 2, so a king may be played onto an ace and an ace onto a king. There is no limit on how often you go round. That hinge is what turns a chain of four cards into a chain of a dozen, and it is the rule worth agreeing before you deal, because accounts differ: some set the ranks out as a loop and say so in as many words, while others describe the whole game without ever saying what happens at the ace. Where the sequence stops dead at the king instead, the long chains the scoring is built around mostly stop with it.\n\nWhen nothing on the table matches, turn the top stock card face up onto the waste. It becomes the new target whether it suits you or not. There are 23 of those turns and no more. The waste is never turned over, never reshuffled, and a card buried in it is finished for the deal.\n\nDrawing is never forced and never has to wait until you are stuck, so you can spend a draw to escape a position you dislike. The whole game lives in the moments when two or more free cards would both be legal: take the wrong one and the other is stranded, costing you a draw you will want back. Looking one card ahead is rarely enough. The players who clear peaks are the ones working out which card has to go now to release the card sitting on top of it.\n\nThe deal ends when the last of the 28 peak cards reaches the waste, which is a win, or when the stock is empty and no free card matches, which is a loss. Cards still in the stock at the finish are simply ignored.",
@@ -189,7 +189,7 @@
       ]
     }
   ],
-  "goal_and_scoring": "You win by clearing all 28 cards of the three peaks onto the waste. Whatever is left in the stock does not count, so the last peak card ends the deal on the spot.\n\nThe original scoring is built around one idea: consecutive removals. A run of cards taken without touching the stock is called a streak, and each card in a streak is worth more than the one before it, so the value of a chain climbs steeply the longer you keep it alive. Drawing from the stock breaks the run and the count restarts. Clearing a peak pays a bonus on top, and the peak that finishes the deal pays double what the earlier two pay. The system was tuned so that a player who builds chains, rather than grabbing whichever card is legal first, comes out ahead across a session — which is why the wrap at the ace is worth so much more than it looks.\n\nCommercial versions layer their own arrangements over this — a clock, a deduction for each draw, a penalty for cards left standing — and a far simpler scheme also circulates, in which you count the cards left on the peaks at one point each and zero is the win. None of that belongs to the original game, though conceding does: it was played as much for limiting a bad hand's losses as for clearing the peaks.\n\nMost deals can be cleared. The inventor's own statistical analysis of the original game puts more than 90 percent of them completely solvable, and the same work finds that a perfectly played average of 60 is theoretically available under the original scoring — which is the sense in which that scoring is called balanced, since the cost of the stock is covered by the streaks and the bonuses are left over. What people actually average is about 12 a hand, and stronger players a little over 17. That gap is not luck. It is the price of spending draws in the wrong order, and of committing to a first move with most of the board still face down.",
+  "goal_and_scoring": "You win by clearing all 28 cards of the three peaks onto the waste. Whatever is left in the stock does not count, so the last peak card ends the deal on the spot.\n\nThe original scoring is built around one idea: consecutive removals. A run of cards taken without touching the stock is called a streak, and each card in a streak is worth more than the one before it, so the value of a chain climbs steeply the longer you keep it alive. Drawing from the stock costs 5 points as well as breaking the run, so the count restarts; taking all 23 draws comes to 115. Clearing a peak pays a bonus on top, and the peak that finishes the deal pays double what the earlier two pay. The system was tuned so that a player who builds chains, rather than grabbing whichever card is legal first, comes out ahead across a session — which is why the wrap at the ace is worth so much more than it looks.\n\nConceding is part of the original game, which was played as much for limiting a bad hand's losses as for clearing the peaks, and it has a price: 5 points for every card still on the peaks. Some rule sets waive that once the stock is used up, while another charges it whenever you deal afresh with peak cards left.\n\nCommercial versions layer arrangements of their own over this, a clock for one, and a far simpler scheme also circulates, in which you count the cards left on the peaks at one point each and zero is the win. Neither belongs to the original game.\n\nMost deals can be cleared. The inventor's own statistical analysis of the original game puts more than 90 percent of them completely solvable, and the same work finds that a perfectly played average of 60 is theoretically available under the original scoring — which is the sense in which that scoring is called balanced, since the cost of the stock is covered by the streaks and the bonuses are left over. What people actually average is about 12 a hand, and stronger players a little over 17. That gap is not luck. It is the price of spending draws in the wrong order, and of committing to a first move with most of the board still face down.",
   "scoring_table": [
     {
       "item": "First card of a streak",
@@ -205,7 +205,7 @@
     },
     {
       "item": "Drawing from the stock",
-      "value": "0",
+      "value": "-5",
       "note": "Breaks the streak; the next card removed scores 1 again."
     },
     {
@@ -224,6 +224,11 @@
     {
       "item": "Clearing the third peak",
       "value": "30"
+    },
+    {
+      "item": "Giving up a deal",
+      "value": "-5 per card left on the peaks",
+      "note": "Some rule sets waive it once the stock is used up."
     }
   ],
   "variants": [
@@ -267,11 +272,13 @@
     "Solitaire Association",
     "TrySolitaire",
     "Solitaire Bliss",
-    "Solitaire Network"
+    "Solitaire Network",
+    "SuitedGames",
+    "Tcl Wiki"
   ],
   "checked": {
-    "date": "2026-08-12",
-    "prose": "8630c2c1dfae7dce",
+    "date": "2026-12-26",
+    "prose": "6f74a4fcaa49a6e6",
     "fields": [
       "setup",
       "play",
@@ -279,12 +286,16 @@
       "background"
     ],
     "sources": [
+      "BVS Solitaire",
       "GameRules.com",
+      "Semicolon Solitaire Rules",
+      "SuitedGames",
+      "Tcl Wiki",
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "65ab315ff08eaae7",
+      "date": "2026-12-26",
+      "prose": "1276d3621b0535cb",
       "fields": [
         "decks",
         "variants[].name",
@@ -298,7 +309,11 @@
         "scoring_table[].note"
       ],
       "sources": [
+        "BVS Solitaire",
+        "GameRules.com",
         "Semicolon Solitaire Rules",
+        "SuitedGames",
+        "Tcl Wiki",
         "Wikipedia"
       ]
     }

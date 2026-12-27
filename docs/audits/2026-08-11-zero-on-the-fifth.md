@@ -6,7 +6,7 @@
 
 ## What was checked
 
-**7 entries, checked 2026-08-11** — as with
+**4 entries, checked 2026-08-11** — as with
 [the earlier record of the same day](2026-08-11-words-not-facts.md), that count
 is the day's rather than this sitting's, because the ledger keys on the date and
 the total has to live in whichever record sorts last. This sitting read **one**
@@ -20,6 +20,15 @@ times more as later sittings the same day added `canfield` and `klondike`, then
 
 `pitch` has since been re-stamped 2026-12-26 and is counted in
 [that day's record](2026-12-26-trick-taking-findings.md), not in this total.
+
+`dou-dizhu` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.
+
+`klondike` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.
+
+`spider` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.
 
 **One audited, one faulty, fifteen wrong or unsupported statements** — the
 worst single entry in the audit so far, and more than twice the batch average.

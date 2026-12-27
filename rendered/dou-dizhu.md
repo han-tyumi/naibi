@@ -47,7 +47,7 @@ The combinations, thirteen of them:
 - Sequence of triplets, each one carrying a pair. Only the triplets need to run consecutively. The pairs must differ from one another and from the triplets, and loose cards and pairs may never be mixed inside one play.
 - Bomb, four of a rank.
 - Rocket, both jokers.
-- Quadplex set: a quad carrying two extras. Either two loose cards, whose ranks must differ from each other, or two pairs, likewise differing. The quad fixes the rank. This is the awkward one, and it is worth reading twice: the only thing a quadplex set can defeat is a weaker quadplex built the same way. It takes down no other combination in the game, and any bomb whatever — the very lowest will do — takes it down.
+- Quadplex set: a quad carrying two extras. Either two loose cards, whose ranks must differ from each other, or two pairs, likewise differing. A two or a joker may go along as a loose card, but never both jokers in one set. The quad fixes the rank. This is the awkward one, and it is worth reading twice: the only thing a quadplex set can defeat is a weaker quadplex built the same way. It takes down no other combination in the game, and any bomb whatever — the very lowest will do — takes it down.
 
 ![Dou Dizhu card figure](diagrams/dou-dizhu-fig1.svg)
 
@@ -83,6 +83,8 @@ Nothing carries over between hands. Each deal is settled in units and the next a
 **Showing the landlord's three** — The older practice was for the landlord to pick the three face-down cards up privately, so nobody else ever learned what they were. Turning them face up for everyone to see first has since spread far enough that some accounts simply give it as the rule. It is a real change rather than a courtesy: the peasants learn three of the fifty-four cards and, more usefully, know exactly which cards the landlord did not have when they bid.
 
 **Choosing who opens the auction** — The face-up card buried in the stack is one way of picking the first bidder and not the only one. One house rule gives the opening bid to whoever holds the three of hearts, falling to the four of hearts if nobody has it, and so on upwards. Others simply rotate the privilege one seat per deal in the direction of play, which is the tidiest arrangement for a long session. Online rooms generally just pick somebody at random. It matters more than it sounds, since bidding first means bidding with the least information.
+
+**Wild cards (laizi)** — One account describes a form where, once the landlord is settled, one rank is chosen at random, and its four cards can each stand in for any card other than a joker. It also reports games with two wild ranks, the first drawn before the auction and the second afterwards, without saying exactly when. It does not say how a bomb completed with wild cards ranks against a natural one, so before playing agree on that, and on the timing of the second draw.
 
 ## Background
 

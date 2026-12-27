@@ -77,7 +77,7 @@
   "variants": [
     {
       "name": "Special-card eights",
-      "description": "The house-rule package that most tables end up adopting, and the one that commercial versions were built from. A two costs whoever follows their turn and two cards off the stock, unless they hold a two to lay on top of it, in which case the penalty stacks and passes along. A queen skips the next player. An ace turns the direction of play around, which in a two-handed game amounts to a skip. A jack is sometimes used as a second skip. The eight stays wild through all of this. Once you have these on the table you are effectively playing Uno with a standard pack, which is roughly how Uno came about: it was designed in 1971 by an Ohio barber named Merle Robbins after arguments about exactly these kinds of Crazy Eights house rules."
+      "description": "The house-rule package that most tables end up adopting, and the one that commercial versions were built from. A two costs whoever follows their turn and two cards off the stock, unless they hold a two to lay on top of it, in which case the penalty stacks and passes along. A queen skips the next player. An ace turns the direction of play around. What that means with only two players is not a given, since one account gives the ace no effect at all there, so agree on it before you deal. A jack is sometimes used as a second skip. The eight stays wild through all of this. Once you have these on the table you are effectively playing Uno with a standard pack, which is roughly how Uno came about: it was designed in 1971 by an Ohio barber named Merle Robbins after arguments about exactly these kinds of Crazy Eights house rules."
     },
     {
       "name": "Mau-Mau",
@@ -89,7 +89,7 @@
     },
     {
       "name": "Crazy Eights Countdown",
-      "description": "Each player carries a personal countdown number and everybody starts on eight. The rank matching your current number is your own private wild card, so at the start the eight is wild for all. What moves you down the countdown is winning a hand, not playing the wild card: shed your last card and your number drops by one, so the seven becomes your wild card for the next deal, then the six, and so on. The first player to get their number below one wins the session outright and no points need to be counted. Extra powers are usually layered on top: a jack skips the next player, a two forces a draw of two, and the queen of spades forces a draw of five."
+      "description": "Each player carries a personal countdown number and everybody starts on eight. Your number sets two things: how many cards you are dealt, eight to begin with, and which rank is your own private wild card. What moves you down the countdown is emptying your hand, not playing the wild card: each time you do, your number drops by one, so your next hand is seven cards with sevens wild for you, then six, and so on. One account never pauses play, dealing the smaller hand to whoever went out while the others keep the cards they hold; another deals everybody a fresh round. Agree which. The first player to get their number below one wins the session outright and no points need to be counted. Extra powers are usually layered on top: a jack skips the next player, a two forces a draw of two, and the queen of spades forces a draw of five."
     },
     {
       "name": "Draw-one Eights",
@@ -132,8 +132,8 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "7e0a055dcbd32bfd",
+      "date": "2026-12-26",
+      "prose": "4d63241b07446c36",
       "fields": [
         "decks",
         "variants[].name",
@@ -147,6 +147,7 @@
         "scoring_table[].note"
       ],
       "sources": [
+        "Bicycle Cards",
         "Pagat",
         "Wikipedia"
       ]

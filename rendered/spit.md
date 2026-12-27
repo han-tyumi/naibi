@@ -67,9 +67,11 @@ If you would rather not play to a finish, agree on a fixed number of rounds and 
 
 **Shorter and longer rows** — Some play with four stock piles rather than five, holding one, two, three and four cards. Others keep five piles but deal eleven cards into the middle one and a single card into each of the other four. Both change how quickly a row can be cleared and how much of your holding is buried where you cannot reach it, and either can be combined with the rule that cards played to a centre pile must alternate in colour — which makes the game considerably harder.
 
+**Two packs, four-card rows** — Bicycle's Spit gives each player a whole pack. Lay the top four cards of yours face up in a row and hold the rest as your stock. To start, and again whenever neither player can move, each of you takes the top card of your stock and puts it in the middle. Play from your row one up or one down, with the ace high or low, using one hand and moving one card at a time, and replace each card from your stock as you go, never showing more than four. There is no slapping and no dealing of further rounds: the first to get rid of everything wins. A player whose stock runs out plays on from the row alone, and if both stocks are gone and neither can move, whoever has fewer cards left is the winner.
+
 **Tags:** beginner-friendly, classic, family-friendly, quick, reflex, speed, two-player
 
-*Rules checked against: Pagat, Wikipedia, Official Game Rules, Gamerules.com, Card Game Wiki, Game On Family.*
+*Rules checked against: Pagat, Wikipedia, Official Game Rules, Gamerules.com, Card Game Wiki, Game On Family, Bicycle Cards.*
 
 ---
 

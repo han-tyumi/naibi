@@ -55,13 +55,13 @@ A full round is nine deals, one per hole, with the strokes added up, and two rou
 
 **Black Hole** — David Parlett's rework. Deal 17 fans of three cards around the ace of spades, which sits alone in the centre as the only foundation. Build up or down on it with wraparound, taking the exposed card of any fan, and there is no stock at all. Everything is visible from the start, so it plays as a puzzle rather than a gamble, and the great majority of deals are solvable.
 
-**All in a Row** — Also by Parlett. The whole deck is dealt into 13 overlapping fans of four cards in a single row, with no stock and no starting foundation card. The first card you take becomes the base of the waste and you build up or down with wraparound from there, aiming to absorb all 52 cards.
+**All in a Row** — A game Henry Preble published in 1909, and probably invented. In the one-pile form the whole deck is dealt into 13 overlapping fans of four cards, with no stock and no starting card: take any exposed card to begin a single pile, then build up or down on it with wraparound, aiming to absorb all 52. PySol calls that a misreading of the rules. In the original, cards go from the fans into a separate row that is built up by rank, suit ignored, with the ace following the king. Once the row holds at least two in sequence, that run can go off to the foundation; a lone card has to stay put. You then start a fresh run with whichever exposed card you like, carrying on until the deck is cleared.
 
 **Double Golf** — Two shuffled decks, 104 cards, dealt into a wider tableau. No layout is standard across sources, so fix one before you deal: eight columns of eight uses 64 cards and leaves 40 in the stock, which keeps the ratio of tableau to stock close to the single-deck game. Everything else, including scoring one stroke per card stranded in the columns, is unchanged. Duplicated ranks give more branching options, but the larger layout means a single dead run can still leave a heavy score.
 
 **Tags:** beginner-friendly, classic, luck, quick, solo, strategy
 
-*Rules checked against: Wikipedia, GameRules.com, Solitaire Central Rulebook, Solitaire Laboratory, Wikibooks Solitaire card games, Parlett Games, Bicycle Cards.*
+*Rules checked against: Wikipedia, GameRules.com, Solitaire Central Rulebook, Solitaire Laboratory, Wikibooks Solitaire card games, Parlett Games, Bicycle Cards, PySolFC.*
 
 ---
 

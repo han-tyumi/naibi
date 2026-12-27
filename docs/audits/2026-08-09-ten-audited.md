@@ -7,7 +7,7 @@
 ## What was checked
 
 
-**7 entries, checked 2026-08-09**, in four groups. The first six are `mus`,
+**6 entries, checked 2026-08-09**, in four groups. The first six are `mus`,
 `briscola`, `big-two`, `casino`, `seven-card-stud` and `truco`, the six densest
 survivors of the 2026-08-01 group, read against pagat and Wikipedia with the fetched text open. **Six
 audited, six faulty, fifty-seven wrong or unsupported statements.** No entry in
@@ -18,6 +18,9 @@ this batch came back clean, and the reason is visible in what the errors were.
 
 `truco` has since been re-stamped 2026-12-26 and is counted in
 [that day's record](2026-12-26-poker-casino-and-bluffing-findings.md), not in this total.
+
+`big-two` has since been re-stamped 2026-12-26 and is counted in
+[that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.
 
 Nothing arithmetic failed. Every stone value in mus, every card point in
 briscola, every penalty tier in Big Two, the eleven casino points, the whole
