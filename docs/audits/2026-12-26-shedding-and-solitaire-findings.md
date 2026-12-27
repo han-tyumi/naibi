@@ -6,10 +6,11 @@
 
 ## What was checked
 
-**35 entries, checked 2026-12-26** — the day's total across all five records of
+**45 entries, checked 2026-12-26** — the day's total across all six records of
 the date, not this sitting's. The others are in the
 [poker, casino and bluffing record](2026-12-26-poker-casino-and-bluffing-findings.md), the
 [rummy and matching record](2026-12-26-rummy-and-matching-findings.md), the
+[thirty-one findings record](2026-12-26-thirty-one-findings.md), the
 [trick-taking record](2026-12-26-trick-taking-findings.md) and the
 [trump game record](2026-12-26-trump-game-findings.md).
 This sitting re-stamped eleven: `beggar-my-neighbour`, `big-two`, `dou-dizhu`,

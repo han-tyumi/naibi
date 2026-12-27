@@ -1,10 +1,11 @@
 # 2026-12-26 — Trick-taking entries: 21 reported rules findings
 
-**35 entries, checked 2026-12-26** — the day's total across all five records of
+**45 entries, checked 2026-12-26** — the day's total across all six records of
 the date, not this sitting's. The others are in the
 [shedding and solitaire record](2026-12-26-shedding-and-solitaire-findings.md), the
 [poker, casino and bluffing record](2026-12-26-poker-casino-and-bluffing-findings.md), the
-[rummy and matching record](2026-12-26-rummy-and-matching-findings.md) and the
+[rummy and matching record](2026-12-26-rummy-and-matching-findings.md), the
+[thirty-one findings record](2026-12-26-thirty-one-findings.md) and the
 [trump game record](2026-12-26-trump-game-findings.md).
 This sitting re-stamped six: `briscola`, `sueca`, `twenty-nine`,
 `pitch`, `hearts` and `spades`. A seventh, `oh-hell`, had findings in its variants

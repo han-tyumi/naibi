@@ -21,7 +21,7 @@ sampled and not grepped — 189,594 characters. What follows is the census.
 
 ## What the read found that the scan did not
 
-The floor was 12 variants across 10 entries. **The census is 15 across 13**, and
+The floor was 12 variants across 10 entries. **The census was 15 across 13**, and
 the three additions are the interesting part, because each is a different way for
 a pattern to be wrong.
 
@@ -49,9 +49,11 @@ the variant, and the difference cost two rows.
 
 ## The census
 
-The table also carries three rows that came from checking entries against their
-sources after the read, which raises its total from 15 across 13 to 18 across 16:
-`hearts`' Cancellation Hearts, `spades`' Six-handed and `sueca`'s Sueca Italiana.
+Since the read, the two-handed forms of `five-hundred` and `sheepshead` have
+been written, `sheepshead`'s larger tables have a variant of their own, and
+`gin-rummy`'s four-handed game is recorded as wanting a second pack. Checking
+entries against their sources added `hearts`' Cancellation Hearts, `spades`'
+Six-handed and `sueca`'s Sueca Italiana. That makes 20 rows across 16 entries.
 
 Every variant whose stated count falls outside its entry's `players` range.
 Variants seating a count *inside* the range are not listed: `big-two`'s
@@ -74,11 +76,13 @@ covered by the main range and need no facet.
 | `conquian` | 2-2 | Three or four players | 3-4 | up | blocked |
 | `conquian` | 2-2 | Panguingue | 4-8 | up | blocked, wants 8 packs |
 | `five-hundred` | 3-5 | Six-handed | 6 | up | blocked, wants 2 packs |
-| `gin-rummy` | 2-2 | Three- and four-handed gin | 3-4 | up | blocked |
+| `gin-rummy` | 2-2 | Three- and four-handed gin | 3-4 | up | blocked, wants 2 packs |
 | `hearts` | 3-6 | Cancellation Hearts | 5-11, sources differ | up | blocked, wants 2 packs |
+| `five-hundred` | 3-5 | Two-handed | 2 | down | **carried** |
 | `klondike` | 1-1 | Double Klondike | 2 | up | blocked, wants 2 packs |
 | `mus` | 4-4 | Three, five and six players | 3, 5, 6 | both | blocked, and see below |
-| `sheepshead` | 3-5 | Three-handed and four-handed | 6-8 | up | blocked |
+| `sheepshead` | 3-5 | Six, seven and eight-handed | 6-8 | up | blocked |
+| `sheepshead` | 3-5 | Two-handed | 2 | down | **carried** |
 | `snap` | 2-6 | Menagerie | 4-8 | up | blocked |
 | `spades` | 2-4 | Six-handed Spades | 6 | up | blocked, wants 2 packs |
 | `sueca` | 4-4 | Sueca Italiana | 4-6, sources differ | up | blocked above 4 |
@@ -106,21 +110,21 @@ its variant did not exist at the time.
 
 ## Two things the census establishes that the design could not
 
-### Seven of the thirteen upward cases need no extra decks at all
+### Six of the thirteen upward cases need no extra decks at all
 
 This is the measurement the open question was missing. Splitting the blocked
 upward rows by what they actually require:
 
-- **Want more packs — 6:** `conquian`'s Panguingue (eight 40-card packs),
+- **Want more packs — 7:** `conquian`'s Panguingue (eight 40-card packs),
   `five-hundred`'s Six-handed (a second pack, or a purpose-made 63-card one),
   `tien-len`'s five-to-eight (two packs), `klondike`'s two-player race (two), `hearts`' Cancellation Hearts (two),
-  `spades`' Six-handed (two).
-- **Want nothing extra — 7:** `conquian`'s three or four players, `gin-rummy`'s
-  three- and four-handed, `mus`'s five and six, `sheepshead`'s six to eight,
+  `spades`' Six-handed (two),
+  `gin-rummy`'s three- and four-handed (two).
+- **Want nothing extra — 6:** `conquian`'s three or four players, `mus`'s five and six, `sheepshead`'s six to eight,
   `snap`'s Menagerie, `whist`'s Knock-Out, `sueca`'s Italiana. Every one of these is the same single
   pack the entry already calls for.
 
-The design's **rule 3 as written** grants exactly these seven a clear path:
+The design's **rule 3 as written** grants exactly these six a clear path:
 
 > If the range extends past the main `max`, the entry must either carry
 > `decks_by_players` covering that count, **or need no more decks than it already
@@ -130,14 +134,14 @@ The design's **rule 3 as written** grants exactly these seven a clear path:
 `decks_by_players` key strictly past `players.max`, whatever the variant needs,
 so a one-pack game extending from 6 to 8 is refused as firmly as one wanting
 eight packs. That is faithful to the *decision* — option 3, ship seats-fewer only
-— and not to the rule the design states. **Closing that gap alone unblocks seven of
+— and not to the rule the design states. **Closing that gap alone unblocks six of
 the thirteen, and touches neither of the two contested options**: the step-map
 invariant stays exactly as it is, and no deck requirement moves onto a variant.
-The remaining six are the ones the real argument is about.
+The remaining seven are the ones the real argument is about.
 
 This is left as a decision rather than done here, because the design is explicit
 that the choice among its three options belongs to a person. What has changed is
-that the choice now has a denominator: it is six cases, not thirteen.
+that the choice now has a denominator: it is seven cases, not thirteen.
 
 ### A range is contiguous and at least one real variant is not
 

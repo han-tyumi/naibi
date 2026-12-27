@@ -149,7 +149,7 @@
       ]
     }
   ],
-  "goal_and_scoring": "Count the card points your side took. The picker and partner need 61 of the 120 and the other three need 60, so a sixty-all split is a defensive win. Two further lines matter: holding the other side under 30 is schneider and pays double, and taking every trick pays triple. Because the winning line sits at 61 rather than 60, the schneider line is 31 for the picking side and 30 for the defenders — the picker is schneidered on 30 and safe on 31.\n\nWhat gets written down is a game point per player, plus and minus, adding to zero. One figure drives all of it, and it belongs to the picker, who chose the hand: 2 for a win, 4 for a win that schneiders the defence, 6 for taking every trick, and the same three numbers negative for the matching failures. The partner takes half of whatever the picker takes, and each of the three defenders pays half of it — which is what makes the columns cancel. The table has the six rows. They are the five-handed schedule, and other table sizes score differently, so a three- or four-handed game has to settle its own before the first deal.\n\nA picker playing alone doubles their own figure, so those six become 4, 8 and 12 and the same three negatives. Each defender still wins or loses 1, 2 or 3 as before — there are simply four of them now instead of three, which is what keeps the columns adding to zero.\n\nTwo things about the losing rows are worth settling before you deal. Most tables, and by one account almost every tournament, play double on the bump, which doubles every losing row: a plain loss then costs the picker 4 and the partner 2 and pays each defender 2. It exists to make people think before picking. And where the picking side takes no trick whatever, some tables charge the entire penalty to the picker and let the partner off — minus 9 to the picker, nothing to the partner, plus 3 to each of the other three — rather than splitting it two to one. Sources differ on which of those is standard, so it is a table rule rather than a fact about the game.\n\nThere is no target score. Play an agreed number of hands, or an agreed length of evening, and the highest running total wins. Where the game is played for money, one game point is one agreed unit.",
+  "goal_and_scoring": "Count the card points your side took. The picker and partner need 61 of the 120 and the other three need 60, so a sixty-all split is a defensive win. Two further lines matter: holding the other side under 30 is schneider and pays double, and taking every trick pays triple. Because the winning line sits at 61 rather than 60, the schneider line is 31 for the picking side and 30 for the defenders — the picker is schneidered on 30 and safe on 31.\n\nWhat gets written down is a game point per player, plus and minus, adding to zero. One figure drives all of it, and it belongs to the picker, who chose the hand: 2 for a win, 4 for a win that schneiders the defence, 6 for taking every trick, and the same three numbers negative for the matching failures. The partner takes half of whatever the picker takes, and each of the three defenders pays half of it — which is what makes the columns cancel. The table has the six rows. They are the five-handed schedule. Pagat also gives one scheme that serves any size of table: when the picker wins, each loser pays 1, or 2 if schneidered, or 3 if they took no trick, and when the picker loses, the defenders collect twice as much by the same thresholds. It charges for a failed pick more heavily than the table here does without double on the bump, so agree which you are using.\n\nA picker playing alone doubles their own figure, so those six become 4, 8 and 12 and the same three negatives. Each defender still wins or loses 1, 2 or 3 as before — there are simply four of them now instead of three, which is what keeps the columns adding to zero.\n\nTwo things about the losing rows are worth settling before you deal. Most tables, and by one account almost every tournament, play double on the bump, which doubles every losing row: a plain loss then costs the picker 4 and the partner 2 and pays each defender 2. It exists to make people think before picking. And where the picking side takes no trick whatever, some tables charge the entire penalty to the picker and let the partner off — minus 9 to the picker, nothing to the partner, plus 3 to each of the other three — rather than splitting it two to one. Sources differ on which of those is standard, so it is a table rule rather than a fact about the game.\n\nThere is no target score. Play an agreed number of hands, or an agreed length of evening, and the highest running total wins. Where the game is played for money, one game point is one agreed unit.",
   "deal": [
     {
       "players": 3,
@@ -234,7 +234,19 @@
     },
     {
       "name": "Three-handed and four-handed",
-      "description": "Three-handed is a real game rather than a fallback, with its own long-running tournament: ten cards each, two in the blind, and the picker against the other two with no partner to find and a scoring schedule of its own to agree. Only three cards land on a trick, which lifts the fail aces a long way — one stands a real chance of taking a trick on its own — and makes how many trumps you hold matter nearly as much as which ones. Four-handed usually deals seven each with four in the blind, which means the picker buries four and, with that much hidden, commonly plays alone; some tables allow a partner and some do not. Six, seven and eight-handed forms exist too, generally by shrinking the hands and adding partners."
+      "description": "Three-handed is a real game rather than a fallback, with its own long-running tournament: ten cards each, two in the blind, and the picker against the other two with no partner to find. Pagat's any-size scoring, given above, covers it. Only three cards land on a trick, which lifts the fail aces a long way — one stands a real chance of taking a trick on its own — and makes how many trumps you hold matter nearly as much as which ones. Four-handed usually deals seven each with four in the blind, which means the picker buries four and, with that much hidden, commonly plays alone; some tables allow a partner and some do not."
+    },
+    {
+      "name": "Six, seven and eight-handed",
+      "description": "The same thirty-two cards, ranks and card points, with smaller hands. The jack of diamonds picks out a partner at six and seven.\n\n- Six: five cards each and two in the blind. Whoever was dealt the jack of diamonds plays alongside the picker. Pagat adds a second partner, the player at the picker's right, for three against three; if the picker or that player holds the jack it is two against four. Wikipedia's simplest form is two against four, and lets a picker who finds the jack in the blind call a higher one.\n- Seven: four cards each and four in the blind. In the simpler form the picker takes all four, buries four and plays with whoever holds the jack of diamonds. Pagat instead has the picker take two and roll a die to choose a second partner, counting clockwise, who takes the other two; each of them buries two. If the picker or that partner holds the jack, it is two against five.\n- Eight: four cards each and no blind, so nobody picks. The holders of the two black queens are partners, or in another form the first two players to play a queen. That pair scores as picker and partner. Neither account says what happens if one player is dealt both black queens, so settle it first."
+    },
+    {
+      "name": "Two-handed",
+      "players": {
+        "min": 2,
+        "max": 2
+      },
+      "description": "There is no blind and no partner, and each player gets sixteen cards: four held in the hand, and four piles on the table, each two cards face down with one face up on top. The player who did not deal leads. A trick is one card from each, played from the hand or from the top of a pile, under the usual rules for following suit. When a face-up card has been used, turn over the one beneath it after the trick. The winner leads again, and 61 card points wins. Wikipedia records other layouts, with eight in hand and four piles of two, or every card on the table in piles of two. The accounts set out no scoring and do not settle a 60-60 split, so agree both."
     },
     {
       "name": "Leasters",
@@ -264,8 +276,8 @@
     "Sheepshead.org"
   ],
   "checked": {
-    "date": "2026-08-07",
-    "prose": "03bf356048185f2f",
+    "date": "2026-12-26",
+    "prose": "d7c4d15b8306d2f9",
     "fields": [
       "setup",
       "play",
@@ -278,8 +290,8 @@
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "efc0b19646d0ca7a",
+      "date": "2026-12-26",
+      "prose": "63c6577da0c4b669",
       "fields": [
         "decks",
         "variants[].name",

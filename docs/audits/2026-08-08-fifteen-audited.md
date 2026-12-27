@@ -7,7 +7,7 @@
 ## What was checked
 
 
-**3 entries, checked 2026-08-08**, in six groups. The first is `sueca`, opened
+**2 entries, checked 2026-08-08**, in six groups. The first is `sueca`, opened
 for one reason and rewritten for four. The reason was a corpus-internal duplicate: its sentence for what wins
 a trick stood one article away from `euchre`'s, twenty words identical. Nothing
 here checks for that. `npm run originality` compares an entry against its

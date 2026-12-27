@@ -17,7 +17,7 @@ Build the pack from two ordinary decks. Take A, K, Q, J, 10 and 9 of each suit o
 
 The rules below are the tournament rules of the Deutscher Doppelkopf-Verband, which is the one published standard the game has. Informal play is another matter — the association was founded in 1982 precisely because the game was played to very different rules from one region to the next, and it changed the kitchen table hardly at all, so a table you have not sat at before will have house rules. Ask before the first deal; the commonest additions are in the variants below.
 
-Deal twelve cards to each player in four rounds of three, starting to the dealer's left and going clockwise. Nothing is left over. The deal moves one seat left each hand. Five may sit down, in which case the dealer takes no cards and no score that hand, so a fifth player costs everyone one hand in five rather than a seat.
+Deal twelve cards to each player in four rounds of three, starting to the dealer's left and going clockwise. Nothing is left over. The deal moves one seat left each hand. Five may sit down, in which case the dealer takes no cards and no score that hand, so a fifth player costs everyone one hand in five rather than a seat. The association's rules also provide for tables of six or seven, with the extra players sitting out; four is still all that ever plays a hand.
 
 Card values are the ones Skat uses: an ace is 11, a ten is 10, a king 4, a queen 3, a jack 2, and the nines count nothing. Sixty points sit in each suit and 240 in the pack, and the whole game is a fight over the halfway line.
 
@@ -49,7 +49,11 @@ Announcements. These raise what the hand pays and are the only sanctioned way to
 - No 30, with at least eight.
 - Schwarz, meaning they will not take a single trick, with at least seven.
 
-None of these may be said before your side has said Re or Kontra, so the ladder is climbed in order or not at all. After a marriage the clock starts late: nothing may be announced until the clarifying trick is finished, since until then nobody knows who they are playing with.
+Each of these builds on Re or Kontra, but the steps need not be said one at a time. A player may jump straight to a higher one if every step passed over, Re or Kontra included, could still be said at that moment, and all of them then count. A deadline once missed cannot be made up by jumping past it.
+
+Answering is allowed later than speaking first. When one side has made an announcement, the other may reply with its own Re or Kontra while holding one card fewer than that announcement required: after Re, for instance, Kontra can still be said with ten cards. A reply made that late opens nothing higher to the replying side unless it would also have been in time as a first announcement.
+
+After a marriage, nothing may be announced until the clarifying trick is finished, since until then nobody knows who they are playing with. In the tournament rules the card requirements then move with it: unchanged if the first trick clarified, one card lower if the second did, two lower if the third. Wikipedia reports that many tables keep the ordinary deadlines instead.
 
 ![Doppelkopf card figure](diagrams/doppelkopf-fig1.svg)
 
@@ -57,7 +61,7 @@ None of these may be said before your side has said Re or Kontra, so the ladder 
 
 ## Goal & scoring
 
-Count the card points in your side's tricks. Re has to reach 121 of the 240 and Kontra needs only 120, since a tie in cards goes to the defenders. Announcing changes those numbers. Say Kontra and your own bar rises to 121. And every negative announcement replaces your bar with the one you promised — 151 for no 90, 181 for no 60, 211 for no 30, and every trick for schwarz — so a side that said no 60 loses the hand at 180, however comfortable 180 sounds.
+Count the card points in your side's tricks. Re has to reach 121 of the 240 and Kontra needs only 120, since a tie in cards goes to the defenders. Announcing changes those numbers. If Kontra is said and Re is not, Kontra needs 121 and Re only 120. Once both have been said, the bars are the usual 121 for Re and 120 for Kontra. And every negative announcement replaces your bar with the one you promised — 151 for no 90, 181 for no 60, 211 for no 30, and every trick for schwarz — so a side that said no 60 loses the hand at 180, however comfortable 180 sounds. When both sides have made such a promise and both fall short, nobody wins: there is no point for the game, for Re or Kontra or for the announcements themselves, and only the points for thresholds, for getting past the other side's announcements and the special points are scored.
 
 What gets written down is a single figure per deal, plus for the winners and minus for the losers, so the four columns always add to nothing. The figure is built by adding a point for each thing that actually happened, and almost everything counts once: the win itself, every thirty-point threshold the losers fell under, a clean sweep of the tricks, each negative announcement anybody made, and each of those the winners went on to play through anyway. Re and Kontra are the exception at two points each, and they count for whichever side ends up collecting rather than for whoever said them. The table has the full list.
 
@@ -92,7 +96,7 @@ There is no target score in the rules. A session is an agreed number of deals, u
 
 **Poverty (Armut)** — The best known of the additions the tournament rules leave out, and worth having. A player dealt three trumps or fewer may reserve and declare poverty, then push three cards face down across the table, which must include every trump they hold. Going clockwise, each of the others may take the three cards unseen and return any three in exchange; whoever accepts becomes the partner for the hand and the two of them are Re. Turned down all round, the deal is annulled and the same dealer deals again. It is a better contract than it looks, because the pauper can now throw high cards onto tricks the partner is already winning.
 
-**Without nines** — Throw all eight nines out and play a forty-card pack, ten cards each. Called scharfer Doppelkopf, sharp Doppelkopf, and popular enough in casual play to be worth asking about before you sit down. Every hand is stronger, the dead cards are gone, and the balance tips further toward the trumps, which go from 26 of the 48 to 24 of the 40. Everything else is unchanged.
+**Without nines** — Throw all eight nines out and play a forty-card pack, ten cards each, dealt three, four and three. Every announcement deadline falls by two cards, so Re or Kontra needs nine in hand and each later step one fewer again. Called scharfer Doppelkopf, sharp Doppelkopf, and popular enough in casual play to be worth asking about before you sit down. Every hand is stronger, the dead cards are gone, and the balance tips further toward the trumps, which go from 26 of the 48 to 24 of the 40.
 
 **The second Dulle wins** — Some tables reverse the tie rule for the tens of hearts alone, so that when both fall on one trick the second beats the first. It looks like a footnote and is not: holding the Dulle is no longer a safe way to take a trick you must have, and the standard trick of leading one at a marriage in order to be adopted stops working. A common refinement plays it the ordinary way round on the last trick only.
 
@@ -108,7 +112,7 @@ Until the 1980s there was no such thing as the rules of Doppelkopf, only the rul
 
 **Tags:** classic, counting, long-game, partnership, strategy
 
-*Rules checked against: Pagat, Wikipedia, Deutscher Doppelkopf-Verband.*
+*Rules checked against: Pagat, Wikipedia, German Wikipedia, Deutscher Doppelkopf-Verband.*
 
 ---
 

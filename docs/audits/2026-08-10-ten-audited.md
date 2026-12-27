@@ -6,7 +6,7 @@
 
 ## What was checked
 
-**9 entries, checked 2026-08-10**, in two sittings on the same day, and with
+**8 entries, checked 2026-08-10**, in two sittings on the same day, and with
 them the 2026-08-01 group is finished: no entry in the corpus rests on that
 pass any longer. **Ten audited, ten faulty, a hundred and forty-three wrong or
 unsupported statements between them.** Not one arithmetic error in either

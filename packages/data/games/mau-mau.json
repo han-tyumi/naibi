@@ -92,7 +92,7 @@
   "variants": [
     {
       "name": "Neuner",
-      "description": "The Austrian and Bavarian form, whose name simply means \"nines\". A joker joins the 32-card pack and the nines are the wild cards that let you call a suit. Everything else runs much as usual, but moving that job onto a rank which otherwise has none, and adding a joker on top of it, changes the feel of a hand considerably: there is more wild in the deck than most players are used to."
+      "description": "The Austrian and Bavarian form, whose name simply means \"nines\". A joker joins the 32-card pack and the nines are wild cards, so a nine takes over the job of letting you call a suit. The accounts stop there: they do not say what the joker does, or whether the jack goes back to being an ordinary card. Settle both before the first deal."
     },
     {
       "name": "Tschau Sepp",
@@ -126,6 +126,7 @@
   "sources_consulted": [
     "Pagat",
     "Wikipedia",
+    "German Wikipedia",
     "Game Rules",
     "Official Game Rules",
     "Gambiter",
@@ -134,7 +135,7 @@
     "Palace of Cards"
   ],
   "checked": {
-    "date": "2026-08-11",
+    "date": "2026-12-26",
     "prose": "dd7f9b5ac4767e13",
     "fields": [
       "setup",
@@ -144,11 +145,12 @@
     ],
     "sources": [
       "Game Rules",
+      "German Wikipedia",
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "e3bb698a4128212b",
+      "date": "2026-12-26",
+      "prose": "f9fa9d512d323cbe",
       "fields": [
         "decks",
         "variants[].name",
@@ -163,6 +165,7 @@
       ],
       "sources": [
         "Game Rules",
+        "German Wikipedia",
         "Wikipedia"
       ]
     }

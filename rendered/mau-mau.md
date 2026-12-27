@@ -70,7 +70,7 @@ Once somebody crosses the line, play the deal in progress out to its end rather 
 
 ## Variants
 
-**Neuner** — The Austrian and Bavarian form, whose name simply means "nines". A joker joins the 32-card pack and the nines are the wild cards that let you call a suit. Everything else runs much as usual, but moving that job onto a rank which otherwise has none, and adding a joker on top of it, changes the feel of a hand considerably: there is more wild in the deck than most players are used to.
+**Neuner** — The Austrian and Bavarian form, whose name simply means "nines". A joker joins the 32-card pack and the nines are wild cards, so a nine takes over the job of letting you call a suit. The accounts stop there: they do not say what the joker does, or whether the jack goes back to being an ordinary card. Settle both before the first deal.
 
 **Tschau Sepp** — The Swiss version, played with a 36-card pack and on record since the early 1960s. Its name is its call: where a German table shouts "Mau-Mau" on going out, a Swiss one shouts "Tschau Sepp". Counting up the points left in the losers' hands, which many German tables never bother with, is particularly associated with the Swiss game.
 
@@ -86,7 +86,7 @@ Mau-Mau is the traditional German shedding game that the modern commercial match
 
 **Tags:** beginner-friendly, classic, family-friendly, kids, luck, quick, travel, two-player
 
-*Rules checked against: Pagat, Wikipedia, Game Rules, Official Game Rules, Gambiter, CardgamesHub, German Culture, Palace of Cards.*
+*Rules checked against: Pagat, Wikipedia, German Wikipedia, Game Rules, Official Game Rules, Gambiter, CardgamesHub, German Culture, Palace of Cards.*
 
 ---
 

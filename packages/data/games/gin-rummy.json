@@ -17,7 +17,7 @@
     "special_deck": null,
     "other": []
   },
-  "setup": "Gin Rummy is a two-handed game using a full 52-card pack with the jokers taken out. Pick the first dealer by drawing from the shuffled pack: low card deals. After that whoever lost the previous hand deals, though plenty of tables hand it to the winner instead, so agree which before you start.\n\nThe dealer shuffles, the opponent cuts, and ten cards go to each player one at a time, non-dealer first. Put the rest of the pack face down in the middle as the stock and turn its top card face up next to it. That upcard is the whole discard pile for now, and it leaves 31 cards in the stock.\n\nRanks run from ace low up to king, and they do not wrap. A-2-3 is a legal sequence; Q-K-A is not. For counting, an ace is 1 point, a numbered card is worth its number, and each jack, queen and king is 10. Keep your hand hidden. Nothing goes on the table until somebody ends the hand.",
+  "setup": "Gin Rummy is a two-handed game using a full 52-card pack with the jokers taken out. Pick the first dealer by drawing from the shuffled pack: low card deals. After that whoever lost the previous hand deals, though plenty of tables hand it to the winner instead, so agree which before you start.\n\nAfter the shuffle and the opponent's cut, deal singly, starting with the non-dealer, until both hold ten. Put the rest of the pack face down in the middle as the stock and turn its top card face up next to it. That upcard is the whole discard pile for now, and it leaves 31 cards in the stock.\n\nRanks run from ace low up to king, and they do not wrap. A-2-3 is a legal sequence; Q-K-A is not. For counting, an ace is 1 point, a numbered card is worth its number, and each jack, queen and king is 10. Keep your hand hidden. Nothing goes on the table until somebody ends the hand.",
   "layout": {
     "rows": [
       [
@@ -118,7 +118,7 @@
       ]
     }
   ],
-  "goal_and_scoring": "Hands are only steps toward the match target, which is 100 points. Longer sessions sometimes set it at 250 or 500; nothing else about the scoring changes.\n\nA knock that survives scores the knocker the difference between the two deadwood counts. Knock with 6 against an opponent left holding 21 and you take 15. If the opponent's count after laying off is lower than yours, or exactly equal to it, they have undercut you: they score the difference plus a 25-point undercut bonus, and an equal count still counts as an undercut, worth the flat 25. Gin scores 25 plus every point of deadwood in the opponent's hand, and it can be neither laid off against nor undercut. Those 25s are the modern figures and not the original ones: the older official values were 20 for gin, 10 for an undercut and 20 a box, and rule sets giving them are still about. Agree which you are using, since it changes what a close hand is worth.\n\nKeep running totals. The game ends as soon as either player's total reaches 100 at the end of a hand. Then add the bonuses: each player scores 25 for every individual hand they won, called a box or line bonus, and whoever reached 100 first adds a 100-point game bonus. If the loser never won a single hand, the winner doubles their entire total, game bonus included, which is known as a shutout, blitz or schneider. The higher total after bonuses wins the match, and the gap between the totals is the margin that gets settled. A dead hand scores nothing and counts as a hand won by neither player, so it earns no box. In the rare case that the two totals finish exactly level, the match goes to whoever crossed 100 first.",
+  "goal_and_scoring": "Hands are only steps toward the match target, which is 100 points. Longer sessions sometimes set it at 250 or 500; nothing else about the scoring changes.\n\nA knock that survives scores the knocker the difference between the two deadwood counts. Knock with 6 against an opponent left holding 21 and you take 15. If the opponent's count after laying off is lower than yours, or exactly equal to it, they have undercut you: they score the difference plus a 25-point undercut bonus, and an equal count still counts as an undercut, worth the flat 25. Gin scores 25 plus every point of deadwood in the opponent's hand, and it can be neither laid off against nor undercut. Those 25s are the modern figures and not the original ones: the older official values were 20 for gin, 10 for an undercut and 20 a box, and rule sets giving them are still about. Agree which you are using, since it changes what a close hand is worth.\n\nKeep running totals. The game ends as soon as either player's total reaches 100 at the end of a hand. Then add the bonuses: each player scores 25 for every individual hand they won, called a box or line bonus, and whoever reached 100 first adds a 100-point game bonus. A winner whose opponent never won a single hand has a shutout, also called a blitz or schneider. The usual reward is a second 100, making the game bonus 200. Some tables double more than that: Pagat reports players who double the winner's entire score, and Wikipedia's version doubles the points for each hand before the line bonus is added. Agree which before you start. The higher total after bonuses wins the match, and the gap between the totals is the margin that gets settled. A dead hand scores nothing and counts as a hand won by neither player, so it earns no box. In the rare case that the two totals finish exactly level, the match goes to whoever crossed 100 first.",
   "scoring_table": [
     {
       "item": "Knock",
@@ -152,8 +152,8 @@
     },
     {
       "item": "Shutout (blitz)",
-      "value": "double total",
-      "note": "if the loser won no hand; game bonus included"
+      "value": "+100",
+      "note": "if the loser won no hand, making the game bonus 200; some tables double the score instead"
     },
     {
       "item": "Match target",
@@ -164,7 +164,7 @@
   "variants": [
     {
       "name": "Oklahoma Gin",
-      "description": "The first upcard fixes the knock limit for the whole deal instead of the standard 10. If it is a 6, nobody may knock with more than 6 points of deadwood; face cards set the limit at 10, so an ordinary deal. Most tables add that an ace as the upcard means only gin ends the hand, and many use a spades-double rule where a spade upcard doubles everything scored that deal. This is the most widely played competitive form of the game."
+      "description": "The first upcard fixes the knock limit for the whole deal instead of the standard 10. If it is a 6, nobody may knock with more than 6 points of deadwood; face cards set the limit at 10, so an ordinary deal. Most tables add that an ace as the upcard means only gin ends the hand, and many use a spades-double rule where a spade upcard doubles everything scored that deal. This is the most widely played competitive form of the game. The match target is generally set at 150 instead of 100."
     },
     {
       "name": "Hollywood Gin",
@@ -180,7 +180,7 @@
     },
     {
       "name": "Three- and four-handed gin",
-      "description": "For three, the usual arrangement is that one player sits out each deal and the two active players use the standard rules, with the winner staying in and the loser swapping out. For four, play as two partnerships: each player faces one opponent in a separate two-handed hand, then the partners' results for that round are combined and only the net difference is entered on the score sheet."
+      "description": "With three, whoever deals gives cards only to the other two, who play the hand between them. The loser of that hand deals the next, so the winner stays in and meets the previous dealer. For four, play as two partnerships: each player faces one opponent in a separate two-handed game, swapping opponents from hand to hand while partners stay the same. Two games running at once need two packs. When both partners win their hands the side scores the two results added together; when each side wins one, the side with the bigger result scores the difference. The partnership target is 125 rather than 100."
     }
   ],
   "difficulty": "easy",
@@ -202,8 +202,8 @@
     "Cool Old Games"
   ],
   "checked": {
-    "date": "2026-08-08",
-    "prose": "9e8f84b7caa52563",
+    "date": "2026-12-26",
+    "prose": "07611a672ef3dd13",
     "fields": [
       "setup",
       "play",
@@ -211,12 +211,13 @@
       "background"
     ],
     "sources": [
+      "Bicycle Cards",
       "Pagat",
       "Wikipedia"
     ],
     "nested": {
-      "date": "2026-09-16",
-      "prose": "c0d405b55132310b",
+      "date": "2026-12-26",
+      "prose": "d4030cc73175e13f",
       "fields": [
         "decks",
         "variants[].name",
@@ -230,6 +231,7 @@
         "scoring_table[].note"
       ],
       "sources": [
+        "Bicycle Cards",
         "Pagat",
         "Wikipedia"
       ]

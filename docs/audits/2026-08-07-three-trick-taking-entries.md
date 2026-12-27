@@ -7,7 +7,7 @@
 ## What was checked
 
 
-**3 entries, checked 2026-08-07**, in two groups. The first two are
+**1 entry, checked 2026-08-07**, in two groups. The first two are
 `three-card-poker` and `caribbean-stud`, re-read after a review of the day's own
 work found three claims in them that
 their sources did not carry. Two were figures: a house edge stated as one number

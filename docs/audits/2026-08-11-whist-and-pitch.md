@@ -6,13 +6,14 @@
 
 ## What was checked
 
-**1 entry, checked 2026-08-11** — `whist` and `pitch`, both read against two
+**0 entries, checked 2026-08-11** — `whist` and `pitch`, both read against two
 sources with the source text open, both previously carrying a 2026-08-03 stamp
 from a pass that compared wording and never checked facts. **Two audited, two
 faulty, twenty-two wrong or unsupported statements between them.**
 
-`pitch` has since been re-stamped 2026-12-26 and is counted in
-[that day's record](2026-12-26-trick-taking-findings.md), not in this total.
+Both have since been re-stamped 2026-12-26: `pitch` is counted in
+[the trick-taking record](2026-12-26-trick-taking-findings.md) and `whist` in
+[the thirty-one findings record](2026-12-26-thirty-one-findings.md).
 
 `dou-dizhu` has since been re-stamped 2026-12-26 and is counted in
 [that day's record](2026-12-26-shedding-and-solitaire-findings.md), not in this total.

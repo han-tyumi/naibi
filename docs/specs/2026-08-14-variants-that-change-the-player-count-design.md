@@ -64,7 +64,7 @@ what one careful pass over the scan output produced; it is a floor, not a census
 > [its own record](2026-08-17-the-variant-player-count-census.md). The floor of 12
 > became 15, and two of the five hits dismissed as false above, `klondike` and
 > `sheepshead`, turn out to carry a real player count further down the same
-> variant. It also measured the open question below: **six of the ten upward cases
+> variant. It also measured the open question below: **six of the thirteen upward cases
 > need no extra packs at all.**
 
 **It runs in both directions**, which is the finding the design rests on. Variants

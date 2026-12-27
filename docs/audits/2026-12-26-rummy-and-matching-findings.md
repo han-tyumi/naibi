@@ -6,7 +6,7 @@
 
 ## What was checked
 
-**35 entries, checked 2026-12-26** — the day's total across all five records of
+**45 entries, checked 2026-12-26** — the day's total across all six records of
 the date. This sitting read seven: `canasta`, `hand-and-foot`,
 `contract-rummy`, `rummy`, `indian-rummy`, `cribbage` and `scopa`, against the
 eighteen findings in

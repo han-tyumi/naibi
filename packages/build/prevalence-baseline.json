@@ -172,7 +172,9 @@
    "bab9cda6be5f976a",
    "c2a38fcfed131bde"
   ],
-  "five-hundred": [],
+  "five-hundred": [
+   "4672897fe0e5826b"
+  ],
   "forty-thieves": [
    "5ecc4fbdab2d3033",
    "9d0c0de259ebec13",
@@ -188,7 +190,8 @@
   ],
   "gin-rummy": [
    "b88e61324efed2e0",
-   "bc1d19b97b56859f"
+   "bc1d19b97b56859f",
+   "c0274b2fbd8e9d84"
   ],
   "go-fish": [
    "1ff8982a58ce460d",
@@ -249,13 +252,14 @@
    "40742469684d4f47"
   ],
   "mau-mau": [
-   "98e06758897cc265",
    "b8867fda9d5876ef",
    "c08a3e0326a39dc7",
    "f0570a187b9ca78a"
   ],
   "mus": [
    "205851361402a602",
+   "21dda9edf708376e",
+   "273bd8b2a2379695",
    "32db1288c11fcc1d",
    "560996dd1a2740f8",
    "6c431b85974ef16e",
@@ -320,6 +324,7 @@
   "president": [
    "2b1b08b8b480738b",
    "2c596ea6d518b0fb",
+   "4007c2513286a363",
    "5638e42b2db1ff3a",
    "5abf997e89709232",
    "7f086764f6f2820a",
@@ -385,8 +390,7 @@
    "a7dd9241fa856134",
    "c1ca399b703d9826",
    "c22cd67b7893b355",
-   "dcc1d5ee826c8fdf",
-   "e59eb13ffa70df11"
+   "dcc1d5ee826c8fdf"
   ],
   "skat": [
    "15702eaf70d4e77e",
