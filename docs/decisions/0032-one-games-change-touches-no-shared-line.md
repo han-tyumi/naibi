@@ -93,10 +93,13 @@ does.
 line of description each.** The first can be computed from the entries. The second
 is now the file names in a folder.
 
-**One conflict is left.** `rendered/index.md` is one table per family with one
-row per game. Two pull requests that change the players, deck, time or difficulty
-of neighbouring games, or that add games at the same spot, still conflict there.
-Removing it would mean giving up the table people browse on GitHub.
+**Two conflicts are left, both between neighbours.** `rendered/index.md` is one
+table per family with one row per game, and `prevalence-baseline.json` is one
+list with a block per game. Two pull requests still conflict there when they
+change index facts (players, deck, time, difficulty) or claims of games that sit
+next to each other, or add games at the same spot. Removing the first would mean
+giving up the table people browse on GitHub; the second could become one file per
+game if it starts to happen.
 
 **Nothing enforces the rule in general.** Tests hold the cases above. A new
 hand-kept total somewhere else would bring the problem back without failing
