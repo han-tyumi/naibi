@@ -134,7 +134,7 @@ test("the index says which records a later one superseded in part", () => {
 
   for (const name of files) {
     const status = /\*\*Status:\*\* .*/.exec(read(name))?.[0] ?? "";
-    const row = index.split("\n").find((line) => line.includes(`](${name}) |`)) ?? "";
+    const row = index.split("\n").find((line) => line.startsWith(`| [${name.slice(0, 4)}](${name}) |`)) ?? "";
     assert.equal(narrowedBy(row), narrowedBy(status), `${name}: the index and the record disagree`);
   }
 });
