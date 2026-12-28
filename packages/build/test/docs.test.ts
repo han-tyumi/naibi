@@ -187,6 +187,21 @@ test("every check records which sources it had, and had at least two", () => {
   );
 });
 
+test("every entry's nested prose has been compared against sources", () => {
+  // The schema leaves `checked.nested` optional and `npm run validate` only
+  // counts the entries that have it, so an entry without one passes both.
+  assert.match(
+    contributing,
+    /\*\*Every entry also carries `checked\.nested`\.\*\*/,
+    "CONTRIBUTING no longer states that every entry carries checked.nested",
+  );
+  assert.deepEqual(
+    games.filter((game) => !game.checked?.nested).map((game) => game.id),
+    [],
+    "entries with no checked.nested record; `npm run originality -- --stamp` writes one",
+  );
+});
+
 test("no check rests on a source record reconstructed after the fact", () => {
   // This used to guard the opposite claim. While 2026-08-01 entries existed,
   // their `checked.sources` was not logged as the check was made -- it was

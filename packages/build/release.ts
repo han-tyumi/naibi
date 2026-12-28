@@ -313,9 +313,9 @@ function main(): void {
   writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + "\n");
   writeFileSync(CHANGELOG, changelog);
 
-  // The release attaches this file, and it is not committed, so it is built here
-  // from the version just written -- which is printed on its cover.
-  run("npm", ["run", "pdf"]);
+  // This also builds the booklet the release attaches. That file is not
+  // committed, and its cover prints the version, so it has to come after the
+  // write above.
   run("npm", ["run", "check"]);
   run("git", ["add", "-A"]);
   run("git", ["commit", "-m", `Release v${version}`]);
