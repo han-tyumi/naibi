@@ -1,6 +1,6 @@
 # 0023. Audit records are a third kind of document, and leave CONTRIBUTING
 
-- **Status:** Accepted
+- **Status:** Accepted; superseded in part by [0032](0032-one-games-change-touches-no-shared-line.md)
 - **Date:** 2026-08-09
 - **Supersedes:** [0009](0009-documentation-structure.md) in part — its two-way
   split by how a document ages still holds; this adds the case it did not cover.

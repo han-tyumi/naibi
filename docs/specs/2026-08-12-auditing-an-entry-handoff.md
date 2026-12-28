@@ -230,28 +230,19 @@ the record as resting on nothing read, and leave the hedge in place — removing
 prevalence marker from an unverified fact just states it flatly, which is worse.
 `tripeaks`'s scoring table and `mau-mau`'s card values are both carried this way.
 
-## The bookkeeping, which is in six places
-
-Miss one and `npm test` fails, usually with a message about counts not summing to
-the corpus.
+## The bookkeeping
 
 1. Each entry's `checked` envelope — the stamp does this.
-2. A new record in `docs/audits/`, named `YYYY-MM-DD-something.md`.
-3. Its row in the `docs/audits/README.md` index table.
-4. The running tally under it — audited, faulty, clean, errors.
-5. The **entry count in the heading of every older record that lost an entry** to
-   this pass, and in `CONTRIBUTING.md`'s standing statement of how many are still
-   unverified.
-6. `npm run build`, because `rendered/`, `site/` and the booklet all have
-   `--check` modes in the gate.
+2. A new record in `docs/audits/`, named `YYYY-MM-DD-something.md` for the date in
+   the stamp. It says `checked YYYY-MM-DD`, names every entry it read in
+   backticks, and states its own
+   `**Audited N, faulty N, clean N, errors N.**` line. Miss an entry and
+   `npm test` names it.
+3. `npm run build`, and commit what changed in `rendered/`.
 
-**Two gotchas in the ledger test.** The heading regex wants no punctuation inside
-the bold: `**11 entries, checked 2026-08-11**`. And it keys a Map by date across
-the records sorted by filename, so **two records sharing one date collide and the
-last one wins** — the day's real total has to go in the record that sorts last,
-and every other record of that date should state the same number and say it is
-the day's rather than the sitting's. A day with several sittings gets messy;
-prefer a fresh date if the calendar has rolled.
+Nothing else moves: not the index, not the tally in it, and not a count in an
+older record. Those are lines every pass would share, and two open pull requests
+that edit one line conflict.
 
 ## Decisions waiting on a person, not on work
 

@@ -40,7 +40,7 @@ in this project's voice, without leaning on the sentences you just read.
    before anything else.
 5. **Judge every finding by eye**, then stamp only what you actually read.
 6. **Delete `.sources/`.**
-7. **Update the counts**, then `npm run build && npm run check`.
+7. **Write the audit record**, then `npm run build && npm run check`.
 
 ## What bites
 
@@ -57,14 +57,10 @@ Each of these cost real time in the first batch.
 - **Do not name another entry without checking it exists.** A variant in
   Caribbean Stud said five-card stud was in this collection. It is not — Seven
   Card Stud is. `ls packages/data/games/` is the whole check.
-- **Counts live in six places and the tests hold all of them**: README's Status
-  line, README's collection blurb, README's family table, the `**N entries,
-  checked DATE**` heading inside the relevant `docs/audits/` record, that pass's row
-  in `docs/audits/README.md`, and CONTRIBUTING's "N of N checks record which sources
-  they had". Adding entries without touching these fails the build, which is the
-  intended behaviour and not a surprise to debug. The ledger heading moved out of
-  CONTRIBUTING on 2026-08-09 — see
-  [0023](../decisions/0023-audit-records-are-a-third-kind-of-document.md).
+- **A stamp needs a record.** `npm test` fails until a file in `docs/audits/` for
+  the entry's `checked` date names it in backticks. There are no counts to update
+  anywhere — see
+  [0032](../decisions/0032-one-games-change-touches-no-shared-line.md).
 - **`.sources/` is other people's copyrighted prose.** Gitignored, and deleted
   when the check is done. Deleting it means the next prose edit needs a re-fetch
   before you can re-stamp, so leave it until the entry is genuinely finished.

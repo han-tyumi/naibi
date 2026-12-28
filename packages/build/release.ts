@@ -313,8 +313,8 @@ function main(): void {
   writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + "\n");
   writeFileSync(CHANGELOG, changelog);
 
-  // The version is printed on the booklet's cover, so a bump makes it stale.
-  // This is the step that was easy to forget and only the gate ever caught.
+  // The release attaches this file, and it is not committed, so it is built here
+  // from the version just written -- which is printed on its cover.
   run("npm", ["run", "pdf"]);
   run("npm", ["run", "check"]);
   run("git", ["add", "-A"]);

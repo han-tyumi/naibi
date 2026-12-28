@@ -310,8 +310,8 @@ const BASELINE_PATH = fileURLToPath(new URL("./prevalence-baseline.json", import
 
 /**
  * The baseline file's own header, exported so a test can hold the committed
- * file to it. This is generated output that is committed, like `rendered/` and
- * `site/`, but it is the only such file with no `--check` -- so a change to
+ * file to it. This is generated output that is committed, like `rendered/`, but
+ * it is the only such file with no `--check` -- so a change to
  * this text would otherwise drift silently and land in the next contributor's
  * diff on top of the one thing they were told to commit.
  */

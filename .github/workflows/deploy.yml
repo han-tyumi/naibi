@@ -98,27 +98,31 @@ jobs:
           ref: ${{ github.event.workflow_run.head_sha || github.sha }}
           path: source
 
-      # main publishes site/ exactly as committed: Validate has already checked
-      # it is up to date against the corpus, so rebuilding here could only
-      # introduce a difference. A branch is built fresh with --preview, because
-      # the committed site/ is the real site and carries the worker.
+      # site/ is not committed, so it is built here, from the commit checked out
+      # above and the lockfile in it. Validate built the same site from the same
+      # commit to go green. A branch is built with --preview instead, because the
+      # real site carries the worker.
       - uses: actions/setup-node@v4
-        if: steps.slot.outputs.preview == 'true'
         with:
           node-version: "22.18"
           cache: npm
           cache-dependency-path: source/package-lock.json
 
+      - name: Install dependencies
+        working-directory: source
+        run: npm ci
+
       - name: Build the preview
         if: steps.slot.outputs.preview == 'true'
         working-directory: source
-        run: |
-          npm ci
-          node packages/web/build-web.ts --preview "$GITHUB_WORKSPACE/built"
+        run: node packages/web/build-web.ts --preview "$GITHUB_WORKSPACE/built"
 
-      - name: Use the committed site
+      - name: Build the site
         if: steps.slot.outputs.preview != 'true'
-        run: cp -r source/site "$GITHUB_WORKSPACE/built"
+        run: |
+          set -euo pipefail
+          (cd source && npm run web)
+          cp -r source/site "$GITHUB_WORKSPACE/built"
 
       - name: Fetch what is currently live
         run: |
@@ -141,11 +145,13 @@ jobs:
           # A preview must never publish an empty root. Composing the site means
           # uploading the whole branch, so the first build to create it -- or any
           # build finding it damaged -- would take the published site down with it
-          # if this did not seed the root first. main's site/ is the gated copy
-          # and main is green, which is the same content a root deploy ships.
+          # if this did not seed the root first. It is built from main, which is
+          # what a root deploy ships, and a build that fails stops here with
+          # nothing published.
           if [ ! -f composed/index.html ]; then
             echo "The root is empty -- seeding it from main."
             git clone --depth 1 --branch main "$REMOTE" seed
+            (cd seed && npm ci && npm run web)
             cp -r seed/site/. composed/
             rm -rf seed
           fi

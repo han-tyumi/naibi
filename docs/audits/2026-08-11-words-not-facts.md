@@ -1,7 +1,6 @@
 # 2026-08-11 — Words, not facts: three more from the group nobody had read for them
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-11
 
 ## What was checked

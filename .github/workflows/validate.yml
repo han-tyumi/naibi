@@ -32,19 +32,13 @@ jobs:
       - name: Check rendered/ is up to date
         run: npm run render -- --check
 
-      # Builds the whole site and compares it against what is committed. site/
-      # is served straight to readers, so a stale copy is the published rules
-      # disagreeing with the source they came from.
-      - name: Check site/ is up to date
-        run: npm run web -- --check
+      # The site and the booklet are not committed, so there is no copy to
+      # compare. What is proved here is that both build: Deploy and Release run
+      # the same commands on the same commit, and only after this went green.
+      - name: Build the site
+        run: npm run web
 
-      # The booklet is gated like rendered/ and site/ now that the font it
-      # embeds a subset of is vendored rather than taken from the system. That
-      # was the input that made an identical corpus compile to different bytes
-      # here than on a developer machine -- see docs/decisions/0013.
-      - name: Check the booklet is up to date
-        run: npm run pdf -- --check
-
+      # Uploaded, so a pull request's booklet can be read before it is merged.
       - name: Build the PDF
         run: npm run pdf -- --output /tmp/naibi.pdf
 

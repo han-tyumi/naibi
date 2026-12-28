@@ -1,7 +1,6 @@
 # 2026-08-10 — Ten audited: the last of the 2026-08-01 group
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-10
 
 ## What was checked

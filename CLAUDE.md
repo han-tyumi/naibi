@@ -10,7 +10,7 @@ source in [`docs/audits/`](docs/audits/README.md). Do not restate any of them he
 
 ## The gate
 
-`npm run check` — validation, `rendered/`, `site/` and booklet freshness,
+`npm run check` — validation, `rendered/` freshness, the site and booklet builds,
 typecheck, tests. It is the whole bar. Node 22.18+ runs the TypeScript directly; there is
 no build step and nothing to compile.
 
@@ -33,8 +33,9 @@ it did not look at. `npm run validate` names how many entries have no originalit
 check; `npm run originality` names the entries it had no source for. A quiet run
 that could mean "clean" or "never ran" must say which.
 
-**Generated output gets a `--check`; a claim gets a test.** `rendered/` and
-`site/` rebuild and diff. When a document asserts something — that the counts
+**Committed output gets a `--check`; a claim gets a test.** `rendered/` rebuilds
+and diffs. The site and the booklet are not committed, so the gate builds them
+instead. When a document asserts something — that the counts
 match the corpus, that nothing is stated twice, that the About page does not
 overclaim — write the test. Prose that claims a property will drift away from it.
 
@@ -49,8 +50,12 @@ push is still not a finished one until you have looked.
 
 ## Things that will bite
 
-- `site/` is the generated site and is **deleted and rewritten** by `npm run web`.
-  Never hand-edit it and never put source material there. Until 2026-08-09 this
+- One game's pull request must not edit a line another game's would: no shared
+  totals, exact game counts or whole-collection builds in a committed file. See
+  [0032](docs/decisions/0032-one-games-change-touches-no-shared-line.md).
+- `site/` is the generated site: gitignored, **deleted and rewritten** by
+  `npm run web`, and built again by Deploy. Never hand-edit it and never put
+  source material there. Until 2026-08-09 this
   directory was the one whose name everywhere else means documentation, which
   made it the one place documentation could not survive — see
   [0024](docs/decisions/0024-docs-holds-documentation.md).

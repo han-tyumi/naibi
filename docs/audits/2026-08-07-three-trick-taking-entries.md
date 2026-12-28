@@ -1,7 +1,6 @@
 # 2026-08-07 — Three trick-taking entries, written and checked in one sitting
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-07
 
 ## What was checked

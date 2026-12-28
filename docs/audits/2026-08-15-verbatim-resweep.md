@@ -1,7 +1,6 @@
 # 2026-08-15 — The verbatim re-sweep: 77 entries re-read for wording, and a second way the tool hid a run
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-15
 
 ## What was checked

@@ -1,7 +1,6 @@
 # 2026-08-14 — Five Hundred and Accordion: a trump suit counted once, and a game whose reputation belongs to half of it
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-14
 
 ## What was checked

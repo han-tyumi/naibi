@@ -1,7 +1,6 @@
 # 2026-08-08 — Fifteen audited: the pass that separated wording from fact
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-08
 
 ## What was checked

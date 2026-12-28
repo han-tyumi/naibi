@@ -47,6 +47,7 @@ part.
 | [0029](0029-the-nested-set-is-defined-by-exclusion.md) | The nested set is defined by exclusion, not by shape | Accepted |
 | [0030](0030-a-stamp-records-which-fields-it-covered.md) | A stamp records which fields it covered | Accepted |
 | [0031](0031-a-variant-states-its-own-packs.md) | A variant states its own packs | Accepted |
+| [0032](0032-one-games-change-touches-no-shared-line.md) | One game's change touches no line another game's would | Accepted |
 
 ## The format
 

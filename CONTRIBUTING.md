@@ -64,30 +64,23 @@ version right matters more than covering every variation.
    do — an entry with no baseline record reads exactly like one the gate covers.
    Read what it prints: every claim it is about to freeze is quoted in full, and
    writing that hash is the act that declares somebody checked a source for it.
-9. Update the counts that are written by hand. Each is a test in
-   `packages/build/test/docs.test.ts`, and on a stamped entry five of them fail
-   until you do:
-   - the README's `**Status:**` count, its collection blurb and its family
-     table — three of the five;
-   - a record in `docs/audits/` accounting for the entry's `checked` date. The
-     ledger there has to add up to the whole collection, so a stamped entry with
-     no pass record leaves the section's opening claim covering a game nobody
-     read. This is the one that gets forgotten, because it is not in the README.
-   - this file's `**N of M checks record which sources they had**` line, which
-     only moves once the entry carries a `checked` record.
-10. Run `npm run build`, and commit everything it regenerates: `rendered/`,
-   `site/` **and `rendered/naibi.pdf`**. All three are gated — the booklet
-   joined them once the font it embeds was vendored into the repository, which
-   is what made it reproducible off one machine. See
-   [0013](docs/decisions/0013-vendor-the-fonts-and-gate-the-booklet.md).
-   **A release will conflict with your branch here, and the fix is always the
-   same.** The booklet prints the version on its cover, so every release commit
-   rewrites `rendered/naibi.pdf`; any branch that has also rebuilt it then hits a
-   binary merge conflict. Never resolve it by taking a side — merge, run
-   `npm run build` to regenerate the file from the merged data, and confirm with
-   `npm run pdf -- --check`. Taking either version ships a booklet whose cover
-   and contents come from different commits.
+9. Write the record of the check: a new file in `docs/audits/`, named for the
+   entry's `checked` date, that says what you read and names the entry in
+   backticks. `npm test` fails on a stamped entry no record of that date names.
+   Do not add a row to that folder's index or correct a count in an older record.
+10. Run `npm run build`, and commit what it changed in `rendered/`: the game's
+   Markdown, its diagrams and the index. It also builds `site/` and
+   `rendered/naibi.pdf`, which are gitignored — look at them, but there is nothing
+   to commit.
 11. `npm run check`.
+
+**Do not add a line that every game's pull request has to change.** Two pull
+requests that touch different games must merge one after the other with no update
+in between, so no committed file holds a total, an exact count of games or a
+build that covers the whole collection. Say "80+" or "every entry", and let a
+test check it. A dated document in `docs/specs/` describes the day it was
+written, and a pull request that changes a game does not update it. See
+[0032](docs/decisions/0032-one-games-change-touches-no-shared-line.md).
 
 Prose fields accept a light Markdown convention: blank lines separate
 paragraphs, and lines starting with `- ` become bullets. Both the Markdown and
@@ -187,7 +180,7 @@ faster".
 
 - [ ] `npm run check` passes (validation, types and tests)
 - [ ] Behaviour you changed has a test; a bug you fixed has one naming it
-- [ ] `rendered/`, `site/` and the booklet regenerated and committed
+- [ ] `rendered/*.md` and its diagrams regenerated and committed
 - [ ] `npm run originality -- --game <slug>` run against real source text, its
       findings read, and the entry stamped
 - [ ] `sources_consulted` lists what you actually checked, by name
@@ -491,20 +484,20 @@ collection has been read against its sources looking for false statements**, and
 no entry carries a wording-only stamp. That is a floor rather than a guarantee:
 what each pass could and could not establish is in its own record, and the
 running tally in `docs/audits/README.md` has always counted only the deliberate
-audits and is the number to trust.
+audits, up to the date it gives; a later audit states its own in its own record.
 
-**80 of 80 entries also carry `checked.nested`, all dated 2026-09-16** — the day
-`decks` joined the set and every stamp in the corpus was rewritten — so the
-32% of the corpus's prose outside `PROSE_FIELDS` has now been compared against
-sources once. Read that for exactly what it says: those fields were compared for
-**wording**, against the sources each entry's `checked.sources` names, on that
-date. It is not a fact-check of a single variant description — no `checked.date`
-moved — and the records for
-[2026-08-16](docs/audits/2026-08-16-nested-prose-swept-and-stamped.md),
-[the deal notes](docs/audits/2026-09-16-deal-notes-joined-the-nested-check.md)
-and [the deck line](docs/audits/2026-09-16-the-deck-line-joined-the-nested-check.md)
-say what each does and does not establish. Edit any of those fields and the stamp
-reports itself stale, which is the point of having it.
+**Every entry also carries `checked.nested`.** All 80 there were on 2026-09-16
+were stamped that day — the day `decks` joined the set and every stamp in the
+corpus was rewritten — so the 32% of the corpus's prose outside `PROSE_FIELDS`
+has now been compared against sources at least once. Read that for exactly what
+it says: those fields were compared for **wording**, against the sources each
+entry's `checked.sources` names, on that date. It is not a fact-check of a
+single variant description — no `checked.date` moved — and the records for
+[2026-08-16](docs/audits/2026-08-16-nested-prose-swept-and-stamped.md), [the
+deal notes](docs/audits/2026-09-16-deal-notes-joined-the-nested-check.md) and
+[the deck line](docs/audits/2026-09-16-the-deck-line-joined-the-nested-check.md)
+say what each does and does not establish. Edit any of those fields and the
+stamp reports itself stale, which is the point of having it.
 
 **One date on that stamp covers two different readings, and the record is where
 the difference lives.** A fingerprint moves when the text is edited *or* when the
@@ -522,7 +515,7 @@ prose was covered by a pass on 2026-09-16" and read the pass to find out which
 half it read. See
 [decision 0030](docs/decisions/0030-a-stamp-records-which-fields-it-covered.md).
 
-**80 of 80 checks record which sources they had**, in `checked.sources`, and
+**Every check records which sources it had**, in `checked.sources`, and
 they now all come from the same place: every one was logged as it was made, every
 entry having been stamped on 2026-08-06 or later: the tool writes the files it actually compared against,
 matched back to the attributed names, and refuses to stamp a source it cannot
@@ -755,10 +748,12 @@ Two things are tested, and they are not the same thing:
   and the generated site — every internal link, the offline precache, the
   manifest, and the filter chips.
 
-Both `rendered/` and `site/` are generated output that is *committed*, so both
-have a `--check` mode that rebuilds and compares. `site/` is what readers are
-served, which makes a stale copy the published rules disagreeing with the source
-they came from — not a cosmetic problem.
+The Markdown and diagrams in `rendered/` are generated output that is
+*committed*, so `npm run render` has a `--check` mode that rebuilds and compares.
+The site and the booklet are not committed: each covers every game at once, so
+every pull request would rewrite them. The gate builds both instead, and a build
+that fails fails the gate. What readers get is built again from the commit that
+passed, by the Deploy and Release workflows.
 
 The code tests exist because of how the bugs in this repo have actually been
 found: by looking at output. A pyramid drawn with its rows apart, two captions

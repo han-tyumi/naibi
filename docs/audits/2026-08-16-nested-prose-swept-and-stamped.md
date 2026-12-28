@@ -1,7 +1,6 @@
 # 2026-08-16 — The nested prose swept against sources, and stamped for the first time
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-16
 
 ## What was checked

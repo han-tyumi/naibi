@@ -1,7 +1,6 @@
 # 2026-09-16 — The deck line joined the nested check, and the only REUSE was a rank list
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-09-16
 
 ## What was checked
