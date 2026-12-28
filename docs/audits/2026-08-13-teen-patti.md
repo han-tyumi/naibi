@@ -1,7 +1,6 @@
 # 2026-08-13 — Teen Patti: a hedge that turned out to be right, and a festival that was the wrong one
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-13
 
 ## What was checked

@@ -8,7 +8,7 @@
  * when someone opens the app on a train.
  *
  * The site is built in memory here rather than read from site/, so these test
- * the builder and not whatever happens to be committed.
+ * the builder and not whatever the last build left there.
  */
 
 import { test } from "node:test";

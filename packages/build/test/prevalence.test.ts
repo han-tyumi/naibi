@@ -318,7 +318,7 @@ test("what a counts gate misses, and what a hash gate costs, are the figures the
 const baseline = readBaseline();
 
 test("the committed baseline is the corpus as it stands", () => {
-  // The same rule `rendered/` and `site/` live under: a generated artifact that
+  // The same rule `rendered/` lives under: a generated artifact that
   // is committed gets checked against what would be generated now. A baseline
   // drifting from the corpus is the one failure that makes every other test
   // here vacuous, because the gate would be comparing against a fiction.
@@ -593,7 +593,7 @@ test("the gate says to rewrite the entry it is complaining about, not the corpus
 });
 
 test("the committed baseline's header is the one the tool writes today", () => {
-  // The baseline is generated and committed, like `rendered/` and `site/`, but
+  // The baseline is generated and committed, like `rendered/`, but
   // it is the only one with no --check -- so a change to the text the tool
   // stamps drifts invisibly and lands in the next contributor's diff.
   assert.equal(baseline.what, BASELINE_WHAT);

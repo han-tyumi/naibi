@@ -33,7 +33,7 @@ import { extname, join } from "node:path";
 import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
 
-const DOCS = fileURLToPath(new URL("../../docs", import.meta.url));
+const SITE = fileURLToPath(new URL("../../site", import.meta.url));
 const ROOT = join(tmpdir(), "naibi-update-notice");
 const PORT = 8199;
 const ORIGIN = `http://127.0.0.1:${PORT}`;
@@ -109,14 +109,14 @@ async function main(): Promise<number> {
     return 1;
   }
 
-  if (!existsSync(join(DOCS, "sw.js"))) {
-    console.error(`No worker at ${DOCS}/sw.js -- run \`npm run web\` first.`);
+  if (!existsSync(join(SITE, "sw.js"))) {
+    console.error(`No worker at ${SITE}/sw.js -- run \`npm run web\` first.`);
     return 1;
   }
 
   rmSync(ROOT, { recursive: true, force: true });
   mkdirSync(ROOT, { recursive: true });
-  cpSync(DOCS, ROOT, { recursive: true });
+  cpSync(SITE, ROOT, { recursive: true });
 
   const swPath = join(ROOT, "sw.js");
   const indexPath = join(ROOT, "index.html");

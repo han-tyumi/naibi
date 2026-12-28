@@ -1,6 +1,6 @@
 # 0008. Link the booklet from the site rather than copying it in
 
-- **Status:** Accepted
+- **Status:** Accepted; superseded in part by [0032](0032-one-games-change-touches-no-shared-line.md)
 - **Date:** 2026-08-01
 
 ## Context

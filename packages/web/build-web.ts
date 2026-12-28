@@ -16,7 +16,6 @@
  */
 
 import {
-  existsSync,
   mkdirSync,
   readFileSync,
   readdirSync,
@@ -59,9 +58,9 @@ const OUT = join(REPO_ROOT, "site");
 const TITLE = "Naibi";
 const TAGLINE = "How to play, for the deck you already own.";
 const REPO_URL = "https://github.com/han-tyumi/naibi";
-// The booklet is committed to the repository rather than copied into site/: it
-// is nearly a megabyte, it would double in git on every rebuild, and precaching
-// it would double what every visitor downloads for something most never open.
+// The booklet is linked rather than copied into site/: it is nearly a megabyte,
+// and precaching it would double what every visitor downloads for something most
+// never open.
 // The latest release rather than the default branch: what a reader downloads is
 // a booklet somebody tagged, not whatever the branch held that minute, and the
 // asset name is stable so this never needs editing again. Which release a
@@ -830,12 +829,9 @@ ${chipGroup(
 /**
  * The whole site as bytes, before anything touches the disk.
  *
- * Built into memory so `--check` can compare it against what is committed
- * without writing anything. site/ is generated output served straight to
- * readers, so a stale copy is not a cosmetic problem: it is the published rules
- * disagreeing with the source they came from.
- */
-/**
+ * Built into memory so the tests can read every page without writing one, and
+ * so a build that throws leaves the previous site/ as it was.
+ *
  * @param preview build a branch copy for a subpath rather than the site itself.
  *
  * A preview is the same pages, minus everything that claims to be the real
@@ -1117,28 +1113,10 @@ export function payloads(files: Map<string, string | Buffer>): {
   };
 }
 
-/** Every file currently under site/, relative to it. */
-function onDisk(dir: string, prefix = ""): string[] {
-  if (!existsSync(dir)) return [];
-  return readdirSync(dir, { withFileTypes: true }).flatMap((entry) =>
-    entry.isDirectory()
-      ? onDisk(join(dir, entry.name), `${prefix}${entry.name}/`)
-      : [`${prefix}${entry.name}`],
-  );
-}
-
-function same(built: string | Buffer, path: string): boolean {
-  const disk = readFileSync(path);
-  return typeof built === "string"
-    ? disk.toString("utf8") === built
-    : disk.equals(built);
-}
-
 function main(): number {
-  const check = process.argv.includes("--check");
   // A branch build for a Pages subpath. Written wherever it is told rather than
-  // to site/, which is the published site and is gated against the corpus --
-  // a preview must never be able to touch it.
+  // to site/, which is the published site -- a preview must never be able to
+  // touch it.
   const previewAt = process.argv.indexOf("--preview");
   const target = previewAt >= 0 ? process.argv[previewAt + 1] : undefined;
   if (previewAt >= 0 && !target) {
@@ -1152,34 +1130,6 @@ function main(): number {
   }
 
   const files = buildSite(games, target !== undefined);
-
-  if (check) {
-    const stale = [...files]
-      .filter(([name]) => !existsSync(join(OUT, name)))
-      .map(([name]) => `missing: site/${name}`)
-      .concat(
-        [...files]
-          .filter(
-            ([name, content]) =>
-              existsSync(join(OUT, name)) && !same(content, join(OUT, name)),
-          )
-          .map(([name]) => `stale:   site/${name}`),
-      )
-      .concat(
-        onDisk(OUT)
-          .filter((name) => !files.has(name))
-          .map((name) => `orphan:  site/${name}`),
-      );
-
-    if (stale.length > 0) {
-      for (const line of stale.sort()) console.log(line);
-      console.log("\nRun: npm run web");
-      return 1;
-    }
-    console.log(`site/ is up to date (${files.size} files, ${games.length} games).`);
-    console.log(weigh(files, games.length));
-    return 0;
-  }
 
   const out = target ?? OUT;
   rmSync(out, { recursive: true, force: true });

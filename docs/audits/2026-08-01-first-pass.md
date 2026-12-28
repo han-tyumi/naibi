@@ -1,7 +1,6 @@
 # 2026-08-01 — The first pass: wording against sources, facts unchecked
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-01
 
 ## What was checked

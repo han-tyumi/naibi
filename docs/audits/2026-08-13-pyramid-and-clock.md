@@ -1,7 +1,6 @@
 # 2026-08-13 — Pyramid and Clock: what counts as a win, and a name that means four games
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-13
 
 ## What was checked

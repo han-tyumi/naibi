@@ -2,7 +2,7 @@
 
 # Card Game Rules — Index
 
-80 games, free to reuse under CC BY-SA 4.0.
+Free to reuse under CC BY-SA 4.0.
 
 ## Solitaire (1 player)
 

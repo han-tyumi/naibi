@@ -270,12 +270,10 @@ test("the same corpus compiles to the same bytes", () => {
 });
 
 test("the booklet does not read the clock", () => {
-  // It used to, on the cover: "Generated 2026-08-02". That put the wall clock
-  // inside the bytes `npm run pdf -- --check` compares, so the same corpus
-  // compiled to a different file the next day and the gate would have gone red
-  // on a repository nobody had touched. Rebuilt under a clock seven months
-  // ahead the file is now byte-identical; this keeps it that way, because the
-  // failure it guards arrives at midnight rather than at a commit.
+  // A build date on the cover puts the wall clock inside the file, so the same
+  // corpus compiles to a different booklet the next day and nobody can tell a
+  // rebuild from a change. The two compiles above happen seconds apart and would
+  // not notice, because that failure arrives at midnight.
   const source = readFileSync(new URL("../build-pdf.ts", import.meta.url), "utf8");
 
   const reads = [...source.matchAll(/new Date\(([^)]*)\)|Date\.now\(\)/g)].filter(

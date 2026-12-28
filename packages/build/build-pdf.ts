@@ -18,8 +18,6 @@ import {
   createWriteStream,
   existsSync,
   mkdirSync,
-  readFileSync,
-  rmSync,
   statSync,
 } from "node:fs";
 import { dirname, join } from "node:path";
@@ -58,17 +56,16 @@ const ORIGIN =
   "the Mamluk pack that every European deck descends from. Spain still calls " +
   "them naipes.";
 
-/** The vendored face, and the reason the booklet can be gated at all. */
+/** The vendored face, and the reason the booklet is reproducible at all. */
 export const VENDORED_FONT_DIR = fileURLToPath(new URL("fonts", import.meta.url));
 
 // Core PDF fonts cannot encode card suit pips, so prefer a TrueType face that can.
 //
 // The repository's own copy comes first and should always win. The font file is
 // a build input -- the PDF embeds a subset of it -- so leaving it to whatever
-// the system happens to have installed made the same corpus compile to
-// different bytes on different machines. That is what stopped the booklet being
-// gated like rendered/ and site/, and it is why these two files are committed
-// despite being 1.4 MB of binary. See docs/decisions/0012.
+// the system happens to have installed makes the same corpus compile to
+// different bytes on different machines. That is why these two files are
+// committed despite being 1.4 MB of binary. See docs/decisions/0013.
 //
 // The system paths below are kept as a fallback for a checkout that somehow
 // lacks them, not as an equal alternative: reach one and the bytes stop being
@@ -219,13 +216,9 @@ class Booklet {
         Title: TITLE,
         Author: "Naibi contributors",
         Subject: "Card game rules",
-        // Fixed, so the same corpus always compiles to the same bytes.
-        // PDFKit otherwise stamps the moment of the build, which made every
-        // rebuild a new 0.9 MB object in git even when not one card had moved
-        // -- 140 of them, most of a 29 MB history, for a file whose content
-        // changed a handful of times. It also made the booklet the one
-        // generated output that could not have a --check, because "differs
-        // from the committed copy" was true every single time.
+        // Fixed, so the same corpus always compiles to the same bytes. PDFKit
+        // otherwise stamps the moment of the build, and a rebuild could not be
+        // told apart from a change.
         CreationDate: new Date(0),
       },
     });
@@ -568,9 +561,7 @@ function titlePage(book: Booklet, gameCount: number): void {
   // The version and not the build date. A printed booklet has to say which one
   // it is, and "generated 2026-08-02" answered a question nobody asks while
   // making the file a function of the clock: same corpus, next day, different
-  // bytes, and `npm run pdf -- --check` goes red on a repository nobody
-  // touched. Decision 0013 fixed the PDF's CreationDate for exactly this
-  // reason and this line went on quietly undoing it.
+  // bytes. CreationDate is fixed for the same reason.
   book.text(
     `Text licensed under CC BY-SA 4.0. Scripts licensed under MIT. ` +
       `${REPO_URL} · Version ${VERSION}.`,
@@ -895,25 +886,6 @@ async function main(): Promise<number> {
   }
 
   const output = outputPath();
-
-  // --check earns its place now the build is deterministic: it compiles to a
-  // scratch file and compares, so a committed booklet that has fallen behind
-  // the data fails the gate instead of shipping. rendered/ and site/ have had
-  // this; the booklet could not, and was the one output where "I forgot to
-  // rebuild" reached a reader.
-  if (process.argv.includes("--check")) {
-    const scratch = join(dirname(output), ".naibi-check.pdf");
-    await compile(games, scratch);
-    const stale = !existsSync(output) || !readFileSync(output).equals(readFileSync(scratch));
-    rmSync(scratch, { force: true });
-
-    if (stale) {
-      console.error(`${output} is out of date. Run: npm run pdf`);
-      return 1;
-    }
-    console.log(`${output} is up to date.`);
-    return 0;
-  }
 
   const { unicode } = await compile(games, output);
 

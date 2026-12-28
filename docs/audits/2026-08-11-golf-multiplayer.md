@@ -1,7 +1,6 @@
 # 2026-08-11 — Golf, the card game, and a source that went down mid-sitting
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-11
 
 ## What was checked

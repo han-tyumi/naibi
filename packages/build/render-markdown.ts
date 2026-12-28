@@ -115,7 +115,7 @@ export function renderIndex(games: CardGame[]): string {
     "",
     "# Card Game Rules — Index",
     "",
-    `${games.length} games, free to reuse under CC BY-SA 4.0.`,
+    "Free to reuse under CC BY-SA 4.0.",
     "",
   ];
 

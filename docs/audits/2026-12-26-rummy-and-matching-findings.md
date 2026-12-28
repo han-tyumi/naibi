@@ -1,7 +1,6 @@
 # 2026-12-26 — Eighteen findings in the rummy and matching games
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-12-26
 
 ## What was checked

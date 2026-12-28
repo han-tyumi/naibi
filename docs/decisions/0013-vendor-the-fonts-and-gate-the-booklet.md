@@ -1,6 +1,6 @@
 # 0013. Vendor the fonts, and gate the booklet after all
 
-- **Status:** Accepted
+- **Status:** Accepted; superseded in part by [0032](0032-one-games-change-touches-no-shared-line.md)
 - **Date:** 2026-08-02
 
 ## Context

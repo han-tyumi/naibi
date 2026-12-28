@@ -1,7 +1,6 @@
 # 2026-08-13 — Speed and Fan Tan: a deal that varies, and a name that is not the bead game
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-13
 
 ## What was checked

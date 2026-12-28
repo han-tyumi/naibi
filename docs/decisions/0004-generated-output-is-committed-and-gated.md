@@ -1,6 +1,6 @@
 # 0004. Commit generated output, and gate it against going stale
 
-- **Status:** Accepted
+- **Status:** Accepted; superseded in part by [0032](0032-one-games-change-touches-no-shared-line.md)
 - **Date:** 2026-08-01
 
 ## Context

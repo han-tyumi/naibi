@@ -1,11 +1,13 @@
 /**
  * The README's own facts, checked against the corpus.
  *
- * The README states how many games there are, and breaks them down by family.
- * Those numbers are written by hand and every new entry makes them a little
- * more wrong — which is exactly the kind of quiet staleness the rest of this
- * project generates its way out of. The README is not generated, so it is
- * checked instead.
+ * The README names the families the collection divides into and says roughly how
+ * many games there are. It is not generated, so it is checked instead.
+ *
+ * What it does not do is state an exact count. A number every new game has to
+ * change is a line every pull request that adds one has to edit, so two of them
+ * conflict -- or worse, merge cleanly and leave main wrong. See
+ * docs/decisions/0032.
  *
  * Also checks the links it advertises resolve, since a badge pointing at a
  * renamed file is a broken promise on the front page.
@@ -35,107 +37,73 @@ const readme = readFileSync(join(REPO_ROOT, "README.md"), "utf8");
 const contributing = readFileSync(join(REPO_ROOT, "CONTRIBUTING.md"), "utf8");
 const agentGuide = readFileSync(join(REPO_ROOT, "CLAUDE.md"), "utf8");
 
-/** Every pass record, concatenated. The ledger is one file per pass now. */
+/** One file per pass, found by name rather than through the index. */
 const AUDIT_DIR = join(REPO_ROOT, "docs", "audits");
 const auditFiles = readdirSync(AUDIT_DIR)
   .filter((f) => f.endsWith(".md") && f !== "README.md")
   .sort();
 const auditIndex = readFileSync(join(AUDIT_DIR, "README.md"), "utf8");
-const audits = auditFiles.map((f) => readFileSync(join(AUDIT_DIR, f), "utf8")).join("\n");
+const auditRecords = new Map(
+  auditFiles.map((name) => [name, readFileSync(join(AUDIT_DIR, name), "utf8")]),
+);
 
 const headings = (doc: string) =>
   [...doc.matchAll(/^#{2,3} (.+)$/gm)].map((m) => m[1]!.trim());
 const games = loadGames();
 
-test("the stated game count is the real one", () => {
-  const status = /\*\*Status:\*\* (\d+) games/.exec(readme);
-  assert.ok(status, "the Status line no longer states a count");
-  assert.equal(
-    Number(status[1]),
-    games.length,
-    "README Status is stale — run through it after adding entries",
-  );
+test("the stated game count is a floor the collection still clears", () => {
+  // "80+" rather than "82", so that adding a game does not have to edit this
+  // line. It can only go wrong by games leaving, which is what this catches.
+  for (const [where, pattern] of [
+    ["the Status line", /\*\*Status:\*\* (\d+)\+ games/],
+    ["the collection blurb", /^(\d+)\+ games, from /m],
+  ] as const) {
+    const stated = pattern.exec(readme);
+    assert.ok(stated, `${where} no longer states a count in the form "80+ games"`);
+    assert.ok(
+      Number(stated[1]) <= games.length,
+      `${where} says ${stated[1]}+ games, and there are ${games.length}`,
+    );
+  }
 });
 
-test("the collection blurb agrees too", () => {
-  const blurb = /^(\d+) games, from /m.exec(readme);
-  assert.ok(blurb, "the collection section no longer states a count");
-  assert.equal(Number(blurb[1]), games.length, "the collection blurb is stale");
-});
+test("the README lists the families the games actually group into", () => {
+  const start = readme.indexOf("## The collection");
+  assert.ok(start >= 0, "the collection section is gone");
+  const section = readme.slice(start, readme.indexOf("\n## ", start + 1));
+  const stated = [...section.matchAll(/^- (.+)$/gm)].map((match) => match[1]!.trim());
 
-test("the family table matches how the games actually group", () => {
-  const actual = new Map(
-    gamesByCategory(games).map(([category, entries]) => [
-      categoryLabel(category),
-      entries.length,
-    ]),
-  );
-
-  const stated = new Map<string, number>();
-  for (const [, label, count] of readme.matchAll(/^\| ([A-Z][^|]*?) \| (\d+) \|$/gm)) {
-    stated.set(label!.trim(), Number(count));
-  }
-
-  assert.ok(stated.size > 0, "the family table is gone or has changed shape");
-
-  for (const [label, count] of stated) {
-    assert.equal(actual.get(label), count, `${label}: README says ${count}`);
-  }
-  for (const [label, count] of actual) {
-    assert.equal(stated.get(label), count, `${label} (${count}) is missing from the table`);
-  }
-  assert.equal(
-    [...stated.values()].reduce((a, b) => a + b, 0),
-    games.length,
-    "the family table does not add up to the collection",
-  );
-});
-
-test("the checked-status ledger matches the corpus", () => {
-  // The pass records in `docs/audits/` state how many entries were read against
-  // their sources, and on which dates. That is the project's own honesty record about originality,
-  // and it was written by hand, so every batch of new entries makes it a little
-  // more wrong -- which is exactly what happened: it still said "All 60 entries"
-  // after twelve more had been added and stamped. The README's counts were
-  // already checked here and this one was not, so it drifted silently.
-  const stated = new Map<string, number>();
-  // "entry" as well as "entries": a pass that read one entry has to be able to
-  // say so in English, and the plural-only pattern silently skipped the heading
-  // rather than failing on it -- which reads in the diff as a pass nobody
-  // recorded rather than as a pattern that could not see it.
-  for (const [, count, date] of audits.matchAll(
-    /\*\*(\d+) entr(?:y|ies), checked (\d{4}-\d{2}-\d{2})\*\*/g,
-  )) {
-    stated.set(date!, Number(count));
-  }
-  assert.ok(stated.size > 0, "the ledger no longer states entry counts by date");
-
-  const actual = new Map<string, number>();
-  for (const game of games) {
-    const date = game.checked?.date;
-    if (date) actual.set(date, (actual.get(date) ?? 0) + 1);
-  }
-
-  // A pass every one of whose entries has since been re-read covers nothing now,
-  // and its record correctly says "0 entries". The corpus has no key for such a
-  // date at all, so a zero has to be dropped rather than compared -- otherwise
-  // finishing off an old pass entirely is the one outcome this test forbids.
-  // 2026-08-01 is the first to reach that state; the record stays, because it is
-  // history, and its count is the one thing an old record may have corrected.
-  const sorted = (m: Map<string, number>) =>
-    Object.fromEntries([...m].filter(([, n]) => n > 0).sort());
   assert.deepEqual(
-    sorted(stated),
-    sorted(actual),
-    "the audit records of what was checked, and when, no longer match the entries",
+    stated.sort(),
+    gamesByCategory(games)
+      .map(([category]) => categoryLabel(category))
+      .sort(),
+    "the README's families are not the ones the collection has",
   );
+});
 
-  // The section opens by claiming every entry has been compared against source
-  // text. An unstamped entry would leave that claim covering a game nobody read.
-  assert.equal(
-    [...stated.values()].reduce((a, b) => a + b, 0),
-    games.length,
-    "the ledger does not account for every entry in the collection",
+test("every game is named by an audit record of the day it was checked", () => {
+  // `checked.date` says somebody read the entry against its sources that day.
+  // The record of that day is where they said what they read and what was wrong,
+  // so a stamp with no record behind it is a claim with nothing to look up.
+  //
+  // Asked game by game, so a pull request answers for its own games by adding
+  // its own file. Totals across the collection would have every such pull
+  // request editing the same lines.
+  const unrecorded = games
+    .filter((game) => {
+      const date = game.checked?.date;
+      if (!date) return true;
+      return ![...auditRecords].some(
+        ([name, body]) => name.startsWith(`${date}-`) && body.includes(`\`${game.id}\``),
+      );
+    })
+    .map((game) => `${game.id} (${game.checked?.date ?? "never checked"})`);
+
+  assert.deepEqual(
+    unrecorded,
+    [],
+    "add a docs/audits/<date>-*.md record for that date naming each of these in backticks",
   );
 });
 
@@ -147,7 +115,7 @@ test("every relative link in every document resolves", () => {
   const docs: string[] = [];
   const walk = (dir: string) => {
     for (const entry of readdirSync(dir, { withFileTypes: true })) {
-      if (entry.name === "node_modules" || entry.name === ".git" || entry.name === "site") continue;
+      if (["node_modules", ".git", ".scratch", "site"].includes(entry.name)) continue;
       const full = join(dir, entry.name);
       if (entry.isDirectory()) walk(full);
       else if (entry.name.endsWith(".md")) docs.push(full);
@@ -168,81 +136,70 @@ test("every relative link in every document resolves", () => {
   assert.deepEqual(dead, [], "documents link to files that do not exist");
 });
 
-test("the audits index lists every pass record, and only records that exist", () => {
-  // Two ways for this to rot, and both are silent: add a pass file and forget
-  // the index, or link a file from the index that was renamed. The index is the
-  // only way in, so a record missing from it is a record nobody reads.
-  const linked = [...auditIndex.matchAll(/\]\((\d{4}-\d{2}-\d{2}-[^)]+\.md)\)/g)].map((m) => m[1]!);
+test("the audits index links only records that exist, and each states its own date", () => {
+  // The index is not required to list every record. A row per pass is a shared
+  // last line that any two passes conflict over, and the folder already lists
+  // them by date.
+  const linked = [...auditIndex.matchAll(/\]\((\d{4}-\d{2}-\d{2}-[^)]+\.md)\)/g)].map(
+    (match) => match[1]!,
+  );
+  assert.ok(linked.length > 0, "the audits index links no records, so this checks nothing");
   assert.deepEqual(
-    [...linked].sort(),
-    auditFiles,
-    "docs/audits/README.md and the files in docs/audits/ disagree about which passes exist",
+    linked.filter((name) => !auditRecords.has(name)),
+    [],
+    "docs/audits/README.md links records that do not exist",
   );
 
-  // The index also carries a count per pass, which is a place a number can be
-  // wrong. It was added by the same change that moved the ledger here, and went
-  // in untested -- the exact failure mode the move was meant to close.
-  const indexed = new Map(
-    [...auditIndex.matchAll(/\]\((\d{4}-\d{2}-\d{2})-[^)]+\.md\)[^|]*\|[^|]*\|\s*(\d+)\s*\|/g)].map(
-      ([, date, count]) => [date!, Number(count)],
-    ),
-  );
-  const inRecords = new Map(
-    [...audits.matchAll(/\*\*(\d+) entr(?:y|ies), checked (\d{4}-\d{2}-\d{2})\*\*/g)].map(
-      ([, count, date]) => [date!, Number(count)],
-    ),
-  );
-  assert.deepEqual(
-    Object.fromEntries([...indexed].sort()),
-    Object.fromEntries([...inRecords].sort()),
-    "docs/audits/README.md's entry counts disagree with the records they link to",
-  );
-
-  // Each record says which date it covers in its own heading, so a file cannot
-  // be quietly filed under the wrong pass.
-  for (const file of auditFiles) {
-    const date = file.slice(0, 10);
-    const body = readFileSync(join(AUDIT_DIR, file), "utf8");
+  // Each record says which date it covers in its own text, so a file cannot be
+  // quietly filed under the wrong pass.
+  for (const [name, body] of auditRecords) {
+    const date = name.slice(0, 10);
     assert.ok(
-      new RegExp(`checked ${date}`).test(body),
-      `docs/audits/${file} does not record a check dated ${date}`,
+      body.includes(`checked ${date}`),
+      `docs/audits/${name} does not record a check dated ${date}`,
     );
   }
 });
 
-test("how many sources each check had is recorded, and the gap is counted", () => {
-  // CONTRIBUTING claims no entry rests on a single source. For a long time that
-  // claim had nothing behind it: `sources_consulted` is attribution, lists
-  // sources that were never pulled, and is byte-identical before and after the
-  // pass that supposedly fixed twelve entries -- so a test of its length would
-  // have passed on the day the claim was false, which is worse than no test.
-  // `checked.sources` is the field that can answer it, and the entries with no
-  // such record are counted here rather than passing quietly: a check whose
-  // source count is unknown must not read as a check with enough of them.
-  const stated = /\*\*(\d+) of (\d+) checks record which sources they had\*\*/.exec(contributing);
-  assert.ok(stated, "CONTRIBUTING no longer states how many checks record their sources");
+test("every check records which sources it had, and had at least two", () => {
+  // CONTRIBUTING claims no entry rests on a single source. `sources_consulted`
+  // cannot answer that: it is attribution, and lists sources that were never
+  // pulled. `checked.sources` is the field that can, so a check without one must
+  // not read as a check with enough of them.
+  assert.match(
+    contributing,
+    /\*\*Every check records which sources it had\*\*/,
+    "CONTRIBUTING no longer states that every check records its sources",
+  );
 
   const checks = games.filter((game) => game.checked);
-  const recorded = checks.filter((game) => game.checked?.sources);
-
-  assert.equal(
-    recorded.length,
-    Number(stated[1]),
-    "CONTRIBUTING's count of checks recording their sources no longer matches the entries",
-  );
-  assert.equal(
-    checks.length,
-    Number(stated[2]),
-    "CONTRIBUTING's count of checks on record no longer matches the entries",
+  assert.deepEqual(
+    checks.filter((game) => !game.checked?.sources).map((game) => game.id),
+    [],
+    "checks that do not record which sources they had",
   );
 
-  // The claim itself, for every entry that can answer it. One source cannot
-  // corroborate itself, so a recorded check naming fewer than two is the exact
-  // failure the bullet says does not exist.
-  const thin = recorded
-    .filter((game) => (game.checked?.sources?.length ?? 0) < 2)
-    .map((game) => game.id);
-  assert.deepEqual(thin, [], "entries recording a check against fewer than two sources");
+  // One source cannot corroborate itself.
+  assert.deepEqual(
+    checks.filter((game) => (game.checked?.sources?.length ?? 0) < 2).map((game) => game.id),
+    [],
+    "entries recording a check against fewer than two sources",
+  );
+});
+
+test("every entry's nested prose has been compared against sources", () => {
+  // The schema leaves `checked.nested` optional and `npm run validate` only
+  // counts the entries that have it, so an entry without one passes both.
+  assert.match(
+    contributing,
+    /\*\*Every entry also carries `checked\.nested`\.\*\*/,
+    "CONTRIBUTING no longer states that every entry carries checked.nested",
+  );
+  assert.deepEqual(
+    games.filter((game) => !game.checked?.nested).map((game) => game.id),
+    [],
+    "entries with no checked.nested record; `npm run originality -- --stamp` writes one",
+  );
 });
 
 test("no check rests on a source record reconstructed after the fact", () => {
@@ -803,32 +760,34 @@ test("nothing reaches readers without passing first", () => {
     );
   }
 
-  // And that what readers get is the gated copy rather than a rebuild.
+  // And that what readers get is built from the commit that passed.
   //
-  // The deploy composes a `site` branch now, so it can serve branch previews at
-  // a subpath alongside the published site. That moved the shape of these
-  // assertions but not the property they exist for: production content is
-  // still the committed site/ from a commit that passed, never something built
-  // during the deploy, because a rebuild there is a second opinion about what
-  // the corpus renders to and only one of the two is gated.
+  // site/ is not committed, so the deploy builds it. The property worth holding
+  // is which commit it builds: the one Validate went green on, which built the
+  // same site as part of passing, and not whatever the branch has moved to.
   const deploy = readFileSync(join(workflows, "deploy.yml"), "utf8");
-  assert.match(deploy, /cp -r source\/site/, "production no longer ships the committed site/");
+  assert.match(
+    deploy,
+    /ref: \$\{\{ github\.event\.workflow_run\.head_sha/,
+    "the deploy no longer checks out the commit that passed",
+  );
+  const built = deploy.indexOf("npm run web");
+  const shipped = deploy.indexOf("cp -r source/site");
+  assert.ok(built >= 0, "the deploy never builds the site it publishes");
+  assert.ok(shipped >= 0, "production no longer ships source/site");
+  assert.ok(built < shipped, "the deploy copies site/ before it has built it");
+
   // The artifact is the whole composed branch, checked out into `composed/` --
-  // named that rather than `site/` so it cannot be confused with the repo's
-  // own site/ sitting next to it in the same workspace.
+  // named that rather than `site/` so it cannot be confused with the site/ that
+  // was just built next to it in the same workspace.
   assert.match(
     deploy,
     /path: composed/,
     "the deploy publishes something other than the composed site",
   );
-  assert.ok(
-    !/npm run web/.test(deploy),
-    "the deploy rebuilds the site instead of shipping the gated copy",
-  );
 
-  // A rebuild is permitted for previews and nowhere else, and it must write
-  // somewhere that is not site/ -- the published site is not a preview's to
-  // touch, and site/ is gated against the corpus.
+  // Calling the builder directly is for previews and nothing else, and a preview
+  // must write somewhere that is not site/, which is the published site.
   for (const build of deploy.match(/node packages\/web\/build-web\.ts[^\n]*/g) ?? []) {
     assert.match(build, /--preview /, `the deploy builds the real site: ${build}`);
     assert.doesNotMatch(build, /site/, `a deploy-time build writes into site/: ${build}`);
@@ -841,6 +800,33 @@ test("nothing reaches readers without passing first", () => {
     /head_repository\.full_name == github\.repository/,
     "the deploy would publish a fork's branch to this origin",
   );
+});
+
+test("output that covers every game is built by the gate, not committed", () => {
+  // Every pull request that changes a game rewrites these whole, so two of them
+  // could never both merge. The gate builds them instead, which is what still
+  // catches a build that is broken; rendered/ is one file per game, stays
+  // committed, and is compared.
+  const tracked = execFileSync("git", ["ls-files", "site", "rendered/naibi.pdf"], {
+    cwd: REPO_ROOT,
+    encoding: "utf8",
+  });
+  assert.equal(tracked.trim(), "", "these are committed again");
+  for (const path of ["site/index.html", "rendered/naibi.pdf"]) {
+    assert.ok(ignored(path), `${path} is not ignored, so a local build would be committed`);
+  }
+
+  const scripts = JSON.parse(readFileSync(join(REPO_ROOT, "package.json"), "utf8")).scripts;
+  const validate = readFileSync(join(REPO_ROOT, ".github", "workflows", "validate.yml"), "utf8");
+  for (const [where, gate] of [
+    ["npm run check", scripts.check],
+    ["validate.yml", validate],
+  ] as const) {
+    assert.match(gate, /npm run render -- --check/, `${where} does not compare rendered/`);
+    assert.match(gate, /npm run web\b/, `${where} does not build the site`);
+    assert.match(gate, /npm run pdf\b/, `${where} does not build the booklet`);
+    assert.doesNotMatch(gate, /npm run (web|pdf) -- --check/, `${where} compares against no copy`);
+  }
 });
 
 test("a preview leaves exactly one comment, edited rather than repeated", () => {
@@ -967,26 +953,35 @@ test("the schema does not name the prose fields it cannot keep up with", () => {
  * numbers could not all be true. It survived a review and was caught by adding
  * them up.
  *
- * This checks only that the line is self-consistent, because nothing in the
+ * This checks only that each line is self-consistent, because nothing in the
  * data knows which entries were faulty. That is the whole class of error it
  * needs to catch: the count somebody wrote down by hand and never re-added.
+ *
+ * The index holds the tally as it stood on a date. A later audit states its own
+ * line in its own record, and is held to the same arithmetic.
  */
-test("the audit tally is self-consistent", () => {
-  const stated = /\*\*Audited (\d+), faulty (\d+), clean (\d+), errors (\d+)\.\*\*/.exec(
-    auditIndex,
-  );
+test("every audit tally is self-consistent", () => {
+  const pattern = /\*\*Audited (\d+), faulty (\d+), clean (\d+), errors (\d+)\.?\*\*/g;
+
   // A pattern that silently matches nothing would report a clean run on an
   // index that no longer states the tally at all.
-  assert.ok(stated, "the audits index no longer states the tally in the tested form");
-
-  const [, audited, faulty, clean, errors] = stated.map(Number);
-  assert.equal(
-    faulty! + clean!,
-    audited!,
-    `the audit tally does not add up: ${faulty} faulty + ${clean} clean is not ${audited} audited`,
-  );
   assert.ok(
-    errors! >= faulty!,
-    `${errors} errors across ${faulty} faulty entries means an entry with none`,
+    [...auditIndex.matchAll(pattern)].length > 0,
+    "the audits index no longer states the tally in the tested form",
   );
+
+  for (const [name, body] of [["README.md", auditIndex] as const, ...auditRecords]) {
+    for (const match of body.matchAll(pattern)) {
+      const [, audited, faulty, clean, errors] = match.map(Number);
+      assert.equal(
+        faulty! + clean!,
+        audited!,
+        `docs/audits/${name}: ${faulty} faulty + ${clean} clean is not ${audited} audited`,
+      );
+      assert.ok(
+        errors! >= faulty!,
+        `docs/audits/${name}: ${errors} errors across ${faulty} faulty entries means an entry with none`,
+      );
+    }
+  }
 });

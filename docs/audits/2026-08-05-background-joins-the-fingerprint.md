@@ -1,7 +1,6 @@
 # 2026-08-05 — Four entries whose background had never been compared
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-05
 
 ## What was checked

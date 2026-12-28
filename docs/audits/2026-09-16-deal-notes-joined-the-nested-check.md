@@ -1,7 +1,6 @@
 # 2026-09-16 — The deal notes joined the nested check, and one was verbatim
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-09-16
 
 ## What was checked

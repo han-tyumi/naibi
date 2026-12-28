@@ -121,8 +121,20 @@ test("the index lists every record, and nothing that does not exist", () => {
 test("the index agrees with each record's own status", () => {
   for (const name of files) {
     const own = /\*\*Status:\*\* (\w+)/.exec(read(name))![1];
-    const row = new RegExp(`\\(${name}\\)[^|]*\\|[^|]*\\|\\s*(\\w+)\\s*\\|`).exec(index);
+    const row = new RegExp(`\\(${name}\\)[^|]*\\|[^|]*\\|\\s*(\\w+)[^|]*\\|`).exec(index);
     assert.ok(row, `${name}: no index row`);
     assert.equal(row[1], own, `${name}: index says ${row[1]}, record says ${own}`);
+  }
+});
+
+test("the index says which records a later one superseded in part", () => {
+  // Such a record still reads "Accepted", so without this a reader scanning the
+  // index takes the whole of it as standing.
+  const narrowedBy = (text: string) => /superseded in part by \[(\d{4})\]/.exec(text)?.[1];
+
+  for (const name of files) {
+    const status = /\*\*Status:\*\* .*/.exec(read(name))?.[0] ?? "";
+    const row = index.split("\n").find((line) => line.startsWith(`| [${name.slice(0, 4)}](${name}) |`)) ?? "";
+    assert.equal(narrowedBy(row), narrowedBy(status), `${name}: the index and the record disagree`);
   }
 });

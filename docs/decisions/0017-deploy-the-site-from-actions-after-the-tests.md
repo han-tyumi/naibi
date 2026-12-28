@@ -1,6 +1,6 @@
 # 0017. Deploy the site from Actions, after the tests rather than beside them
 
-- **Status:** Accepted
+- **Status:** Accepted; superseded in part by [0032](0032-one-games-change-touches-no-shared-line.md)
 - **Date:** 2026-08-02
 
 ## Context

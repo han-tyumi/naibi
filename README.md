@@ -39,7 +39,7 @@ Nothing is stated in more than one of them. Two copies of a rule is two things
 that can drift, which is the failure this project spends most of its effort
 avoiding.
 
-**Status:** 80 games, all validating. The site is built and installable; the
+**Status:** 80+ games, all validating. The site is built and installable; the
 companion tools are not started.
 
 ## What's here
@@ -75,7 +75,8 @@ than each keeping their own copy.
 | `packages/*/test/*.test.ts` | Tests. `npm test`. |
 | `rendered/*.md` | **Generated.** Never hand-edit — your changes get overwritten. |
 | `rendered/diagrams/*.svg` | **Generated** setup diagrams. |
-| `site/` | **Generated** site, served by GitHub Pages. |
+| `site/` | **Generated** site. Not committed: `npm run web` builds it, and the Deploy workflow publishes it. |
+| `rendered/naibi.pdf` | **Generated** booklet. Not committed: `npm run pdf` builds it, and every release carries it. |
 | `docs/decisions/` | **Historical.** Why the project is the way it is; superseded, not edited. |
 | `docs/audits/` | **Historical.** What has been checked against sources, and what was wrong. |
 | `CONTRIBUTING.md` | **Live.** How to work on this. Edited when it stops being true. |
@@ -95,18 +96,17 @@ build step and nothing is compiled.
 npm install
 
 npm run validate   # check every entry against the schema
-npm run render     # regenerate rendered/
+npm run render     # regenerate the Markdown and diagrams in rendered/
 npm run pdf        # build rendered/naibi.pdf
 
 npm run web        # build the site into site/
-npm run web -- --check   # fail if site/ is stale (CI gate)
 
 npm run og         # regenerate the link preview card (needs playwright)
 
 npm run build      # all four, in order
 
 npm test           # run the tests
-npm run check      # CI gate: validate + rendered/ and site/ current + typecheck + tests
+npm run check      # CI gate: validate + rendered/ current + site and booklet build + typecheck + tests
 ```
 
 ### What can we play right now?
@@ -127,17 +127,15 @@ filtering a real picker needs — not the companion tool described in
 
 ## The collection
 
-80 games, from Klondike to Skat, Bridge to Koi-Koi.
+80+ games, from Klondike to Skat, Bridge to Koi-Koi.
 
-| Family | Games |
-| --- | --- |
-| Matching & collecting | 14 |
-| Shedding | 13 |
-| Trick-taking | 21 |
-| Solitaire (1 player) | 11 |
-| Rummy family | 8 |
-| Bluffing | 8 |
-| Casino | 5 |
+- Matching & collecting
+- Shedding
+- Trick-taking
+- Solitaire (1 player)
+- Rummy family
+- Bluffing
+- Casino
 
 Browse them at [`rendered/index.md`](rendered/index.md), or run the site.
 
@@ -154,9 +152,10 @@ reference, not a cached subset. None of the usual PWA weak spots — background
 sync, native APIs, deep OS integration — apply to something read-only with no
 backend and nothing to sync.
 
-**To publish it:** repository Settings → Pages → deploy from branch `main`,
-folder `/docs`. There is nothing else to configure, and no hosting bill: the
-whole thing is static files.
+**To publish it:** repository Settings → Pages → source: GitHub Actions. The
+Deploy workflow builds the site from each commit on `main` that passes Validate.
+There is nothing else to configure, and no hosting bill: the whole thing is
+static files.
 
 **One honest limitation.** iOS may evict cached storage after a few weeks
 without use, which would empty the app exactly when someone opens it offline

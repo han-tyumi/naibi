@@ -1,7 +1,6 @@
 # 2026-08-12 — Hand and Foot and Indian Rummy: a meld the entry did not have
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-12
 
 ## What was checked

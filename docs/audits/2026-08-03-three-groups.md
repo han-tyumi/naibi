@@ -1,7 +1,6 @@
 # 2026-08-03 — Three groups, re-read after the fingerprint changed
 
-- **Kind:** Historical. Written once, never revised; only its counts are
-  corrected when entries move to a later pass.
+- **Kind:** Historical. Written once, never revised.
 - **Date:** 2026-08-03
 
 ## What was checked
